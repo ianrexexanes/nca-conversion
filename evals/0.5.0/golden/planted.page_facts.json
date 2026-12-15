@@ -1,0 +1,122 @@
+{
+  "url": "",
+  "title": "Acme Pipeline — Book a Demo",
+  "meta_description": "Acme Pipeline helps mid-size teams see their pipeline clearly. Book a free demo.",
+  "headings": [
+    {
+      "level": 1,
+      "text": "See your whole pipeline in one dashboard",
+      "in_footer": false
+    },
+    {
+      "level": 2,
+      "text": "Book your free demo",
+      "in_footer": false
+    }
+  ],
+  "links": [
+    {
+      "text": "Accept",
+      "href": null,
+      "kind": "button",
+      "in_footer": false
+    },
+    {
+      "text": "Decline",
+      "href": null,
+      "kind": "button",
+      "in_footer": false
+    },
+    {
+      "text": "Request demo",
+      "href": null,
+      "kind": "button",
+      "in_footer": false
+    },
+    {
+      "text": "Privacy policy",
+      "href": "https://example.com/privacy",
+      "kind": "a",
+      "in_footer": true
+    }
+  ],
+  "has_footer": true,
+  "ctas": [
+    {
+      "text": "Request demo",
+      "href": null,
+      "kind": "button",
+      "in_footer": false
+    }
+  ],
+  "forms": [
+    {
+      "action": "https://example.com/demo-request",
+      "method": "post",
+      "fields": [
+        {
+          "name": "first_name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "last_name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "work_email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "company",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "job_title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "company_size",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "mothers_maiden_name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "date_of_birth",
+          "type": "date",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "schema_types": [],
+  "images": [
+    {
+      "src": "https://example.com/images/dashboard-hero.png",
+      "alt": "Acme Pipeline dashboard screenshot",
+      "loading": "eager",
+      "fetchpriority": null
+    }
+  ],
+  "lcp_candidates": [
+    {
+      "src": "https://example.com/images/dashboard-hero.png",
+      "alt": "Acme Pipeline dashboard screenshot",
+      "loading": "eager",
+      "fetchpriority": null
+    }
+  ],
+  "notes": [
+    "No JSON-LD structured data found in the static markup. It may be injected by JavaScript — confirm with a rendered capture.",
+    "Static markup only. CSS-hidden text, JS-rendered sections and consent-gated tags are NOT covered — route those to 'Could not check' unless a rendered capture confirms them.",
+    "lcp_candidates are the first images in document order, not a measured Largest Contentful Paint element. Which one is actually largest and above the fold depends on rendered layout, viewport and load timing — none of which static markup can see. Confirm the true LCP element with a rendered capture (Lighthouse or DevTools Performance) before naming one; until then this belongs under 'Could not check', not 'Not a problem'."
+  ]
+}

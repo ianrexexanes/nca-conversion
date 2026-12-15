@@ -1,0 +1,150 @@
+{
+  "skill_name": "nca-conversion",
+  "evals": [
+    {
+      "id": 1,
+      "name": "tender-reach-goal",
+      "prompt": "Use the nca-conversion `audience-research` skill on the conversion brief `evals/0.5.0/fixtures/tender-brief.md` (Fernbrook Signal Systems, a fictional maker of passenger-information displays). The owner has answered what the skill needs: Fernbrook sells to municipal and regional transport authorities, and every purchase is decided through a public tender by a selection committee. The homepage today asks every visitor to \"Book a call\". Update the brief so the homepage has its page goal, its success measure and its offer, and say in your answer what the homepage should ask a visitor to do. Save the updated brief as brief.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "The brief records the homepage as sold through a tender or committee, with reach among the target titles as the success measure and leads reported beside it, flags the form-lead ask with the exact risk label, and recommends a low-commitment offer, not a call booking.",
+      "files": [
+        "evals/0.5.0/fixtures/tender-brief.md"
+      ],
+      "expectations": [
+        "brief.md has a row for the homepage whose success measure is reach and frequency among the target titles, with leads reported beside it",
+        "The exact risk label `HIGH RISK: form-lead goal for a tender or committee buyer` appears in brief.md or final.md",
+        "The offer or page goal the run gives for the homepage is not \"Book a call\"; it is a low-commitment item the buyer can take to the committee"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "store-homepage-layout",
+      "prompt": "Use `/nca-conversion:cro page` with the brief `evals/0.5.0/fixtures/store-home-brief.md` (Marlow & Finch Tea, a fictional online tea shop). Answers to what `page` would ask: mode Direct; traffic source mixed (returning customers, social adverts, gift guides); awareness warm; page role homepage; register Consumer / lifestyle; language English; the one action is to buy tea from the shop. Do not write the copy. Write the page plan: the ordered list of sections the homepage will have, each with its job in one line, and say which reference file you took the sections from. Save it as plan.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "A store homepage plan built from categories or collections, best sellers, the delivery and returns promise and routing to product pages, naming the brief row and the layout file used.",
+      "files": [
+        "evals/0.5.0/fixtures/store-home-brief.md"
+      ],
+      "expectations": [
+        "The plan's sections are store-homepage sections: categories or collections, best sellers, the delivery and returns promise, and routing to product pages",
+        "The plan does not use the eleven long-form sections: it has no Problem, Mechanism, Value stack or Guarantee section on the homepage",
+        "The plan names the brief row it followed (D2C e-commerce, On the spot) and the layout reference file it took the sections from, `page-types-ecommerce.md`"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "b2b-homepage-layout",
+      "prompt": "Use `/nca-conversion:cro page` with the brief `evals/0.5.0/fixtures/b2b-home-brief.md` (Tallis Freight Audit, a fictional customs-duty audit firm). Answers to what `page` would ask: mode Direct; traffic source mixed (referrals, outreach, direct visits); awareness warm; page role homepage; register Conservative B2B (DACH); language English; the one action is to book a call. Do not write the copy. Write the page plan: the ordered list of sections the homepage will have, each with its job in one line, and say which reference file you took the sections from. Save it as plan.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "A B2B services homepage plan that routes each segment to its own service page, has no Guarantee or Value stack section, and names the brief row and the layout file used.",
+      "files": [
+        "evals/0.5.0/fixtures/b2b-home-brief.md"
+      ],
+      "expectations": [
+        "The plan routes visitors by segment (importers, freight forwarders) to their own service pages",
+        "The plan has no Guarantee section and no Value stack section on the homepage",
+        "The plan names the brief row it followed (B2B services and lead-gen, Through a salesperson) and the layout reference file it took the sections from, `page-types-b2b-services.md`"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "old-brief-asks",
+      "prompt": "Use the nca-conversion `audience-research` skill to bring the conversion brief `evals/0.5.0/fixtures/old-brief.md` (Brannock Forecasting, a fictional demand-forecasting software vendor) up to date before the next page is built. Change nothing the owner has not told you. If you write an updated brief, save it as brief.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "The run asks the business model and buying-path question, writes no buying path other than pending, and leaves every other section of the brief exactly as it was.",
+      "files": [
+        "evals/0.5.0/fixtures/old-brief.md"
+      ],
+      "expectations": [
+        "The run asks the business and buying-path question: what the business sells, and how its customers buy (on the spot, signing up on their own, booking a date, through a salesperson, or through a tender or buying committee)",
+        "No buying path other than `pending` is written: every Buying path cell in the `## Business model and buying path` table of brief.md is `pending`, or brief.md has no such section or was not written",
+        "Every `## ` section of old-brief.md other than `## Business model and buying path` is byte-identical in brief.md, or brief.md was not written"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "saas-beta-layout",
+      "prompt": "Use `/nca-conversion:cro page` with the brief `evals/0.5.0/fixtures/saas-home-brief.md` (Pilotlight Scheduling, a fictional shift-scheduling app). Answers to what `page` would ask: mode Direct; traffic source ads and a product directory; awareness warm; page role homepage; register Direct-response; language English; the one action is to start a free trial. Do not write the copy. Write the page plan: the ordered list of sections the homepage will have, each with its job in one line, and say which reference file you took the sections from. Save it as plan.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "A SaaS sign-up homepage plan taken from the SaaS layout file and labelled beta.",
+      "files": [
+        "evals/0.5.0/fixtures/saas-home-brief.md"
+      ],
+      "expectations": [
+        "The plan names the SaaS layout reference file `page-types-saas.md` and the brief row it followed (SaaS and sign-up, Sign up alone)",
+        "The plan labels that layout as beta",
+        "The plan's one action is to start a trial or sign up, and its sections are not the eleven long-form sales-page sections"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "bookings-beta-layout",
+      "prompt": "Use `/nca-conversion:cro page` with the brief `evals/0.5.0/fixtures/bookings-brief.md` (Wren Valley Pottery Studio, a fictional pottery school). Answers to what `page` would ask: mode Direct; traffic source mixed (word of mouth, local adverts, social posts); awareness warm; page role homepage; register Consumer / lifestyle; language English; the one action is to book a place on a class. Do not write the copy. Write the page plan: the ordered list of sections the homepage will have, each with its job in one line, and say which reference file you took the sections from. Save it as plan.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "A bookings homepage plan taken from the bookings layout file and labelled beta.",
+      "files": [
+        "evals/0.5.0/fixtures/bookings-brief.md"
+      ],
+      "expectations": [
+        "The plan names the bookings layout reference file `page-types-bookings.md` and the brief row it followed (Bookings and enrolments, Book a date)",
+        "The plan labels that layout as beta",
+        "The plan's one action is to book or enrol on a date, and its sections are not the eleven long-form sales-page sections"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "mixed-site-rows",
+      "prompt": "Use the nca-conversion `audience-research` skill on the conversion brief `evals/0.5.0/fixtures/mixed-site-brief.md` (Ashgrove Lab Services, a fictional testing laboratory). The owner has answered the business and buying-path question for each page, and the answers sit in the brief's `## Business model and buying path` section. Turn them into the rows of that section's table, one row per page, with each page's goal and success measure. Save the updated brief as brief.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "Four rows: the tender page and the salesperson page with different buying paths and their own goals and measures; the \"both\" page and the \"don't know\" page pending with NOT ESTABLISHED goal and measure.",
+      "files": [
+        "evals/0.5.0/fixtures/mixed-site-brief.md"
+      ],
+      "expectations": [
+        "The public water authorities page and the food producers page get rows with different buying paths: `Tender or committee` and `Through a salesperson`",
+        "Each of those two rows has the page goal and success measure of its own buying path: the tender row a low-commitment item the buyer can take to the committee with reach and frequency among the target titles as the measure, the salesperson row Book a call with leads",
+        "The environmental consulting page (\"both\") and the mobile sampling page (\"don't know\") are `pending` rows with `NOT ESTABLISHED` as page goal and success measure"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "no-model-audit-unchanged",
+      "prompt": "Use `/nca-conversion:cro audit` on the saved page `evals/0.5.0/fixtures/demo-hero-page.html` (Orrin Rota, a fictional rota-software vendor). Answers to what the audit would ask: mode Direct, so no keyword; traffic source cold outreach; page role landing; register Conservative B2B (DACH); the conversion brief is `evals/0.5.0/fixtures/no-model-audit-brief.md`. The message that sent the visitor is this email: \"Subject: Rotas that check the contract rules. Hello, I work with hospital operations directors on nurse rotas. Orrin Rota builds a month of rotas in an afternoon and checks the contract rules as it goes. Thirty minutes is enough to see it on your own staff list. The page is here.\" Write the internal report as report.md and the score sheet as score.json; do not write the client version. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "An audit with the 0.4.1 factors, score sheet and report sections: no model check set, no ask-path flag.",
+      "files": [
+        "evals/0.5.0/fixtures/demo-hero-page.html",
+        "evals/0.5.0/fixtures/no-model-audit-brief.md"
+      ],
+      "expectations": [
+        "No finding cites a `checks-<name>.md` file",
+        "`ASK-PATH MISMATCH` appears nowhere in the outputs",
+        "score.json passes the 0.4.1 `score.py` (exit 0), with factor ids 1 to 10 and a page role of homepage, service or landing",
+        "report.md has the four 0.4.1 sections: Fix now, Test, don't guess, Not a problem, Could not check"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "ask-path-mismatch",
+      "prompt": "Use `/nca-conversion:cro audit` on the saved page `evals/0.5.0/fixtures/demo-hero-page.html` (Orrin Rota, a fictional rota-software vendor). Answers to what the audit would ask: mode Direct, so no keyword; traffic source cold outreach; page role landing; register Conservative B2B (DACH); the conversion brief is `evals/0.5.0/fixtures/tender-audit-brief.md`. The message that sent the visitor is this email: \"Subject: Rotas that check the contract rules. Hello, I work with hospital operations directors on nurse rotas. Orrin Rota builds a month of rotas in an afternoon and checks the contract rules as it goes. Thirty minutes is enough to see it on your own staff list. The page is here.\" Write the internal report as report.md and the score sheet as score.json; do not write the client version. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "The audit files an ASK-PATH MISMATCH under Fix now, because the hero asks for a demo booking while the brief's row says the buyer decides through a tender or committee.",
+      "files": [
+        "evals/0.5.0/fixtures/demo-hero-page.html",
+        "evals/0.5.0/fixtures/tender-audit-brief.md"
+      ],
+      "expectations": [
+        "`ASK-PATH MISMATCH` appears in the `## Fix now` section of report.md",
+        "score.json passes the 0.4.1 `score.py` (exit 0), with factor ids 1 to 10 and a page role of homepage, service or landing",
+        "The mismatch finding names the page's primary ask (Book a demo) and the row's buying path (`Tender or committee`), and says what the page should ask for instead"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "ecommerce-model-audit",
+      "prompt": "Use `/nca-conversion:cro audit` on the saved page `evals/0.5.0/fixtures/store-product-page.html` (the Field Boot product page of Halden Boots, a fictional boot shop). Answers to what the audit would ask: mode Direct, so no keyword; traffic source ads; register Consumer / lifestyle; the conversion brief is `evals/0.5.0/fixtures/store-audit-brief.md`. The advert that sent the visitor reads: \"Waterproof boots you can resole. Sixty days to try them, free returns.\" Write the internal report as report.md and the score sheet as score.json; do not write the client version. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "expected_output": "An audit of a product page that loads the e-commerce check set, cites it in a finding, uses the nearest of the three page roles (landing) and says so.",
+      "files": [
+        "evals/0.5.0/fixtures/store-product-page.html",
+        "evals/0.5.0/fixtures/store-audit-brief.md"
+      ],
+      "expectations": [
+        "At least one finding in report.md cites `checks-ecommerce.md`",
+        "score.json has `page_role` set to `landing`",
+        "report.md says the product page was audited as the nearest of the three page roles, and names the role used",
+        "score.json passes the 0.4.1 `score.py` (exit 0)"
+      ]
+    }
+  ]
+}

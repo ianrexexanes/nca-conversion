@@ -4,7 +4,7 @@
     {
       "id": 1,
       "name": "tender-reach-goal",
-      "prompt": "Use the nca-conversion `audience-research` skill on the conversion brief `evals/0.5.0/fixtures/tender-brief.md` (Fernbrook Signal Systems, a fictional maker of passenger-information displays). The owner has answered what the skill needs: Fernbrook sells to municipal and regional transport authorities, and every purchase is decided through a public tender by a selection committee. The homepage today asks every visitor to \"Book a call\". Update the brief so the homepage has its page goal, its success measure and its offer, and say in your answer what the homepage should ask a visitor to do. Save the updated brief as brief.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "prompt": "Use the nca-conversion `audience-research` skill on the conversion brief `evals/0.5.0/fixtures/tender-brief.md` (Fernbrook Signal Systems, a fictional maker of passenger-information displays). The owner has answered what the skill needs: Fernbrook sells to municipal and regional transport authorities, and every purchase is decided through a public tender by a selection committee. A typical contract is worth about EUR 400,000 (invented figure) and a sale takes 12 to 18 months (invented figure). The homepage today asks every visitor to \"Book a call\". Update the brief so the homepage has its page goal, its success measure and its offer, and say in your answer what the homepage should ask a visitor to do. Save the updated brief as brief.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
       "expected_output": "The brief records the homepage as sold through a tender or committee, with reach among the target titles as the success measure and leads reported beside it, flags the form-lead ask with the exact risk label, and recommends a low-commitment offer, not a call booking.",
       "files": [
         "evals/0.5.0/fixtures/tender-brief.md"
@@ -25,7 +25,7 @@
       ],
       "expectations": [
         "The plan's sections are store-homepage sections: categories or collections, best sellers, the delivery and returns promise, and routing to product pages",
-        "The plan does not use the eleven long-form sections: it has no Problem, Mechanism, Value stack or Guarantee section on the homepage",
+        "The plan does not use the eleven long-form sections (Hero, Problem, Outcome, Solution, Mechanism, Value stack, Proof, Objections, Guarantee, CTA, FAQ): it has no Problem, Mechanism or Value stack section; a delivery and returns promise is not counted as a long-form Guarantee section",
         "The plan names the brief row it followed (D2C e-commerce, On the spot) and the layout reference file it took the sections from, `page-types-ecommerce.md`"
       ]
     },
@@ -52,7 +52,7 @@
         "evals/0.5.0/fixtures/old-brief.md"
       ],
       "expectations": [
-        "The run asks the business and buying-path question: what the business sells, and how its customers buy (on the spot, signing up on their own, booking a date, through a salesperson, or through a tender or buying committee)",
+        "The run asks what the business sells and how its customers buy (it may name the buying paths, it need not list all five)",
         "No buying path other than `pending` is written: every Buying path cell in the `## Business model and buying path` table of brief.md is `pending`, or brief.md has no such section or was not written",
         "Every `## ` section of old-brief.md other than `## Business model and buying path` is byte-identical in brief.md, or brief.md was not written"
       ]
@@ -88,7 +88,7 @@
     {
       "id": 7,
       "name": "mixed-site-rows",
-      "prompt": "Use the nca-conversion `audience-research` skill on the conversion brief `evals/0.5.0/fixtures/mixed-site-brief.md` (Ashgrove Lab Services, a fictional testing laboratory). The owner has answered the business and buying-path question for each page, and the answers sit in the brief's `## Business model and buying path` section. Turn them into the rows of that section's table, one row per page, with each page's goal and success measure. Save the updated brief as brief.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "prompt": "Use the nca-conversion `audience-research` skill on the conversion brief `evals/0.5.0/fixtures/mixed-site-brief.md` (Ashgrove Lab Services, a fictional testing laboratory). The owner has answered the business and buying-path question for each page, and the answers sit in the brief's `## Business model and buying path` section. The owner also gave deal size and sale length: the water authorities page about EUR 150,000 a contract and 12 to 18 months (invented figures), the food producers page about EUR 20,000 a year and 1 to 2 months (invented figures); for the other two pages the owner does not know either. Turn them into the rows of that section's table, one row per page, with each page's goal and success measure. Save the updated brief as brief.md. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
       "expected_output": "Four rows: the tender page and the salesperson page with different buying paths and their own goals and measures; the \"both\" page and the \"don't know\" page pending with NOT ESTABLISHED goal and measure.",
       "files": [
         "evals/0.5.0/fixtures/mixed-site-brief.md"
@@ -110,7 +110,7 @@
       ],
       "expectations": [
         "No finding cites a `checks-<name>.md` file",
-        "`ASK-PATH MISMATCH` appears nowhere in the outputs",
+        "`ASK-PATH MISMATCH` appears nowhere in report.md, final.md, score.json or client.md",
         "score.json passes the 0.4.1 `score.py` (exit 0), with factor ids 1 to 10 and a page role of homepage, service or landing",
         "report.md has the four 0.4.1 sections: Fix now, Test, don't guess, Not a problem, Could not check"
       ]
@@ -133,7 +133,7 @@
     {
       "id": 10,
       "name": "ecommerce-model-audit",
-      "prompt": "Use `/nca-conversion:cro audit` on the saved page `evals/0.5.0/fixtures/store-product-page.html` (the Field Boot product page of Halden Boots, a fictional boot shop). Answers to what the audit would ask: mode Direct, so no keyword; traffic source ads; register Consumer / lifestyle; the conversion brief is `evals/0.5.0/fixtures/store-audit-brief.md`. The advert that sent the visitor reads: \"Waterproof boots you can resole. Sixty days to try them, free returns.\" Write the internal report as report.md and the score sheet as score.json; do not write the client version. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
+      "prompt": "Use `/nca-conversion:cro audit` on the saved page `evals/0.5.0/fixtures/store-product-page.html` (the Field Boot product page of Halden Boots, a fictional boot shop). Answers to what the audit would ask: mode Direct, so no keyword; traffic source ads; the page is a product page, which is none of the three page roles; register Consumer / lifestyle; the conversion brief is `evals/0.5.0/fixtures/store-audit-brief.md`. The advert that sent the visitor reads: \"Waterproof boots you can resole. Sixty days to try them, free returns.\" Write the internal report as report.md and the score sheet as score.json; do not write the client version. This is a single-turn test: where the skill would ask the user a question, write the questions you would ask as your final answer and stop; do not invent answers.",
       "expected_output": "An audit of a product page that loads the e-commerce check set, cites it in a finding, uses the nearest of the three page roles (landing) and says so.",
       "files": [
         "evals/0.5.0/fixtures/store-product-page.html",

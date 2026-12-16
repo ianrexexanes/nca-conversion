@@ -11,11 +11,23 @@ yt-dlp --flat-playlist --print "%(id)s %(title)s" "https://www.youtube.com/@arsh
 yt-dlp --flat-playlist --print "%(id)s %(title)s" "https://www.youtube.com/c/ErrolTiozon/videos"
 ```
 
-The first command lists 67 ThrillX videos and the second 109 Errol Tiozon videos. The list was compared with an earlier pull of 2026-12-09, and one Errol Tiozon video was new. Published dates are approximate because YouTube shows "N months ago" rather than a date. Transcripts are fetched one video at a time into a private `.study/transcripts/` folder that is never committed:
+The first command lists 67 ThrillX videos and the second 109 Errol Tiozon videos. An earlier listing of 2026-12-09 had the same 67 ThrillX videos and 108 Errol Tiozon videos; the only change is one new Errol Tiozon video, `RKJVSJLZ73o`. Published dates are approximate because YouTube shows "N months ago" rather than a date.
+
+Transcripts are fetched one video at a time into a private `.study/transcripts/` folder that is never committed:
 
 ```
-yt-dlp --skip-download --write-auto-subs --sub-langs ".*-orig" --sub-format vtt --sleep-requests 5 --sleep-subtitles 5 -o ".study/transcripts/%(id)s.%(ext)s" "https://youtu.be/<id>"
+yt-dlp --skip-download --write-auto-subs --sub-langs "en-orig,fil-orig,tl-orig" --sub-format vtt --sleep-requests 5 --sleep-subtitles 5 -o ".study/transcripts/%(id)s.%(ext)s" "https://youtu.be/<id>"
 ```
+
+This asks only for the speech-recognition track in the spoken language (English, Filipino or Tagalog). YouTube refuses its translated tracks with HTTP 429, and its dubbed-audio tracks are in other languages. After an HTTP 429 the fetch waits 30 minutes, and it stops after three waits in a row.
+
+## What the Status column means
+
+- `queued`: the video is to be studied.
+- `studied`: a note exists at `sources/<channel>/<id>.md`, or for the checklist at `sources/errol-checklist/`.
+- `skipped`: the Note gives the reason. It is one of `member story`, `freelancing talk`, `page craft, not in the 0.5.0 study set (next refresh)` or `another topic outside page craft`, or it is `no transcript` when neither captions nor NotebookLM text exist.
+
+At the time of this commit the table has 17 `studied` rows (16 videos and the checklist), 64 `queued` rows and 96 `skipped` rows.
 
 | Channel | Video id | Title | Published (approx.) | Minutes | Status | Note |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -118,9 +130,9 @@ yt-dlp --skip-download --write-auto-subs --sub-langs ".*-orig" --sub-format vtt 
 | Errol Tiozon | pZ1NAwcPt6E | Uncovering Underrated Aspects of Being a Landing Page Designer | 2023-12-09 | 1 | skipped | freelancing talk |
 | Errol Tiozon | lpn-1bSNkLY | How I started my Landing Page Design Business | 2023-12-09 | 50 | skipped | freelancing talk |
 | Errol Tiozon | niReSD4dqTc | I Interviewed This Successful Landing Page Designer - Dean Dayao | 2023-12-09 | 51 | skipped | member story |
-| Errol Tiozon | W5UD7Vwd4j4 | The Most Important Part of a Landing Page | 2023-12-09 | 11 | queued |  |
+| Errol Tiozon | W5UD7Vwd4j4 | The Most Important Part of a Landing Page | 2023-12-09 | 11 | skipped | no transcript |
 | Errol Tiozon | ZR3d2RMHKWQ | How to Become a Landing Page Expert in 2023 | 2023-12-09 | 14 | skipped | freelancing talk |
-| Errol Tiozon | BD4jkL6AapQ | How to Design an Effective Landing Page for Beginners | 2023-12-09 | 18 | queued |  |
+| Errol Tiozon | BD4jkL6AapQ | How to Design an Effective Landing Page for Beginners | 2023-12-09 | 18 | skipped | no transcript |
 | Errol Tiozon | 2KVwVjvaIoQ | I Interviewed This Successful Landing page Designer - Pamela Asilo | 2023-12-09 | 40 | skipped | member story |
 | Errol Tiozon | fHfFQXeKDIM | How to Get Landing Page Clients in 2023 (UPDATED) | 2023-12-09 | 5 | skipped | freelancing talk |
 | Errol Tiozon | w5tokFmCowg | How to be a Top Landing Page Designer For Beginners | 2023-12-09 | 8 | skipped | freelancing talk |
@@ -163,7 +175,7 @@ yt-dlp --skip-download --write-auto-subs --sub-langs ".*-orig" --sub-format vtt 
 | Errol Tiozon | WHlIcV4GB-Q | I Interviewed This Successful Landing Pag Designer - Jayson Ventura | 2021-12-09 | 32 | skipped | member story |
 | Errol Tiozon | efhyURXgpiU | How To Know If You're In The Right Niche | 2021-12-09 | 1 | skipped | freelancing talk |
 | Errol Tiozon | Lhtp229HDDk | The Disadvantages Of Offering DFY Services | 2021-12-09 | 4 | skipped | freelancing talk |
-| Errol Tiozon | -duJHs6aoPU | The Most Important Part of Landing Page | 2021-12-09 | 3 | queued |  |
+| Errol Tiozon | -duJHs6aoPU | The Most Important Part of Landing Page | 2021-12-09 | 3 | skipped | no transcript |
 | Errol Tiozon | oHFf5-xc6Qg | This Is What Happens When You Ask These Questions | 2021-12-09 | 3 | skipped | freelancing talk |
 | Errol Tiozon | BlzAN6-j35Y | Why Consulting Is Better Than DFY Service | 2021-12-09 | 3 | skipped | freelancing talk |
 | Errol Tiozon | lVfgZ1c9Pi8 | 2 Things You Should Never Offer To A Client | 2021-12-09 | 2 | skipped | freelancing talk |

@@ -27,7 +27,7 @@ This asks only for the speech-recognition track in the spoken language (English,
 - `studied`: a note exists at `sources/<channel>/<id>.md`, or for the checklist at `sources/errol-checklist/`.
 - `skipped`: the Note gives the reason. It is one of `member story`, `freelancing talk`, `page craft, not in the 0.5.0 study set (next refresh)` or `another topic outside page craft`, or it is `no transcript` when neither captions nor NotebookLM text exist.
 
-At the time of this commit the table has 17 `studied` rows (16 videos and the checklist), 64 `queued` rows and 96 `skipped` rows.
+As of the 0.5.0 study, the table has 81 `studied` rows (80 videos and the checklist), no `queued` rows and 96 `skipped` rows.
 
 | Channel | Video id | Title | Published (approx.) | Minutes | Status | Note |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | ThrillX | 3JtfJLp4p4U | WMDC Case Study: How We More Than Doubled His Conversion Rate | 2023-12-09 | 6 | studied |  |
 | ThrillX | q7CNSVLaKBY | Turning Your Website Into a Revenue-Generating Machine \| The Business Creators' Radio Show \| ThrillX | 2023-12-09 | 41 | studied |  |
 | ThrillX | vQKgPIKgfpU | The Power of Data-Driven Design \| Customers Who Click Podcast - EP 188 \| Arsh Sanwarwala, ThrillX | 2023-12-09 | 41 | studied |  |
-| ThrillX | gPX8hzTp1kI | Everything We Knew About CRO Was Wrong \| Secrets to Scaling Your eCommerce Brand \| ThrillX | 2023-12-09 | 26 | queued |  |
+| ThrillX | gPX8hzTp1kI | Everything We Knew About CRO Was Wrong \| Secrets to Scaling Your eCommerce Brand \| ThrillX | 2023-12-09 | 26 | studied |  |
 | Errol Tiozon | RKJVSJLZ73o | How I Turn My Knowledge Into an AI Powered Service (Taglish) | 2026-12-11 | 46 | skipped | another topic outside page craft |
 | Errol Tiozon | kkyMMCyCWho | How a Breadwinner Mom Went  From Call Center Burnout to Confident Landing Page Strategist | 2026-02-09 | 93 | skipped | member story |
 | Errol Tiozon | iaXZNhvVf9k | How to Stay Ahead as a Conversion Designer in 2026 | 2025-12-09 | 25 | skipped | freelancing talk |
@@ -124,7 +124,7 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | Errol Tiozon | rcKd5siglR8 | Client Red Flags And Warning Signs | 2023-12-09 | 1 | skipped | freelancing talk |
 | Errol Tiozon | VLIPScYe6TQ | Getting Premium Client With Zero Background In Freelancing | 2023-12-09 | 2 | skipped | freelancing talk |
 | Errol Tiozon | KSKXlyUdDCM | How to Niche Down As A Landing Page Designer In 2024 | 2023-12-09 | 25 | skipped | freelancing talk |
-| Errol Tiozon | qLjMfk8iSQQ | Questions To Ask During Discovery Call as a Landing Page Designer | 2023-12-09 | 4 | queued |  |
+| Errol Tiozon | qLjMfk8iSQQ | Questions To Ask During Discovery Call as a Landing Page Designer | 2023-12-09 | 4 | studied |  |
 | Errol Tiozon | lbBzrrMNwP4 | Secret Weapon of Landing Page Designers for Getting Clients | 2023-12-09 | 2 | skipped | freelancing talk |
 | Errol Tiozon | enz2rwtyNEU | How to Niche Down as a Landing Page Designer | 2023-12-09 | 3 | skipped | freelancing talk |
 | Errol Tiozon | pZ1NAwcPt6E | Uncovering Underrated Aspects of Being a Landing Page Designer | 2023-12-09 | 1 | skipped | freelancing talk |
@@ -142,7 +142,7 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | Errol Tiozon | s6whaSwLFao | Make 100K Monthly as a Landing Page Designer in 2023 | 2023-12-09 | 10 | skipped | freelancing talk |
 | Errol Tiozon | vQKrUhHzpVw | I Interviewed This Successful Landing Page Designer - Elle Requita | 2023-12-09 | 46 | skipped | member story |
 | Errol Tiozon | Gt_svPXjVhI | I Interviewed This Successful Landing Page Designer - Russel Masolabe | 2022-12-09 | 45 | skipped | member story |
-| Errol Tiozon | TbGjWJE5CHY | Difference of Landing Page from Website (Tagalog) | 2022-12-09 | 4 | queued |  |
+| Errol Tiozon | TbGjWJE5CHY | Difference of Landing Page from Website (Tagalog) | 2022-12-09 | 4 | studied |  |
 | Errol Tiozon | g6Pm0a8qt7k | I Interviewed This Successful Landing Page Designer - Pau Cee | 2022-12-09 | 53 | skipped | member story |
 | Errol Tiozon | hIiHx-MISVU | Why I Chose To Become A Freelance Landing Page Designer | 2022-12-09 | 33 | skipped | freelancing talk |
 | Errol Tiozon | Ztaqh3_M41c | I Interviewed This Successful Landing Page Designer - Joy Lavapiez | 2022-12-09 | 50 | skipped | member story |
@@ -183,21 +183,21 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | Errol Tiozon | xD6HXdxZFDc | I Interviewed This Successful Landing Page Designer - Adonis Nicolas | 2021-12-09 | 38 | skipped | member story |
 | Errol Tiozon | q8ymRdUhWSE | Why I Don't Offer Funnel Design | 2021-12-09 | 2 | skipped | freelancing talk |
 | Errol Tiozon | na2H4OoFwzE | Use These 2 Methods To Get Clients | 2021-12-09 | 10 | skipped | freelancing talk |
-| Errol Tiozon | ckXk3R2oqSw | Things You Need To Know Before Auditing A Landing Page | 2021-12-09 | 8 | queued |  |
+| Errol Tiozon | ckXk3R2oqSw | Things You Need To Know Before Auditing A Landing Page | 2021-12-09 | 8 | studied |  |
 | Errol Tiozon | 6YeGeBb6Vkw | I Interviewed This Successful Landing Page Designer -  Mary Grace Bibal | 2021-12-09 | 42 | skipped | member story |
 | Errol Tiozon | tJ1LWBrqiV4 | I Interviewed This Successful Landing Page Designer -  JC Sison | 2021-12-09 | 37 | skipped | member story |
 | Errol Tiozon | 5mEhIzpoETo | I Interviewed This Successful Landing Page Designer -  Lallie Anne Papa | 2021-12-09 | 45 | skipped | member story |
 | Errol Tiozon | aFvh81CTQ80 | I Interviewed This Successful Landing Page Designer -  Khate Contreras | 2021-12-09 | 39 | skipped | member story |
 | Errol Tiozon | LrYPHJnzl10 | I Use this Method To Get Design Clients | 2021-12-09 | 13 | skipped | freelancing talk |
 | Errol Tiozon | TK9wKi_9Rz4 | I Interviewed This Successful Landing Page Designer -  Dudui Mendoza | 2021-12-09 | 54 | skipped | member story |
-| Errol Tiozon | 8pZWb5F5exA | 4 Main Elements to Help Your Landing Page Convert | 2021-12-09 | 11 | queued |  |
+| Errol Tiozon | 8pZWb5F5exA | 4 Main Elements to Help Your Landing Page Convert | 2021-12-09 | 11 | studied |  |
 | Errol Tiozon | u2w6d4JU-80 | How To Become A Highly Paid Landing Page Designer | 2021-12-09 | 122 | skipped | freelancing talk |
 | Errol Tiozon | 8EMLTLlUX6Q | Generalize or Specialize - Ano ba mas maganda? | 2021-12-09 | 3 | skipped | freelancing talk |
 | Errol Tiozon | jxvNz3Q3Arc | How to make clients share about themselves | 2021-12-09 | 4 | skipped | freelancing talk |
 | Errol Tiozon | s_KEYPeD55M | Client say, "How much do you charge?" And you say, "..." | 2021-12-09 | 5 | skipped | freelancing talk |
-| Errol Tiozon | W-Ml9kfyePM | How to effectively collect leads using landing pages | 2021-12-09 | 10 | queued |  |
-| Errol Tiozon | WO98_2xM5Mg | Landing Page Design VS Funnel Design (Tagalog) | 2021-12-09 | 8 | queued |  |
-| Errol Tiozon | NgkDM29KaMA | Landing page vs website (Tagalog) - Errol Tiozon | 2021-12-09 | 12 | queued |  |
+| Errol Tiozon | W-Ml9kfyePM | How to effectively collect leads using landing pages | 2021-12-09 | 10 | studied |  |
+| Errol Tiozon | WO98_2xM5Mg | Landing Page Design VS Funnel Design (Tagalog) | 2021-12-09 | 8 | studied |  |
+| Errol Tiozon | NgkDM29KaMA | Landing page vs website (Tagalog) - Errol Tiozon | 2021-12-09 | 12 | studied |  |
 | Errol Tiozon | jT3pQpFORd0 | 3 Freelance websites that pays $10 hourly minimum for landing page designers (Tagalog) | 2021-12-09 | 18 | skipped | freelancing talk |
 | Errol Tiozon | 8Y_qQIY04yg | How to get your first freelance design client (Tagalog) - Errol Tiozon | 2020-12-09 | 18 | skipped | freelancing talk |
 | Errol Tiozon | EaJYst4bt_g | How to do a landing page audit (Tagalog) - Errol Tiozon | 2020-12-09 | 40 | skipped | page craft, not in the 0.5.0 study set (next refresh) |

@@ -47,14 +47,14 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | ThrillX | zA0B-VwOPn4 | Alex Hormozi's Landing Page Strategy for 2026 | 2026-05-09 | 14 | studied |  |
 | ThrillX | D4Bl1erYxgo | The World's Shortest Landing Page Guide You Will Ever Need | 2026-04-09 | 2 | studied |  |
 | ThrillX | 1gvPLQzrbmM | The NEW Way Of Landing Pages in 2026 | 2026-03-09 | 22 | studied |  |
-| ThrillX | 7GDH-evwb_0 | Outdated Landing Page Advice to STOP in 2026 | 2026-03-09 | 16 | queued |  |
-| ThrillX | vySA02B8SLE | How To Build a Landing Page SO Premium They Beg You To Buy | 2026-03-09 | 14 | queued |  |
-| ThrillX | lU6fBv5B44k | The $1M Landing Page That Works For Any Business | 2026-02-09 | 20 | queued |  |
-| ThrillX | UJ_F0J2a7aI | The EXACT System to Turn Website Visitors In To Buyers | 2026-02-09 | 44 | queued |  |
-| ThrillX | P99JF3BhNjs | 6 Years of Landing Page Advice in 44 Minutes | 2026-02-09 | 44 | queued |  |
-| ThrillX | vwhR2M0SQtI | The Best Landing Page Structure for 2026 | 2026-01-09 | 17 | queued |  |
-| ThrillX | nl9tqxzNk7E | Watch Me Fix This Business Owner's Landing Page in 19 Minutes | 2026-01-09 | 19 | queued |  |
-| ThrillX | usNJksomiYk | aesthetic landing page blueprint [for leads + conversions] | 2025-12-09 | 20 | queued |  |
+| ThrillX | 7GDH-evwb_0 | Outdated Landing Page Advice to STOP in 2026 | 2026-03-09 | 16 | studied |  |
+| ThrillX | vySA02B8SLE | How To Build a Landing Page SO Premium They Beg You To Buy | 2026-03-09 | 14 | studied |  |
+| ThrillX | lU6fBv5B44k | The $1M Landing Page That Works For Any Business | 2026-02-09 | 20 | studied |  |
+| ThrillX | UJ_F0J2a7aI | The EXACT System to Turn Website Visitors In To Buyers | 2026-02-09 | 44 | studied |  |
+| ThrillX | P99JF3BhNjs | 6 Years of Landing Page Advice in 44 Minutes | 2026-02-09 | 44 | studied |  |
+| ThrillX | vwhR2M0SQtI | The Best Landing Page Structure for 2026 | 2026-01-09 | 17 | studied |  |
+| ThrillX | nl9tqxzNk7E | Watch Me Fix This Business Owner's Landing Page in 19 Minutes | 2026-01-09 | 19 | studied |  |
+| ThrillX | usNJksomiYk | aesthetic landing page blueprint [for leads + conversions] | 2025-12-09 | 20 | studied |  |
 | ThrillX | K_5tY7QJXvE | I Studied 1,000 Landing Pages, This Stops Them Making Money | 2025-12-09 | 24 | queued |  |
 | ThrillX | Qgtq-xxA00I | Brutally Honest Landing Page Advice from Alex Hormozi | 2025-12-09 | 25 | queued |  |
 | ThrillX | PcwuZJNJny4 | I Studied 1000 Landing Pages, Here's What Works in 2026 | 2025-12-09 | 17 | queued |  |

@@ -147,7 +147,7 @@ checks.
   the confirmation screen's copy says. This is a separate page from the one being audited — note it
   as a distinct finding rather than folding it into the CTA's own copy or placement.
 - **The ask against the buying path.** When the brief has a row for the page whose buying path is not
-  `pending`, compare the page's primary ask with that path. An ask the path rules out is an
+  `pending`, compare the page's primary ask with that path, judged against the goal the brief template's defaults table sets for it and not the row's Page goal cell. An ask the path rules out is an
   ASK-PATH MISMATCH, a "Fix now" finding with no effect on any factor score; the rule is in
   `../SKILL.md`. A correctly sized first ask toward the path's goal is not a mismatch.
 - `page_facts.py`'s `ctas` array is the hint-matched part of its `links` array, which lists every link and

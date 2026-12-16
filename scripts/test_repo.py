@@ -1433,7 +1433,7 @@ class BuyingPathReadersTests(unittest.TestCase):
         self.assertIn("`## Business model and buying path`", s)
         self.assertIn("the page's row", s)
         self.assertIn("temperature", s)
-        self.assertIn("NOT ESTABLISHED", s)
+        self.assertIn("Where the path is `pending`, or the page has no row, write `NOT ESTABLISHED` for the goal and do not assume leads", s)
 
     def test_offer_architect_committee_offer_rule(self):
         s = flat(section(self.offer(), "Read the brief first, if one exists"))
@@ -1454,14 +1454,19 @@ class BuyingPathReadersTests(unittest.TestCase):
         self.assertIn("Buying-path variants", s)
         self.assertIn("When the model is `pending`, the page has no row or that model's file does not exist yet, use `references/page-types.md`", s)
         self.assertIn("Read each page's own row", s)
+        self.assertIn("never defaulted to leads", s)
+        self.assertIn("A `Tender or committee` page asks for a committee-ready, low-commitment item, never a cold call booking", s)
 
     def test_audit_defines_ask_path_mismatch(self):
         s = flat(section(cpa_skill(), "The page's row in the brief"))
         for part in ("ASK-PATH MISMATCH", "\"Fix now\"", "whenever the row's buying path is not `pending`",
                      "whatever the business model", "changes no factor score",
-                     "the page's primary ask, the row's buying path and the page goal the path sets",
-                     "A cold page that first asks for a smaller step toward that goal is not a mismatch"):
+                     "the page's primary ask, the row's buying path and, as what to ask for instead, the page goal the brief template's defaults table sets for that path",
+                     "never the row's Page goal cell", "a call or demo ask is filed", "HIGH RISK label",
+                     "A cold page that first asks for a smaller step toward the path's goal is not a mismatch"):
             self.assertIn(part, s)
+        self.assertNotIn("The row's Page goal is the goal the path sets", s)
+        self.assertIn("The page's row in the brief", flat(read("skills", "conversion-page-audit", "SKILL.md").split("## The page's row in the brief")[0]))
 
     def test_audit_without_model_is_0_4_1(self):
         s = section(cpa_skill(), "The page's row in the brief")
@@ -1482,6 +1487,7 @@ class BuyingPathReadersTests(unittest.TestCase):
     def test_cro_audit_flags_ask_path_mismatch(self):
         s = flat(audit_step(1))
         for part in ("ASK-PATH MISMATCH", "under Fix now", "changes no factor score", "`Tender or committee`",
+                     "defaults table sets for that path, never the row's Page goal cell",
                      "buying path is not `pending`", "is not a mismatch"):
             self.assertIn(part, s)
         self.assertIn("audited exactly as in 0.4.1", s)

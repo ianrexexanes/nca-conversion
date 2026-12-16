@@ -3015,6 +3015,12 @@ class OpenSourceFilesTests(unittest.TestCase):
         self.assertIn("GitHub Issues", text)
         self.assertIn("python3 -m unittest -v scripts.test_repo", text)
 
+    def test_contributing_explains_overlap_check(self):
+        text = self.text("CONTRIBUTING.md")
+        self.assertIn("scripts/check_overlap.py", text)
+        self.assertIn(".study", text)
+        self.assertIn("maintainer's private", text)
+
     def test_privacy_names_every_outbound_host(self):
         text = self.text("PRIVACY.md")
         self.assertIn("googleapis.com", text)

@@ -33,6 +33,10 @@ python3 scripts/check_frontmatter.py
 
 The script folders next to each skill hold their own tests, for example `skills/cro/scripts/test_score.py`. Run the ones for the script you changed with `python3 -m unittest -v` and the module name.
 
+## The own-words check
+
+`scripts/check_overlap.py` compares the published text with the videos, saved answers and checklist the playbook was written from. It fails when 8 or more words in a row are the same. Those sources sit in the maintainer's private `.study` folder, which is not in the repository, so contributors cannot run the check and do not need to. If a run reports a hit on your change, rewrite that passage in your own words.
+
 ## Rules for the text
 
 - Write for a reader who has never met you. Name no client, no colleague, no private folder and no one's home directory. Write home paths as `~/...`.

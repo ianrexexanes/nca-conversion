@@ -1,4 +1,6 @@
+import contextlib
 import fnmatch
+import io
 import json
 import re
 import subprocess
@@ -10,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import check_frontmatter  # noqa: E402
+import check_privacy  # noqa: E402
 
 VERSION = "0.4.1"
 
@@ -899,36 +902,44 @@ class AuditStep7Tests(unittest.TestCase):
 
 
 class PublicWordingTests(unittest.TestCase):
+    OWNER_NAME_EXEMPT = ("CONTRIBUTORS.md", "CITATION.cff", "LICENSE")
+
+    def public_files(self):
+        """Tracked README.md, ATTRIBUTION.md, skills/ .md and .py files, and every tracked .md, .yml and .cff file."""
+        files = subprocess.run(["git", "-C", str(ROOT), "ls-files"], capture_output=True, text=True, check=True).stdout.split("\n")
+        for name in files:
+            if not name:
+                continue
+            old_set = name in ("README.md", "ATTRIBUTION.md") or (name.startswith("skills/") and name.endswith((".md", ".py")))
+            if (old_set or name.endswith((".md", ".yml", ".cff"))) and (ROOT / name).is_file():
+                yield name
+
     def test_public_text_names_no_owner_or_private_skill(self):
         owner = re.compile(r"\b" + "I" + "an" + r"\b")
         private_skill = "ian" + "-voice"
-        files = subprocess.run(["git", "-C", str(ROOT), "ls-files"], capture_output=True, text=True, check=True).stdout.split("\n")
         hits = []
-        for name in files:
-            if not name or not (name in ("README.md", "ATTRIBUTION.md") or (name.startswith("skills/") and name.endswith((".md", ".py")))):
+        for name in self.public_files():
+            if name in self.OWNER_NAME_EXEMPT:
                 continue
-            path = ROOT / name
-            if not path.is_file():
-                continue
-            for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            for number, line in enumerate((ROOT / name).read_text(encoding="utf-8").splitlines(), 1):
                 if owner.search(line) or private_skill in line:
                     hits.append(f"{name}:{number}")
         self.assertEqual(hits, [])
 
     def test_public_text_names_no_vault_and_no_c_file(self):
         needles = ("va" + "ult", "03 Pro" + "jects", "_Rese" + "arch", "[" + "C]")
-        files = subprocess.run(["git", "-C", str(ROOT), "ls-files"], capture_output=True, text=True, check=True).stdout.split("\n")
         hits = []
-        for name in files:
-            if not name or not (name in ("README.md", "ATTRIBUTION.md") or (name.startswith("skills/") and name.endswith((".md", ".py")))):
-                continue
-            path = ROOT / name
-            if not path.is_file():
-                continue
-            for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        for name in self.public_files():
+            for number, line in enumerate((ROOT / name).read_text(encoding="utf-8").splitlines(), 1):
                 if any(n in (line.lower() if n == needles[0] else line) for n in needles):
                     hits.append(f"{name}:{number}")
         self.assertEqual(hits, [])
+
+    def test_privacy_check_passes_on_tracked_files(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
+            code = check_privacy.main([])
+        self.assertEqual(code, 0, out.getvalue())
 
 
 class CarriedFrom021Tests(unittest.TestCase):

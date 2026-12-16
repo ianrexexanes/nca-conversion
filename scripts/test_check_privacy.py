@@ -41,6 +41,7 @@ class PrivacyCheckTestCase(unittest.TestCase):
         out, err = io.StringIO(), io.StringIO()
         with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
             code = check_privacy.main(argv)
+        self.stderr = err.getvalue()
         return code, out.getvalue()
 
 
@@ -54,6 +55,31 @@ class ScanTests(PrivacyCheckTestCase):
         hits = check_privacy.scan([path], self.allowlist(""))
         self.assertEqual(hits, [f"{path}:2: HOME_PATH: {MAC_HOME}x", f"{path}:3: HOME_PATH: {WINDOWS_HOME}x"])
 
+    def assert_one_hit(self, text, rule, match, allow=""):
+        path = self.write("h.md", text)
+        self.assertEqual(check_privacy.scan([path], self.allowlist(allow)), [f"{path}:1: {rule}: {match}"])
+
+    def test_flags_wsl_home(self):
+        self.assert_one_hit("cp /mn" + "t/c/Us" + "ers/bob/x .", "HOME_PATH", "/mn" + "t/c/Us" + "ers/bob/x")
+
+    def test_flags_var_home(self):
+        self.assert_one_hit("in /va" + "r/ho" + "me/bob/x", "HOME_PATH", "/va" + "r/ho" + "me/bob/x")
+
+    def test_flags_volumes_home_with_a_space_in_the_volume_name(self):
+        self.assert_one_hit("in /Vol" + "umes/Macintosh HD/Us" + "ers/bob/x", "HOME_PATH",
+                            "/Vol" + "umes/Macintosh HD/Us" + "ers/bob/x")
+
+    def test_flags_home_without_a_trailing_slash(self):
+        self.assert_one_hit("cd /ho" + "me/bob.", "HOME_PATH", "/ho" + "me/bob")
+        self.assert_one_hit("cd /Us" + "ers/bob", "HOME_PATH", "/Us" + "ers/bob")
+
+    def test_flags_lowercase_windows_home(self):
+        self.assert_one_hit("c:\\us" + "ers\\bob\\x", "HOME_PATH", "c:\\us" + "ers\\bob\\x")
+
+    def test_url_and_relative_paths_named_home_are_not_hits(self):
+        path = self.write("a.md", "see https://example.com/ho" + "me/page and docs/ho" + "me/page/x.md and /Us" + "ers/\n")
+        self.assertEqual(check_privacy.scan([path], self.allowlist("")), [])
+
     def test_flags_vault_folder_names(self):
         for name in vault_names() + ["01 Comm" + "and Center"]:
             with self.subTest(name=name):
@@ -63,6 +89,15 @@ class ScanTests(PrivacyCheckTestCase):
     def test_flags_email_not_allowlisted(self):
         path = self.write("a.md", "write to " + ADDRESS + ".\n")
         self.assertEqual(check_privacy.scan([path], self.allowlist("")), [f"{path}:1: EMAIL: {ADDRESS}"])
+
+    def test_version_like_tokens_are_not_emails(self):
+        path = self.write("a.md", "uses actions/checkout@" + "v4.1.1 and pkg@" + "1.2.3 and name@" + "v4.1.1\n")
+        self.assertEqual(check_privacy.scan([path], self.allowlist("")), [])
+
+    def test_dotted_quad_domain_is_still_an_email(self):
+        path = self.write("a.md", "http://user@" + "127.0.0.1/x\n")
+        self.assertEqual(check_privacy.scan([path], self.allowlist("")), [f"{path}:1: EMAIL: user@" + "127.0.0.1"])
+        self.assertEqual(check_privacy.scan([path], self.allowlist("EMAIL @" + "127.0.0.1")), [])
 
     def test_allows_allowlisted_domain_and_address(self):
         allow = self.allowlist("EMAIL @example.com\nEMAIL noreply@github.com\n")
@@ -74,8 +109,9 @@ class ScanTests(PrivacyCheckTestCase):
 
     def test_allows_allowlisted_home_prefix(self):
         allow = self.allowlist("HOME_PATH /home/u/\n")
-        path = self.write("a.md", "/ho" + "me/u/.claude/x\n" + LINUX_HOME + "\n")
-        self.assertEqual(check_privacy.scan([path], allow), [f"{path}:2: HOME_PATH: {LINUX_HOME}"])
+        path = self.write("a.md", "/ho" + "me/u/.claude/x\n" + LINUX_HOME + "\ncd /ho" + "me/u\nand /ho" + "me/ubuntu/x\n")
+        self.assertEqual(check_privacy.scan([path], allow),
+                         [f"{path}:2: HOME_PATH: {LINUX_HOME}", f"{path}:4: HOME_PATH: /ho" + "me/ubuntu/x"])
 
     def test_clean_file_returns_no_hits(self):
         path = self.write("a.md", "Nothing private here: ~/.config/tool/key, docs/x.md, docs/home/page/x.md and 3 projects.\n")
@@ -86,12 +122,25 @@ class ScanTests(PrivacyCheckTestCase):
         other = self.write("other.md", ADDRESS + "\n")
         self.assertEqual(check_privacy.scan(own + [other], self.allowlist("")), [f"{other}:1: EMAIL: {ADDRESS}"])
 
-    def test_skips_files_that_are_not_utf8_text(self):
-        nul = self.dir / "nul.bin"
-        nul.write_bytes(b"\x00" + ADDRESS.encode() + b"\n")
-        latin = self.dir / "latin.txt"
-        latin.write_bytes(b"\xff\xfe " + ADDRESS.encode() + b"\n")
-        self.assertEqual(check_privacy.scan([nul, latin], self.allowlist("")), [])
+    def test_skips_a_file_with_a_nul_byte_in_its_first_8_kb(self):
+        path = self.dir / "nul.bin"
+        path.write_bytes(b"\x00" + ADDRESS.encode() + b"\n")
+        self.assertEqual(check_privacy.scan([path], self.allowlist("")), [])
+
+    def test_scans_text_with_a_nul_byte_after_the_first_8_kb(self):
+        path = self.dir / "late.txt"
+        path.write_bytes(b"ok\n" + b"x" * 9000 + b"\x00\n" + ADDRESS.encode() + b"\n")
+        self.assertEqual(check_privacy.scan([path], self.allowlist("")), [f"{path}:3: EMAIL: {ADDRESS}"])
+
+    def test_scans_latin1_text(self):
+        path = self.dir / "latin.txt"
+        path.write_bytes(b"caf\xe9\nwrite to " + ADDRESS.encode() + b"\n")
+        self.assertEqual(check_privacy.scan([path], self.allowlist("")), [f"{path}:2: EMAIL: {ADDRESS}"])
+
+    def test_scans_utf16_text_with_a_bom(self):
+        path = self.dir / "utf16.txt"
+        path.write_bytes(("caf\u00e9\n" + ADDRESS + "\n").encode("utf-16"))
+        self.assertEqual(check_privacy.scan([path], self.allowlist("")), [f"{path}:2: EMAIL: {ADDRESS}"])
 
 
 class AllowlistTests(PrivacyCheckTestCase):
@@ -106,6 +155,14 @@ class AllowlistTests(PrivacyCheckTestCase):
                     self.allowlist(text)
 
 
+    def test_home_path_prefix_must_end_in_a_separator(self):
+        for text in ("# ok\nHOME_PATH /ho" + "me/u\n", "# ok\nHOME_PATH C:\\Us" + "ers\\u\n"):
+            with self.subTest(text=text):
+                with self.assertRaisesRegex(ValueError, "line 2.*end in"):
+                    self.allowlist(text)
+        self.assertEqual(self.allowlist("HOME_PATH C:\\Us" + "ers\\u\\\n"), {"EMAIL": set(), "HOME_PATH": {"C:\\Us" + "ers\\u\\"}})
+
+
 class MainTests(PrivacyCheckTestCase):
     def test_main_exit_codes(self):
         clean = self.write("clean.md", "Nothing private here.\n")
@@ -114,12 +171,51 @@ class MainTests(PrivacyCheckTestCase):
         code, out = self.run_main([str(dirty)])
         self.assertEqual((code, out), (1, f"{dirty}:1: EMAIL: {ADDRESS}\n"))
 
-    def test_main_lets_a_broken_allowlist_surface(self):
+    def test_main_exits_2_on_a_malformed_allowlist(self):
         clean = self.write("clean.md", "Nothing private here.\n")
         broken = self.write("broken.txt", "example.com\n")
         with mock.patch.object(check_privacy, "ALLOWLIST", broken):
-            with self.assertRaisesRegex(ValueError, "line 1"):
-                self.run_main([str(clean)])
+            code, out = self.run_main([str(clean)])
+        self.assertEqual((code, out), (2, ""))
+        self.assertRegex(self.stderr, r"^check_privacy: .*line 1.*\n$")
+
+    def test_main_exits_2_on_a_missing_allowlist(self):
+        clean = self.write("clean.md", "Nothing private here.\n")
+        with mock.patch.object(check_privacy, "ALLOWLIST", self.dir / "gone.txt"):
+            code, out = self.run_main([str(clean)])
+        self.assertEqual((code, out), (2, ""))
+        self.assertRegex(self.stderr, r"^check_privacy: .*allowlist.*\n$")
+
+    def test_main_exits_2_on_a_bad_home_path_prefix_in_the_allowlist(self):
+        clean = self.write("clean.md", "Nothing private here.\n")
+        bad = self.write("bad.txt", "HOME_PATH /ho" + "me/u\n")
+        with mock.patch.object(check_privacy, "ALLOWLIST", bad):
+            code, _ = self.run_main([str(clean)])
+        self.assertEqual(code, 2)
+        self.assertIn("line 1", self.stderr)
+
+    def test_main_exits_2_on_a_missing_path(self):
+        dirty = self.write("dirty.md", ADDRESS + "\n")
+        code, out = self.run_main([str(dirty), str(self.dir / "nope.md")])
+        self.assertEqual((code, out), (2, ""))
+        self.assertEqual(self.stderr, f"check_privacy: no such path: {self.dir / 'nope.md'}\n")
+
+    def test_main_scans_a_directory_argument_recursively_and_skips_dot_git(self):
+        self.write("tree/clean.md", "Nothing private here.\n")
+        self.write("tree/a/deep/b.md", ADDRESS + "\n")
+        self.write("tree/.git/config", ADDRESS + "\n")
+        code, out = self.run_main([str(self.dir / "tree")])
+        self.assertEqual((code, out), (1, f"{self.dir / 'tree' / 'a' / 'deep' / 'b.md'}:1: EMAIL: {ADDRESS}\n"))
+
+    def test_main_exits_2_outside_a_git_checkout(self):
+        before = Path.cwd()
+        os.chdir(self.dir)
+        try:
+            code, out = self.run_main([])
+        finally:
+            os.chdir(before)
+        self.assertEqual((code, out), (2, ""))
+        self.assertIn("git checkout", self.stderr)
 
     def make_repo(self):
         repo = self.dir / "repo"

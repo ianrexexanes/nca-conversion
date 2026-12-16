@@ -919,10 +919,8 @@ class PublicWordingTests(unittest.TestCase):
         private_skill = "ian" + "-voice"
         hits = []
         for name in self.public_files():
-            if name in self.OWNER_NAME_EXEMPT:
-                continue
             for number, line in enumerate((ROOT / name).read_text(encoding="utf-8").splitlines(), 1):
-                if owner.search(line) or private_skill in line:
+                if (owner.search(line) and name not in self.OWNER_NAME_EXEMPT) or private_skill in line:
                     hits.append(f"{name}:{number}")
         self.assertEqual(hits, [])
 

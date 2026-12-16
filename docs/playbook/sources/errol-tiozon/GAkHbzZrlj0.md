@@ -14,7 +14,7 @@ studied: "2026-12-16"
 | # | Rule (our words) | Kind | Page types | Models | Example | At | Speaker's claim? |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Build a landing page as a single page with one action and no menu or other links, so a visitor has one path to follow instead of wandering off. | structure | landing page | all | A signup page with only a form and a button, compared to an airport queue versus a mall with many doors | [03:01](https://youtu.be/GAkHbzZrlj0?t=181) | no |
-| 2 | Send paid ad traffic to a landing page rather than a full site; one focused conversion keeps the visitor from getting confused, and the spend can be tied back to returns. | structure | landing page | all | none | [01:33](https://youtu.be/GAkHbzZrlj0?t=93) | no |
+| 2 | Point paid ad traffic at a dedicated landing page, not the full site; one focused conversion keeps the visitor from getting confused, and the spend can be tied back to returns. | structure | landing page | all | none | [01:33](https://youtu.be/GAkHbzZrlj0?t=93) | no |
 | 3 | State a clear promise first: a plain headline and an offer that tells the visitor what they get. | copy | landing page | all | none | [05:57](https://youtu.be/GAkHbzZrlj0?t=357) | no |
 | 4 | Show proof near the promise: testimonials, logos of partners or places featured, case studies and stats, so the visitor can tell the offer works. | psychology | landing page, case study | all | none | [06:08](https://youtu.be/GAkHbzZrlj0?t=368) | no |
 | 5 | Paint the picture of the result: stories, features turned into benefits, answers to objections and a before-and-after transformation, so the visitor sees it is for them. | copy | landing page | all | none | [06:36](https://youtu.be/GAkHbzZrlj0?t=396) | no |

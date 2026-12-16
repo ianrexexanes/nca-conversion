@@ -71,12 +71,12 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | ThrillX | 2bFkI0iTxzE | How to Create a High Converting Landing Page in 2025 | 2025-12-09 | 22 | studied |  |
 | ThrillX | CNRiNz0YYlM | Alex Hormozi's Advice on Landing Pages | 2025-12-09 | 18 | studied |  |
 | ThrillX | hsUq8BfgEUo | Give me 8 minutes, and I’ll improve your site conversion rate by 110%... | 2025-12-09 | 8 | studied |  |
-| ThrillX | eWWOJL1y8Qw | The BEST Conversion Rate Optimization Tutorial for Ecommerce in 2025 | 2025-12-09 | 38 | queued |  |
-| ThrillX | KneaEGicMZ4 | 4 Proven Steps to Build a MILLION DOLLAR Landing Page | 2025-12-09 | 26 | queued |  |
-| ThrillX | 6UUMjp_UuzQ | I’ve built 400+ landing pages and learned this... | 2025-12-09 | 34 | queued |  |
-| ThrillX | lHB-8fPinIQ | 11 Landing Page Tricks To Get More Sales INSTANTLY | 2025-12-09 | 32 | queued |  |
-| ThrillX | 7cQOtkbZF7c | The Easiest CRO Tweaks To Boost Ecommerce Sales | 2024-12-09 | 13 | queued |  |
-| ThrillX | UUlV-DKNfHw | How to Design Ecommerce Product Pages That Actually Convert | 2024-12-09 | 20 | queued |  |
+| ThrillX | eWWOJL1y8Qw | The BEST Conversion Rate Optimization Tutorial for Ecommerce in 2025 | 2025-12-09 | 38 | studied |  |
+| ThrillX | KneaEGicMZ4 | 4 Proven Steps to Build a MILLION DOLLAR Landing Page | 2025-12-09 | 26 | studied |  |
+| ThrillX | 6UUMjp_UuzQ | I’ve built 400+ landing pages and learned this... | 2025-12-09 | 34 | studied |  |
+| ThrillX | lHB-8fPinIQ | 11 Landing Page Tricks To Get More Sales INSTANTLY | 2025-12-09 | 32 | studied |  |
+| ThrillX | 7cQOtkbZF7c | The Easiest CRO Tweaks To Boost Ecommerce Sales | 2024-12-09 | 13 | studied |  |
+| ThrillX | UUlV-DKNfHw | How to Design Ecommerce Product Pages That Actually Convert | 2024-12-09 | 20 | studied |  |
 | ThrillX | U_Jr8dQ3y6M | GymShark's Landing Page Sucks... Here's How I'd Fix It | 2024-12-09 | 19 | queued |  |
 | ThrillX | 8tENDVU-5co | Watch Me Double This Pet Brand's Conversion Rate on Shopify | 2024-12-09 | 22 | queued |  |
 | ThrillX | K8mFlN8PLK4 | CRO Is Changing In 2025… Here’s Everything You Need To Know | 2024-12-09 | 13 | queued |  |
@@ -103,13 +103,13 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | Errol Tiozon | iaXZNhvVf9k | How to Stay Ahead as a Conversion Designer in 2026 | 2025-12-09 | 25 | skipped | freelancing talk |
 | Errol Tiozon | 1vS3r3pws8Q | How She Went from Selling Fish to Designing Landing Pages & Funnels | 2025-12-09 | 57 | skipped | member story |
 | Errol Tiozon | QDVgrs8vE-g | How I Structure my Offers to Attract Top-Tier Landing Page Design Clients | 2025-12-09 | 18 | skipped | freelancing talk |
-| Errol Tiozon | Ei--GWGTSac | Landing Page Categories inside Systeme IO | 2025-12-09 | 15 | queued |  |
+| Errol Tiozon | Ei--GWGTSac | Landing Page Categories inside Systeme IO | 2025-12-09 | 15 | studied |  |
 | Errol Tiozon | GRnXbQIhYs8 | How She Made 1 Million Pesos in less than a Year as A Landing Page Designer | 2025-12-09 | 78 | skipped | member story |
 | Errol Tiozon | ZKZJlnzmGRM | How His Hesitation Led Him to His Biggest Win in the Most Unexpected Way | 2025-12-09 | 73 | skipped | member story |
 | Errol Tiozon | I8jT2QWJGIs | The Visionary Behind Highlevel Pilipinas & Salig AI | 2025-12-09 | 79 | skipped | member story |
 | Errol Tiozon | ue3PmofAc1k | How Investing in Herself Led to Endless Opportunities | 2025-12-09 | 82 | skipped | member story |
 | Errol Tiozon | S8s13raWI0Y | Why Mika left her job and pursued Landing Page Design Full-time | 2025-12-09 | 63 | skipped | member story |
-| Errol Tiozon | GAkHbzZrlj0 | Answering the Top Common Landing Page Questions (TAGALOG) | 2025-12-09 | 55 | queued |  |
+| Errol Tiozon | GAkHbzZrlj0 | Answering the Top Common Landing Page Questions (TAGALOG) | 2025-12-09 | 55 | studied |  |
 | Errol Tiozon | OeXCJQWr688 | Trends in Business of Landing Page Design in 2025 (TAGALOG) | 2025-12-09 | 96 | skipped | freelancing talk |
 | Errol Tiozon | SrTE7ZbNzIg | Landing Page VS Website VS Funnels | 2024-12-09 | 12 | queued |  |
 | Errol Tiozon | ZTRGyqwPbuk | I Interviewed This Successful Landing Page Designer - Mika Nomura | 2024-12-09 | 57 | skipped | member story |

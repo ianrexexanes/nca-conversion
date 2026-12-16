@@ -1,0 +1,40 @@
+---
+title: "If I Wanted to Create a Landing Page in 2025, I’d Do This"
+channel: "ThrillX"
+video_id: "-dqF9P2qf_8"
+url: "https://youtu.be/-dqF9P2qf_8"
+published: "2025-12-09"
+length_min: 12
+language: "en"
+studied: "2026-12-16"
+---
+
+# Video notes
+
+| # | Rule (our words) | Kind | Page types | Models | Example | At | Speaker's claim? |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Before designing, write down the buyer's pains, wants, goals and motives, and map their path from first thought of a solution to the decision; a page built on that understanding beats one assembled from generic sections. | intake | landing page | all | Personas and journey maps produced as agency deliverables | [00:40](https://youtu.be/-dqF9P2qf_8?t=40) | no |
+| 2 | Shape the page around where the visitor comes from and how aware they are: social-ad visitors who barely know the problem need education and trust first, while search visitors who already want a solution can meet a direct page. | intake | landing page | all | A search-ranked page with the lead form at the very top, against a social-ad page that teaches first | [01:14](https://youtu.be/-dqF9P2qf_8?t=74) | no |
+| 3 | Even on a direct page, keep every section selling the value, the proof and the trust, so the next step feels easy. | structure | landing page | all | none | [01:55](https://youtu.be/-dqF9P2qf_8?t=115) | no |
+| 4 | For consumer offers, lead with a strong hook and strong product imagery, plenty of proof and value sections, and a smooth top-to-bottom guide. | structure | landing page, product page | D2C e-commerce | none | [02:11](https://youtu.be/-dqF9P2qf_8?t=131) | no |
+| 5 | For business buyers, sell trust and results: many value and proof sections, case studies, thought-leadership material, and a very easy way to get in touch. | structure | landing page, case study | B2B services and lead-gen | none | [02:21](https://youtu.be/-dqF9P2qf_8?t=141) | no |
+| 6 | Sketch the page layout in a design tool before any build begins, so structure is settled before development. | structure | landing page | all | none | [02:37](https://youtu.be/-dqF9P2qf_8?t=157) | no |
+| 7 | Treat the first screen as the one section every visitor sees; the speaker says about 60% never scroll past it, so it must carry the case on its own. | structure | landing page, homepage | all | none | [03:05](https://youtu.be/-dqF9P2qf_8?t=185) | yes |
+| 8 | Do not use the headline to describe what the company does; vague, jargon-heavy lines waste the most valuable space and the ad spend behind them. | copy | landing page, homepage | all | Many real pages with empty descriptive headlines | [03:17](https://youtu.be/-dqF9P2qf_8?t=197) | no |
+| 9 | Write the headline as the single strongest benefit that answers "why should I care", the thing that makes a reader want to buy at once. | copy | landing page | all | Pages whose headline immediately hooks with an incentive | [03:44](https://youtu.be/-dqF9P2qf_8?t=224) | no |
+| 10 | Make headlines concrete with numbers and a time frame for the result; the speaker says these won most of their agency A/B tests. | copy | landing page | all | none | [04:07](https://youtu.be/-dqF9P2qf_8?t=247) | yes |
+| 11 | Use the subheadline to say who you are and how you deliver the headline's promise, built around what sets you apart from rivals. | copy | landing page, homepage | all | none | [04:21](https://youtu.be/-dqF9P2qf_8?t=261) | no |
+| 12 | Compact the first screen so more information shows without crowding: cut big blank areas, oversized images and bulky header navigation so nobody scrolls for essentials. The speaker reports 60 to 80% conversion lifts from this one change for SaaS and store clients. | design | landing page, homepage | B2B services and lead-gen, SaaS and sign-up, D2C e-commerce | A poor page where the image and navigation ate the screen, and B2B pages with needless white space | [04:39](https://youtu.be/-dqF9P2qf_8?t=279) | yes |
+| 13 | Fit these into the first screen on desktop and mobile: about two kinds of social proof, a picture or video backing the value claim, a large benefit-worded button, and fear-reducers such as a money-back promise or free trial. | structure | landing page, homepage | all | none | [05:31](https://youtu.be/-dqF9P2qf_8?t=331) | no |
+| 14 | Apply the first-screen principles together; the speaker reports a bootcamp client gained 132% more qualified leads and a store client gained 64% conversions and 72% revenue per visitor. | structure | landing page | Bookings and enrolments, D2C e-commerce | Before and after redesigns for an education bootcamp and an online store | [05:52](https://youtu.be/-dqF9P2qf_8?t=352) | yes |
+| 15 | Plan the whole page from a proven section framework rather than designing each block from scratch; adapt it to each audience since no two pages are identical. | structure | landing page | all | The agency's own reusable framework for B2B and stores | [06:28](https://youtu.be/-dqF9P2qf_8?t=388) | no |
+| 16 | Put the benefit in every section headline, because the speaker says people read about a fifth of the text and skim the rest; the headlines alone should tell the story. | copy | landing page, all pages | all | A B2B page whose headlines said nothing, against a rewrite where each stated the end benefit | [06:53](https://youtu.be/-dqF9P2qf_8?t=413) | yes |
+| 17 | Place a call-to-action button in every section so a visitor can convert at any point, even when the navigation already has one. | structure | landing page | all | none | [07:34](https://youtu.be/-dqF9P2qf_8?t=454) | no |
+| 18 | Build the B2B contact section as one benefit-led headline (not "contact us" or "let's talk"), three or four extra benefit points, proof beside the form, and a single vertical stack for the fields. | structure | landing page, contact and forms | B2B services and lead-gen | A contact block layout the agency A/B tested many times | [07:50](https://youtu.be/-dqF9P2qf_8?t=470) | no |
+| 19 | On store pages, guide the shopper step by step toward adding to cart and confirm the add at once with a sliding cart drawer. | ecommerce-mechanics | product page, cart and checkout | D2C e-commerce | A slide-out cart showing the added item | [08:17](https://youtu.be/-dqF9P2qf_8?t=497) | no |
+| 20 | Watch free session recordings (scroll depth, clicks) on the live page to find fixes. | testing | all pages | all | A free recording and heatmap tool | [08:34](https://youtu.be/-dqF9P2qf_8?t=514) | no |
+| 21 | Pair recordings with short paid user tests that explain why people hesitate: set screening questions to match the ideal customer and run about three to five testers for most of the patterns; the speaker cites about 45 dollars per tester. | testing | landing page | all | Testers narrating first impressions and then trying add to cart or the form | [08:55](https://youtu.be/-dqF9P2qf_8?t=535) | yes |
+| 22 | Run on-page surveys that ask what nearly stopped a visitor from buying or submitting, and after conversion ask what drove them and what worried them. | testing | product page, landing page, thank-you and post-purchase | D2C e-commerce, B2B services and lead-gen, SaaS and sign-up | Friction surveys for stores and post-purchase surveys for service or software businesses | [09:34](https://youtu.be/-dqF9P2qf_8?t=574) | no |
+| 23 | Use visual hierarchy, meaning size, colour, font and weight, so the points you want noticed stand out and lesser items stay quiet. | design | all pages | all | A page with no hierarchy compared to one with a clear top-to-bottom flow | [10:03](https://youtu.be/-dqF9P2qf_8?t=603) | no |
+| 24 | Think of the page as a salesperson: the ad or search result only earns the click, and the page must do the selling. | psychology | landing page | all | none | [10:40](https://youtu.be/-dqF9P2qf_8?t=640) | no |
+| 25 | Open by acknowledging the prospect's pain, then present the offer as the fix, and spend the lower page on proof and value sections that show why you are the best choice. | copy | landing page | all | none | [11:06](https://youtu.be/-dqF9P2qf_8?t=666) | no |

@@ -55,14 +55,14 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | ThrillX | vwhR2M0SQtI | The Best Landing Page Structure for 2026 | 2026-01-09 | 17 | studied |  |
 | ThrillX | nl9tqxzNk7E | Watch Me Fix This Business Owner's Landing Page in 19 Minutes | 2026-01-09 | 19 | studied |  |
 | ThrillX | usNJksomiYk | aesthetic landing page blueprint [for leads + conversions] | 2025-12-09 | 20 | studied |  |
-| ThrillX | K_5tY7QJXvE | I Studied 1,000 Landing Pages, This Stops Them Making Money | 2025-12-09 | 24 | queued |  |
-| ThrillX | Qgtq-xxA00I | Brutally Honest Landing Page Advice from Alex Hormozi | 2025-12-09 | 25 | queued |  |
-| ThrillX | PcwuZJNJny4 | I Studied 1000 Landing Pages, Here's What Works in 2026 | 2025-12-09 | 17 | queued |  |
-| ThrillX | 1AAcCET2Hiw | The Only Landing Page Guide You'll Ever Need | 2025-12-09 | 81 | queued |  |
-| ThrillX | iiUsnjUu5PE | Copy This Landing Page, It'll Blow Up Your Business | 2025-12-09 | 13 | queued |  |
-| ThrillX | Mljd2UsicAY | Increase Your Conversion Rate INSTANTLY With This CRO Concept [Ecommerce 2025] | 2025-12-09 | 17 | queued |  |
-| ThrillX | Rl-Tx58lDu0 | Give me 8 mins, and I’ll increase your conversion rate by 176% | 2025-12-09 | 9 | queued |  |
-| ThrillX | -dqF9P2qf_8 | If I Wanted to Create a Landing Page in 2025, I’d Do This | 2025-12-09 | 12 | queued |  |
+| ThrillX | K_5tY7QJXvE | I Studied 1,000 Landing Pages, This Stops Them Making Money | 2025-12-09 | 24 | studied |  |
+| ThrillX | Qgtq-xxA00I | Brutally Honest Landing Page Advice from Alex Hormozi | 2025-12-09 | 25 | studied |  |
+| ThrillX | PcwuZJNJny4 | I Studied 1000 Landing Pages, Here's What Works in 2026 | 2025-12-09 | 17 | studied |  |
+| ThrillX | 1AAcCET2Hiw | The Only Landing Page Guide You'll Ever Need | 2025-12-09 | 81 | studied |  |
+| ThrillX | iiUsnjUu5PE | Copy This Landing Page, It'll Blow Up Your Business | 2025-12-09 | 13 | studied |  |
+| ThrillX | Mljd2UsicAY | Increase Your Conversion Rate INSTANTLY With This CRO Concept [Ecommerce 2025] | 2025-12-09 | 17 | studied |  |
+| ThrillX | Rl-Tx58lDu0 | Give me 8 mins, and I’ll increase your conversion rate by 176% | 2025-12-09 | 9 | studied |  |
+| ThrillX | -dqF9P2qf_8 | If I Wanted to Create a Landing Page in 2025, I’d Do This | 2025-12-09 | 12 | studied |  |
 | ThrillX | y2BWcqdH7bA | 32 Landing Page Tricks To Get More Leads INSTANTLY | 2025-12-09 | 27 | queued |  |
 | ThrillX | nI9gXo9OZP8 | Why Beautiful Landing Pages Don’t Convert | 2025-12-09 | 15 | queued |  |
 | ThrillX | Fe32Q1It8X8 | How to create a killer landing page (to explode your business) | 2025-12-09 | 9 | queued |  |

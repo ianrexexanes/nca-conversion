@@ -27,14 +27,14 @@ yt-dlp --skip-download --write-auto-subs --sub-langs ".*-orig" --sub-format vtt 
 | ThrillX | s_wGr2TYeHU | If You Don't Understand Psychology, You Don't Understand Landing Pages | 2026-08-09 | 10 | studied |  |
 | ThrillX | tAzpvg0TDZc | How To Build The PERFECT Landing Page | 2026-07-09 | 24 | studied |  |
 | ThrillX | Gsltg3BdDU4 | If You Only Watch One Landing Page Video, Make It This | 2026-07-09 | 22 | studied |  |
-| ThrillX | A0WEJao8MoA | Brutally Honest Advice About Landing Pages in 15 Minutes | 2026-06-09 | 15 | queued |  |
-| ThrillX | Fev1MgT8ndM | The Only CRO Video You Will Ever Need | 2026-06-09 | 59 | queued |  |
-| ThrillX | _xo8LLa2JUY | I studied 1000 landing pages and learned this | 2026-06-09 | 11 | queued |  |
-| ThrillX | ELhTIZXlgjo | speedrunning a landing page from scratch (i show everything) | 2026-06-09 | 170 | queued |  |
-| ThrillX | qGJG7nLPd8w | The Psychology of High Converting Landing Pages | 2026-05-09 | 8 | queued |  |
-| ThrillX | zA0B-VwOPn4 | Alex Hormozi's Landing Page Strategy for 2026 | 2026-05-09 | 14 | queued |  |
-| ThrillX | D4Bl1erYxgo | The World's Shortest Landing Page Guide You Will Ever Need | 2026-04-09 | 2 | queued |  |
-| ThrillX | 1gvPLQzrbmM | The NEW Way Of Landing Pages in 2026 | 2026-03-09 | 22 | queued |  |
+| ThrillX | A0WEJao8MoA | Brutally Honest Advice About Landing Pages in 15 Minutes | 2026-06-09 | 15 | studied |  |
+| ThrillX | Fev1MgT8ndM | The Only CRO Video You Will Ever Need | 2026-06-09 | 59 | studied |  |
+| ThrillX | _xo8LLa2JUY | I studied 1000 landing pages and learned this | 2026-06-09 | 11 | studied |  |
+| ThrillX | ELhTIZXlgjo | speedrunning a landing page from scratch (i show everything) | 2026-06-09 | 170 | studied |  |
+| ThrillX | qGJG7nLPd8w | The Psychology of High Converting Landing Pages | 2026-05-09 | 8 | studied |  |
+| ThrillX | zA0B-VwOPn4 | Alex Hormozi's Landing Page Strategy for 2026 | 2026-05-09 | 14 | studied |  |
+| ThrillX | D4Bl1erYxgo | The World's Shortest Landing Page Guide You Will Ever Need | 2026-04-09 | 2 | studied |  |
+| ThrillX | 1gvPLQzrbmM | The NEW Way Of Landing Pages in 2026 | 2026-03-09 | 22 | studied |  |
 | ThrillX | 7GDH-evwb_0 | Outdated Landing Page Advice to STOP in 2026 | 2026-03-09 | 16 | queued |  |
 | ThrillX | vySA02B8SLE | How To Build a Landing Page SO Premium They Beg You To Buy | 2026-03-09 | 14 | queued |  |
 | ThrillX | lU6fBv5B44k | The $1M Landing Page That Works For Any Business | 2026-02-09 | 20 | queued |  |

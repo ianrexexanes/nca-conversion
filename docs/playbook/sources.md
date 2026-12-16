@@ -195,4 +195,4 @@ yt-dlp --skip-download --write-auto-subs --sub-langs ".*-orig" --sub-format vtt 
 | Errol Tiozon | FgDZoxyWBbQ | How to design a Killer Sales page | 2019-12-09 | 7 | skipped | page craft, not in the 0.5.0 study set (next refresh) |
 | Errol Tiozon | qq_J_0NUcuE | What is conversion rate optimization | 2019-12-09 | 3 | skipped | page craft, not in the 0.5.0 study set (next refresh) |
 | Errol Tiozon | vfbftJ-LV8c | Website VS Landing page and what to choose for your business | 2019-12-09 | 4 | skipped | page craft, not in the 0.5.0 study set (next refresh) |
-| Errol Tiozon | checklist | 304+ Comprehensive Shopify Optimization Checklist | — | — | queued | 318 items in 9 page folders, counted 2026-12-09: home page 21, category 29, product 69, cart 25, checkout 38, thank-you 8, general 45, paid-ad landing page 76, ad-to-landing alignment 7 |
+| Errol Tiozon | checklist | 304+ Comprehensive Shopify Optimization Checklist | — | — | studied | 318 items in 9 page folders, counted 2026-12-09: home page 21, category 29, product 69, cart 25, checkout 38, thank-you 8, general 45, paid-ad landing page 76, ad-to-landing alignment 7 |

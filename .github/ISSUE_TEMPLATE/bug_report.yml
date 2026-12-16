@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in the plugin does not work as its text says.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not paste a client's page text, a private URL, an API key or a token into this form.
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      description: The version in `.claude-plugin/plugin.json` of your install.
+      placeholder: "0.4.1"
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command you ran
+      description: For example `/nca-conversion:cro audit` or `/nca-conversion:cro doctor`.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Paste the error or the output lines that look wrong.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Your setup
+      description: Operating system, Python version and Claude Code version. The output of `/nca-conversion:cro doctor` helps.
+    validations:
+      required: false

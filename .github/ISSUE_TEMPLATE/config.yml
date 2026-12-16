@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the troubleshooting page first
+    url: https://github.com/ianrexexanes/nca-conversion/blob/main/docs/TROUBLESHOOTING.md
+    about: Many setup and "could not check" problems are explained there.

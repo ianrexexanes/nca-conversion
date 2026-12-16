@@ -9,6 +9,11 @@ import tempfile
 import unittest
 from pathlib import Path
 
+try:
+    import yaml
+except ImportError:
+    yaml = None
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import check_frontmatter  # noqa: E402
@@ -2931,6 +2936,97 @@ class ReferenceTextRound3Tests(unittest.TestCase):
     def test_the_report_says_the_time_can_read_late(self):
         step = self.ref("form.md", 8)
         self.assertIn("The time can read up to 0.4 seconds late when the form shows its change before its request starts.", step)
+
+
+class OpenSourceFilesTests(unittest.TestCase):
+    """The open-source file set: it exists and carries what a public project needs."""
+
+    FORMS = ("bug_report", "feature_idea", "niche_not_covered")
+
+    def text(self, name):
+        return (ROOT / name).read_text(encoding="utf-8")
+
+    def top_keys(self, name):
+        """Top-level keys of a YAML file, by a stdlib line scan: an unindented `key:` outside a block scalar."""
+        return {m.group(1) for m in re.finditer(r"^([A-Za-z][\w-]*):", self.text(name), re.M)}
+
+    def test_every_open_source_file_exists(self):
+        for name in ("CHANGELOG.md", "CONTRIBUTING.md", "CONTRIBUTORS.md", "CODE_OF_CONDUCT.md", "CITATION.cff", "PRIVACY.md",
+                     ".github/ISSUE_TEMPLATE/config.yml", "docs/ARCHITECTURE.md", "docs/COMMANDS.md", "docs/INSTALLATION.md",
+                     "docs/TROUBLESHOOTING.md", "docs/MIGRATION-0.4-to-0.5.md",
+                     *(".github/ISSUE_TEMPLATE/%s.yml" % f for f in self.FORMS)):
+            self.assertTrue((ROOT / name).is_file(), name)
+
+    def test_citation_has_the_required_keys_by_line_scan(self):
+        keys = self.top_keys("CITATION.cff")
+        for key in ("cff-version", "message", "title", "authors", "license", "repository-code"):
+            self.assertIn(key, keys)
+        self.assertRegex(self.text("CITATION.cff"), r"(?m)^title:\s*[\"']?nca-conversion[\"']?\s*$")
+        self.assertRegex(self.text("CITATION.cff"), r"(?m)^license:\s*MIT\s*$")
+
+    def test_citation_carries_no_release_fields_yet(self):
+        keys = self.top_keys("CITATION.cff")
+        self.assertNotIn("version", keys)
+        self.assertNotIn("date-released", keys)
+
+    @unittest.skipUnless(yaml, "PyYAML not installed")
+    def test_citation_parses_as_yaml(self):
+        data = yaml.safe_load(self.text("CITATION.cff"))
+        self.assertEqual(data["title"], "nca-conversion")
+        self.assertEqual(data["license"], "MIT")
+        self.assertTrue(data["authors"])
+        self.assertNotIn("version", data)
+        self.assertNotIn("date-released", data)
+
+    def test_issue_forms_carry_name_description_body_by_line_scan(self):
+        for form in self.FORMS:
+            keys = self.top_keys(".github/ISSUE_TEMPLATE/%s.yml" % form)
+            for key in ("name", "description", "body"):
+                self.assertIn(key, keys, form)
+
+    @unittest.skipUnless(yaml, "PyYAML not installed")
+    def test_issue_forms_parse_as_yaml(self):
+        for form in self.FORMS:
+            data = yaml.safe_load(self.text(".github/ISSUE_TEMPLATE/%s.yml" % form))
+            for key in ("name", "description", "body"):
+                self.assertIn(key, data, form)
+            for item in data["body"]:
+                self.assertIn(item["type"], ("markdown", "input", "textarea", "dropdown", "checkboxes"), form)
+        data = yaml.safe_load(self.text(".github/ISSUE_TEMPLATE/config.yml"))
+        self.assertIn("blank_issues_enabled", data)
+
+    def test_the_template_chooser_config_has_the_blank_issue_key(self):
+        self.assertIn("blank_issues_enabled", self.top_keys(".github/ISSUE_TEMPLATE/config.yml"))
+
+    def test_niche_form_asks_for_the_niche_the_page_type_and_an_example_site(self):
+        text = self.text(".github/ISSUE_TEMPLATE/niche_not_covered.yml").lower()
+        for word in ("niche", "page type", "example site"):
+            self.assertIn(word, text)
+
+    def test_changelog_has_a_heading_for_every_version(self):
+        text = self.text("CHANGELOG.md")
+        self.assertRegex(text, r"(?m)^## \[?0\.5\.0\]?.*Unreleased")
+        for version in ("0.4.1", "0.4.0", "0.3.0", "0.2.1", "0.2.0", "0.1.0"):
+            self.assertRegex(text, r"(?m)^## \[?%s\]?" % re.escape(version))
+
+    def test_contributing_names_the_privacy_check_issues_and_the_test_command(self):
+        text = self.text("CONTRIBUTING.md")
+        self.assertIn("scripts/check_privacy.py", text)
+        self.assertIn("GitHub Issues", text)
+        self.assertIn("python3 -m unittest -v scripts.test_repo", text)
+
+    def test_privacy_names_every_outbound_host(self):
+        text = self.text("PRIVACY.md")
+        self.assertIn("googleapis.com", text)
+        self.assertIn("PageSpeed Insights", text)
+        self.assertIn("clarity.ms", text)
+        self.assertIn("Microsoft Clarity", text)
+        self.assertIn("~/.config/nca-conversion/pagespeed.key", text)
+
+    def test_code_of_conduct_carries_the_contact_placeholder(self):
+        text = self.text("CODE_OF_CONDUCT.md")
+        self.assertIn("[CONTACT: set by the maintainer before release]", text)
+        self.assertIn("Contributor Covenant", text)
 
 
 if __name__ == "__main__":

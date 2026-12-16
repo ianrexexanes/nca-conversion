@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: nca-conversion
+type: software
+abstract: "A Claude Code plugin for conversion-centred landing page work: audience research, offer design, page copy, conversion audits, copy editing, hooks and design handoff."
+authors:
+  - given-names: Ian Rex
+    family-names: Exanes
+license: MIT
+repository-code: "https://github.com/ianrexexanes/nca-conversion"
+url: "https://github.com/ianrexexanes/nca-conversion"
+keywords:
+  - cro
+  - copywriting
+  - landing-pages
+  - conversion
+  - claude-code-plugin

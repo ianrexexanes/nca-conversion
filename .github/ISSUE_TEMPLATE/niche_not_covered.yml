@@ -1,0 +1,36 @@
+name: Niche not covered
+description: The plugin gives weak or wrong guidance for a kind of business or page.
+title: "[Niche]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when a business or page type is handled badly. Only name public sites, never a client's.
+  - type: input
+    id: niche
+    attributes:
+      label: Niche
+      description: The kind of business, for example "dental clinics" or "B2B payroll software".
+    validations:
+      required: true
+  - type: input
+    id: page_type
+    attributes:
+      label: Page type
+      description: For example home page, service page, product page, booking page or lead magnet page.
+    validations:
+      required: true
+  - type: input
+    id: example_site
+    attributes:
+      label: Example site
+      description: The address of a public site in this niche that shows the problem.
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: textarea
+    id: what_is_off
+    attributes:
+      label: What the plugin gets wrong or leaves out
+    validations:
+      required: true

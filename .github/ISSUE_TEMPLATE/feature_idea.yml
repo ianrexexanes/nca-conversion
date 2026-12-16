@@ -1,0 +1,28 @@
+name: Feature idea
+description: Suggest something the plugin could do.
+title: "[Idea]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem first. A fix you have in mind can come after.
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What are you trying to do for a page or a client that the plugin does not help with today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What would you like the plugin to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What you do today instead
+    validations:
+      required: false

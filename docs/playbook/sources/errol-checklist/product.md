@@ -21,7 +21,7 @@ Errol Tiozon's 304+ Comprehensive Shopify Optimization Checklist, product items,
 | Let shoppers leave an email address for an unavailable product so they are told when it returns. | General | 3 | 3 | 304+ checklist, product #7 |
 | Keep the product title under 65 characters so it shows in full in Google results. | Product overview (above the CTA area) | 2 | 1 | 304+ checklist, product #8 |
 | Put a short list of further key benefits next to the title, with green tick marks, linking to the full description. | Product overview (above the CTA area) | 3 | 1 | 304+ checklist, product #9 |
-| Make customer reviews stand out from the rest of the content, ideally on a slightly yellow background. | Social proof | 3 | 2 | 304+ checklist, product #10 |
+| Give reviews a visual treatment that separates them from the surrounding text, such as a pale yellow panel. | Social proof | 3 | 2 | 304+ checklist, product #10 |
 | Show product measurements in local units, such as cm, inches or kg. | CTA area | 3 | 2 | 304+ checklist, product #11 |
 | Include photos showing happy customers, with faces, using the product. | Social proof | 3 | 3 | 304+ checklist, product #12 |
 | When a product is on sale, show the struck-through old price beside the new one and the saving in percent or dollars. | CTA area | 3 | 2 | 304+ checklist, product #13 |
@@ -31,9 +31,9 @@ Errol Tiozon's 304+ Comprehensive Shopify Optimization Checklist, product items,
 | Use a sticky bar with the product name, image, page sections, availability, old and new price, discount and button, hidden while scrolling down and shown again while scrolling up. | General | 3 | 3 | 304+ checklist, product #17 |
 | Show clear quantity discounts near the main button, for example a lower per-piece price at 2 and 3 units, with badges such as top choice, recommended and best value. | Conversion and AOV 'boosters' | 3 | 3 | 304+ checklist, product #18 |
 | Give clear details about returns, refunds and the money-back guarantee. | CTA area | 3 | 2 | 304+ checklist, product #19 |
-| Change the main button after an item is added, for instance to a tick with "product added to your cart" and then, after two seconds, "go to my shopping cart". | CTA area | 3 | 2 | 304+ checklist, product #20 |
+| Once an item is added, swap the main button for a tick and a confirmation message, then after two seconds turn it into a link to the cart. | CTA area | 3 | 2 | 304+ checklist, product #20 |
 | Add a "visitors who viewed this also viewed" block with complementary or alternative products. | Conversion and AOV 'boosters' | 3 | 3 | 304+ checklist, product #21 |
-| Use interactive variant selectors that update the gallery image and the price live without reloading the page. | CTA area | 3 | 1 | 304+ checklist, product #22 |
+| Let variant selectors refresh the gallery picture and the price instantly, with no page reload. | CTA area | 3 | 1 | 304+ checklist, product #22 |
 | Link the variant choice to the gallery, so the images of the chosen variant appear. | CTA area | 3 | 1 | 304+ checklist, product #23 |
 | Embed reviews or screenshots from social channels, such as Facebook, Messenger, WhatsApp, X, Instagram, Viber or text messages. | Product description | 3 | 3 | 304+ checklist, product #24 |
 | Show product availability, such as "in stock", near the main button. | CTA area | 3 | 2 | 304+ checklist, product #25 |
@@ -41,7 +41,7 @@ Errol Tiozon's 304+ Comprehensive Shopify Optimization Checklist, product items,
 | Show the rating summary beside the title, linking by click and scroll to the reviews, for example "4.6, read 5 reviews". | Product overview (above the CTA area) | 3 | 1 | 304+ checklist, product #27 |
 | For sized products, put a size chart, or a link opening a small popup that is easy to close on mobile, near the size picker. | CTA area | 3 | 2 | 304+ checklist, product #28 |
 | Give the main product button a background colour that differs from the surrounding elements, such as a slight grey. | CTA area | 2 | 2 | 304+ checklist, product #29 |
-| Explain how to use the product in three easy steps in the description. | Product description | 3 | 2 | 304+ checklist, product #30 |
+| Describe usage in the description as a short sequence of three simple steps. | Product description | 3 | 2 | 304+ checklist, product #30 |
 | Show all shipping information near the main button: delivery to the shopper's location, their country flag, cost and time. | CTA area | 3 | 3 | 304+ checklist, product #31 |
 | Show any extra charges that may apply near the main button, such as added shipping for bulky items or VAT. | CTA area | 3 | 3 | 304+ checklist, product #32 |
 | Offer relevant bundles with prominent discounts. | Conversion and AOV 'boosters' | 3 | 3 | 304+ checklist, product #33 |
@@ -49,7 +49,7 @@ Errol Tiozon's 304+ Comprehensive Shopify Optimization Checklist, product items,
 | Make variant options easy to tap on mobile, large enough and with enough spacing to avoid misclicks. | CTA area | 3 | 1 | 304+ checklist, product #35 |
 | Include product videos in the image gallery. | Image gallery | 3 | 3 | 304+ checklist, product #36 |
 | Make the browser back button always return shoppers to the page they came from. | General | 3 | 3 | 304+ checklist, product #37 |
-| Set the description text for easy reading: comfortable font size, good contrast, one column, about 75 characters per line, line height of 1.5 and short paragraphs of at most four lines. | Product description | 3 | 2 | 304+ checklist, product #38 |
+| Make description text easy to read: a comfortable size, strong contrast, a single column of roughly 75 characters per line, 1.5 line spacing, and paragraphs kept to four lines or fewer. | Product description | 3 | 2 | 304+ checklist, product #38 |
 | Show overall star ratings on the product and let shoppers filter reviews by star rating. | Social proof | 3 | 3 | 304+ checklist, product #39 |
 | Write a subtitle that highlights the key benefit and uses power words such as effortless, incredible, unique, secret, new, exclusive or "how to". | Product overview (above the CTA area) | 3 | 1 | 304+ checklist, product #40 |
 | Let shoppers zoom into the main product photo easily, particularly on mobile. | Image gallery | 2 | 2 | 304+ checklist, product #41 |
@@ -66,7 +66,7 @@ Errol Tiozon's 304+ Comprehensive Shopify Optimization Checklist, product items,
 | Present reviews with a title, customer product photos, star rating, reviewer photo, full name, verified-buyer tag, occupation and age. | Social proof | 3 | 3 | 304+ checklist, product #52 |
 | Make the main product title visually stand out from other content. | Product overview (above the CTA area) | 3 | 1 | 304+ checklist, product #53 |
 | Add FAQs, covering both the specific product and store-wide questions. | Product description | 3 | 2 | 304+ checklist, product #54 |
-| Show logos of news sites, blogs or public figures that have covered the product or brand, for example "used by executives at Fortune 500". | Social proof | 3 | 1 | 304+ checklist, product #55 |
+| Display the logos of media outlets, blogs or well-known people who have featured the product or brand, plus a line saying senior people at big companies rely on it. | Social proof | 3 | 1 | 304+ checklist, product #55 |
 | Place the price near the main button. | CTA area | 3 | 1 | 304+ checklist, product #56 |
 | Include images for each product variant or size. | Image gallery | 3 | 2 | 304+ checklist, product #57 |
 | Structure product information so it can be scanned, with grouped details, bullet points and highlighted key benefits. | Product description | 3 | 2 | 304+ checklist, product #58 |

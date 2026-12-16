@@ -63,14 +63,14 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | ThrillX | Mljd2UsicAY | Increase Your Conversion Rate INSTANTLY With This CRO Concept [Ecommerce 2025] | 2025-12-09 | 17 | studied |  |
 | ThrillX | Rl-Tx58lDu0 | Give me 8 mins, and I’ll increase your conversion rate by 176% | 2025-12-09 | 9 | studied |  |
 | ThrillX | -dqF9P2qf_8 | If I Wanted to Create a Landing Page in 2025, I’d Do This | 2025-12-09 | 12 | studied |  |
-| ThrillX | y2BWcqdH7bA | 32 Landing Page Tricks To Get More Leads INSTANTLY | 2025-12-09 | 27 | queued |  |
-| ThrillX | nI9gXo9OZP8 | Why Beautiful Landing Pages Don’t Convert | 2025-12-09 | 15 | queued |  |
-| ThrillX | Fe32Q1It8X8 | How to create a killer landing page (to explode your business) | 2025-12-09 | 9 | queued |  |
-| ThrillX | GVLnxb6tUsE | I designed 400 landing pages and here's what I discovered | 2025-12-09 | 20 | queued |  |
-| ThrillX | Yx75GnB86PI | Watch me build a $1M landing page in 20 minutes | 2025-12-09 | 20 | queued |  |
-| ThrillX | 2bFkI0iTxzE | How to Create a High Converting Landing Page in 2025 | 2025-12-09 | 22 | queued |  |
-| ThrillX | CNRiNz0YYlM | Alex Hormozi's Advice on Landing Pages | 2025-12-09 | 18 | queued |  |
-| ThrillX | hsUq8BfgEUo | Give me 8 minutes, and I’ll improve your site conversion rate by 110%... | 2025-12-09 | 8 | queued |  |
+| ThrillX | y2BWcqdH7bA | 32 Landing Page Tricks To Get More Leads INSTANTLY | 2025-12-09 | 27 | studied |  |
+| ThrillX | nI9gXo9OZP8 | Why Beautiful Landing Pages Don’t Convert | 2025-12-09 | 15 | studied |  |
+| ThrillX | Fe32Q1It8X8 | How to create a killer landing page (to explode your business) | 2025-12-09 | 9 | studied |  |
+| ThrillX | GVLnxb6tUsE | I designed 400 landing pages and here's what I discovered | 2025-12-09 | 20 | studied |  |
+| ThrillX | Yx75GnB86PI | Watch me build a $1M landing page in 20 minutes | 2025-12-09 | 20 | studied |  |
+| ThrillX | 2bFkI0iTxzE | How to Create a High Converting Landing Page in 2025 | 2025-12-09 | 22 | studied |  |
+| ThrillX | CNRiNz0YYlM | Alex Hormozi's Advice on Landing Pages | 2025-12-09 | 18 | studied |  |
+| ThrillX | hsUq8BfgEUo | Give me 8 minutes, and I’ll improve your site conversion rate by 110%... | 2025-12-09 | 8 | studied |  |
 | ThrillX | eWWOJL1y8Qw | The BEST Conversion Rate Optimization Tutorial for Ecommerce in 2025 | 2025-12-09 | 38 | queued |  |
 | ThrillX | KneaEGicMZ4 | 4 Proven Steps to Build a MILLION DOLLAR Landing Page | 2025-12-09 | 26 | queued |  |
 | ThrillX | 6UUMjp_UuzQ | I’ve built 400+ landing pages and learned this... | 2025-12-09 | 34 | queued |  |

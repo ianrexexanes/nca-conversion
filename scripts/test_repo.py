@@ -1328,8 +1328,8 @@ class ResearchTests(unittest.TestCase):
         self.assertIn("| Page | Language | Mode | Keyword | Variants | Volume | Difficulty | Tool | Date checked |",
                       section(template, "Page modes and keywords"))
         self.assertIn("| Item | Source | May be shown | Where it goes |", section(template, "Proof available"))
-        self.assertIn("all thirteen sections", flat(template))
-        self.assertIn("Thirteen sections:", flat(audience_skill))
+        self.assertIn("all fourteen sections", flat(template))
+        self.assertIn("Fourteen sections:", flat(audience_skill))
 
     def test_traffic_part_records_temperature_and_its_offer(self):
         for part in ("temperature", "cold", "warm", "hot", "the offer that suits it"):
@@ -1348,6 +1348,68 @@ class ResearchTests(unittest.TestCase):
 
     def test_research_opens_with_the_paths_note(self):
         self.assertIn("full paths", research.split("1. ")[0])
+
+
+class BuyingPathTests(unittest.TestCase):
+    HEAD = "## Business model and buying path"
+    HEADER = "| Page | Business model | Buying path | Deal size | Cycle length | Page goal | Success measure | Risk flags |"
+    RISK = "HIGH RISK: form-lead goal for a tender or committee buyer"
+    PATHS = ("On the spot", "Sign up alone", "Book a date", "Through a salesperson", "Tender or committee", "pending")
+    MODELS = ("B2B services and lead-gen", "D2C e-commerce", "SaaS and sign-up", "Bookings and enrolments", "pending")
+
+    def kickoff_item(self, n):
+        for line in read("skills", "cro", "references", "kickoff.md").splitlines():
+            if line.startswith(f"{n}. "):
+                return line
+        return ""
+
+    def test_brief_template_has_buying_path_section_after_traffic(self):
+        heads = [line for line in template.splitlines() if line.startswith("## ")]
+        self.assertIn(self.HEAD, heads)
+        self.assertEqual(heads.index(self.HEAD), heads.index("## Traffic and awareness") + 1)
+
+    def test_brief_template_buying_path_table_header(self):
+        self.assertIn(self.HEADER, section(template, "Business model and buying path").splitlines())
+
+    def test_brief_template_lists_every_path_and_model(self):
+        s = section(template, "Business model and buying path")
+        for value in self.PATHS + self.MODELS:
+            self.assertIn(f"`{value}`", s)
+
+    def test_brief_template_pending_path_has_no_default_goal(self):
+        s = flat(section(template, "Business model and buying path"))
+        self.assertIn("A `pending` path gets `NOT ESTABLISHED` for the page goal and the success measure", s)
+        self.assertIn("| `pending` | NOT ESTABLISHED | NOT ESTABLISHED |", s)
+
+    def test_brief_template_carries_the_risk_label(self):
+        self.assertIn(self.RISK, section(template, "Business model and buying path"))
+
+    def test_kickoff_asks_business_and_buying_path_third(self):
+        self.assertTrue(self.kickoff_item(3).startswith("3. **Business and buying path.**"), self.kickoff_item(3))
+        self.assertTrue(self.kickoff_item(2).startswith("2. **Page type.**"), self.kickoff_item(2))
+        self.assertTrue(self.kickoff_item(4).startswith("4. **Mode.**"), self.kickoff_item(4))
+        self.assertTrue(self.kickoff_item(10).startswith("10. **Material on hand.**"), self.kickoff_item(10))
+
+    def test_audience_research_asks_when_section_missing(self):
+        s = flat(audience_skill)
+        for part in ("An existing brief without `## Business model and buying path`",
+                     "ask the kickoff's business-and-buying-path question and add the section",
+                     "Never fill a guessed path", "`pending`", "left exactly as it was"):
+            self.assertIn(part, s)
+
+    def test_kickoff_skips_business_question_for_a_filled_row(self):
+        self.assertIn("Skipped for a page whose brief row is already filled.", self.kickoff_item(3))
+
+    def test_buying_path_is_not_the_path_to_the_page(self):
+        s = flat(section(template, "Business model and buying path"))
+        self.assertIn("The buying path is how the purchase is made", s)
+        self.assertIn("how the visitor reaches the page belongs in `## Traffic and awareness`", s)
+
+    def test_brief_names_fourteen_sections(self):
+        self.assertIn("all fourteen sections", flat(template))
+        s = flat(audience_skill)
+        self.assertIn("Fourteen sections:", s)
+        self.assertIn("Traffic and awareness, Business model and buying path,", s)
 
 
 class HeroCommandTests(unittest.TestCase):
@@ -1520,7 +1582,7 @@ class FixWave1Tests(unittest.TestCase):
         self.assertIn("the brief the command names", step_of(page, 1))
 
     def test_kickoff_offers_the_five_traffic_values(self):
-        self.assertIn("6. **Traffic source.** Cold outreach, ads, search, email or mixed?", read("skills", "cro", "references", "kickoff.md"))
+        self.assertIn("7. **Traffic source.** Cold outreach, ads, search, email or mixed?", read("skills", "cro", "references", "kickoff.md"))
 
     def test_readme_says_what_the_copy_deck_is(self):
         text = flat(read("README.md"))

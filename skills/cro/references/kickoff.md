@@ -8,17 +8,18 @@ Ask all of these in one message. Skip any the user has already answered.
 
 1. **Own site or client.** Is this the user's own site, or a client's?
 2. **Page type.** A home page, a service page, a landing page, a full site?
-3. **Mode.** Each page has one mode, Search or Direct. Read `${CLAUDE_PLUGIN_ROOT}/skills/cro/references/modes.md` before asking.
+3. **Business and buying path.** What does the business sell (B2B services, D2C products, SaaS, bookings or enrolments), and how do its customers buy: on the spot, signing up on their own, booking a date, through a salesperson, or through a tender or buying committee? For B2B, the typical deal size and how long a sale takes. Skipped for a page whose brief row is already filled.
+4. **Mode.** Each page has one mode, Search or Direct. Read `${CLAUDE_PLUGIN_ROOT}/skills/cro/references/modes.md` before asking.
    - Search: visitors arrive from organic search for a researched keyword.
    - Direct: visitors the owner sends, such as paid ads, outreach or email. This is not GA4's Direct channel.
 
    Take the mode per page. A group of pages, such as all the service pages, may share one answer.
-4. **Keyword research.** For a Search page: the keyword, its variants, its monthly volume, its difficulty, the tool used and the date it was checked, once per language.
-5. **Offer state.** Is there an offer already, or does it still have to be built?
-6. **Traffic source.** Cold outreach, ads, search, email or mixed?
-7. **Language.** Which languages does the page need? Each is written natively, never translated.
-8. **Deadline.** When does the page have to be live?
-9. **Material on hand.** Existing copy, proof, testimonials, brand files, analytics.
+5. **Keyword research.** For a Search page: the keyword, its variants, its monthly volume, its difficulty, the tool used and the date it was checked, once per language.
+6. **Offer state.** Is there an offer already, or does it still have to be built?
+7. **Traffic source.** Cold outreach, ads, search, email or mixed?
+8. **Language.** Which languages does the page need? Each is written natively, never translated.
+9. **Deadline.** When does the page have to be live?
+10. **Material on hand.** Existing copy, proof, testimonials, brand files, analytics.
 
 For an existing site, also ask the one action the page must win, how visitors arrive, how the page performs in leads, and what happens next for visitors who are not ready.
 

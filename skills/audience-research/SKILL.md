@@ -21,8 +21,8 @@ exhausted and the next mode is warranted.
 
 ## The brief
 
-Fill `assets/conversion-brief-template.md` — copy it, don't summarize it. Thirteen sections: Page modes and
-keywords, Traffic and awareness, ICP, Personas, Problems (ranked), Voice of customer, Competitive
+Fill `assets/conversion-brief-template.md` — copy it, don't summarize it. Fourteen sections: Page modes and
+keywords, Traffic and awareness, Business model and buying path, ICP, Personas, Problems (ranked), Voice of customer, Competitive
 landscape, Differentiation, Objections, Proof available, Visual inventory, Register, Open and
 unconfirmed. Each section in the template states what it
 establishes and the failure mode of leaving it thin — read those before filling, not after.
@@ -36,6 +36,22 @@ reasoning doesn't fit in the template margin:
   each, and which one this client's buying situation actually signals).
 - Choosing which market or sub-market the ICP even is — `references/market-selection.md`, and once
   the market is chosen, `references/persona-and-jtbd.md` for who inside it the page is written to.
+
+## Business model and buying path
+
+Fill this section from the kickoff's business-and-buying-path question, one row per page. The
+buying path sets each page's goal and success measure; the temperature in Traffic and awareness
+still sizes the first ask. Write the risk flag in the row's Risk flags cell, as the template says.
+
+- An existing brief without `## Business model and buying path` (any brief written before the
+  section existed): ask the kickoff's business-and-buying-path question and add the section after
+  Traffic and awareness. The brief is the client's record, and a row built from the page's current
+  ask would make the page look correct by definition.
+- Never fill a guessed path. A guess turns into the page goal and the success measure, and nobody
+  checks it again. An answer of "both" or "don't know" is recorded as `pending`, with
+  `NOT ESTABLISHED` for the page goal and the success measure.
+- Every other section of that brief is left exactly as it was, byte for byte. The question is
+  about one new section, and a rewrite of the rest loses the research behind it.
 
 ## Where the brief goes
 

@@ -10,7 +10,7 @@ every section, and treat gaps as findings rather than as formatting to clean up 
 > unblocked. Write it even when the answer is boring — "NOT ESTABLISHED — client has not shared
 > churn data; would need a CRM export."
 
-The filled example below runs through all thirteen sections as one coherent brief for a single
+The filled example below runs through all fourteen sections as one coherent brief for a single
 fictional company, **Lindero Systems**, a fictional B2B inventory-forecasting software vendor
 selling into mid-market manufacturers. Lindero Systems does not exist. Replace every line of the
 example with your own client's material — nothing in this file is real research.
@@ -75,6 +75,64 @@ temperature warm, so the offer that suits it is a guided look at the product wit
 Outreach landing page: sent by the sales team to plant managers, cold awareness, temperature cold,
 so the offer that suits it is a short, free first step, such as a stockout-risk review of one
 product line, and never a demo booking.
+
+## Business model and buying path
+
+**Establishes:** for each page, what the business sells (its business model) and how its customers
+buy (the buying path), with the page goal and success measure the path sets. The buying path is how
+the purchase is made; how the visitor reaches the page belongs in `## Traffic and awareness`. The
+two are separate answers. The buying path sets the end goal and the measure. The temperature in
+`## Traffic and awareness` still sizes the first ask: a small first step for cold, a deeper one for
+warm, the paid step for hot. A tender or committee buyer who arrives cold gets the smallest
+committee-ready item. One row per page; a group of pages may share a row, and one site can mix
+buying paths.
+
+Business model is one of `B2B services and lead-gen`, `D2C e-commerce`, `SaaS and sign-up`,
+`Bookings and enrolments` or `pending`. Buying path sets the defaults below; the row records
+the page goal and success measure that follow from it, and the page goal is the ask.
+
+| Buying path | Page goal | Success measure |
+| --- | --- | --- |
+| `On the spot` | Buy now | Sales |
+| `Sign up alone` | Start a trial or sign up | Sign-ups |
+| `Book a date` | Book or enrol | Bookings |
+| `Through a salesperson` | Book a call | Leads |
+| `Tender or committee` | A low-commitment item the buyer can take to the committee | Reach and frequency among the target titles, leads reported beside it |
+| `pending` | NOT ESTABLISHED | NOT ESTABLISHED |
+
+| Page | Business model | Buying path | Deal size | Cycle length | Page goal | Success measure | Risk flags |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| <page> | <one of the five model values> | <one of the six path values> | <typical deal size, for B2B> | <how long a sale takes, for B2B> | <the ask> | <what counts as success> | <label and reason, or none> |
+
+**Rules:**
+- An answer of "both" or "don't know" is written as `pending`. A `pending` path gets
+  `NOT ESTABLISHED` for the page goal and the success measure, never a default of leads, because a
+  guessed goal gets built into the page and measured against the wrong thing.
+- When the buying path is `Tender or committee` and the page goal is a form lead (a lead form, a
+  call or demo booking), the row's Risk flags cell carries
+  `HIGH RISK: form-lead goal for a tender or committee buyer`, followed by the reason: buyers who
+  buy through tenders rarely fill a cold lead form; measure reach among the target titles and
+  report leads beside it.
+- Deal size and cycle length are asked for B2B; for the other models write `none`.
+
+**Failure mode of leaving it thin:** the page asks for the wrong thing and is measured by the wrong
+number. A page for a committee buyer that pushes a cold "book a call" looks like a failure on
+leads while it may be doing its job on reach, and a page that assumes leads when the business sells
+on the spot never gets the sales measure it needs.
+
+**Filled example — Lindero Systems:**
+
+| Page | Business model | Buying path | Deal size | Cycle length | Page goal | Success measure | Risk flags |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Inventory forecasting service page | B2B services and lead-gen | Through a salesperson | mid-sized annual licence | a few months, with a pilot first | Book a call | Leads | none |
+| Plant-manager outreach landing page | B2B services and lead-gen | Through a salesperson | mid-sized annual licence | a few months, with a pilot first | Book a call | Leads | none |
+
+A general tender example, for a firm selling to public-sector buyers (an archetype, not a client):
+
+| Page | Business model | Buying path | Deal size | Cycle length | Page goal | Success measure | Risk flags |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Procurement-team landing page | B2B services and lead-gen | Tender or committee | large multi-year contract | set by the tender calendar | A low-commitment item the buyer can take to the committee | Reach and frequency among the target titles, leads reported beside it | none |
+| Same page with a lead-form goal | B2B services and lead-gen | Tender or committee | large multi-year contract | set by the tender calendar | Book a call | Leads | HIGH RISK: form-lead goal for a tender or committee buyer: buyers who buy through tenders rarely fill a cold lead form; measure reach among the target titles and report leads beside it |
 
 ## ICP
 

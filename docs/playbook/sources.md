@@ -19,14 +19,14 @@ yt-dlp --skip-download --write-auto-subs --sub-langs ".*-orig" --sub-format vtt 
 
 | Channel | Video id | Title | Published (approx.) | Minutes | Status | Note |
 | --- | --- | --- | --- | --- | --- | --- |
-| ThrillX | n0bAOv_fYtE | I Found the BEST Website Structure For 2027 | 2026-11-30 | 36 | queued |  |
-| ThrillX | bqe-Dl2iPaI | The Psychology of $100M Websites | 2026-11-25 | 22 | queued |  |
-| ThrillX | K_7_9Ym91ns | Give Me 18 Minutes, I’ll Save You Millions in Landing Page Mistakes | 2026-10-09 | 18 | queued |  |
-| ThrillX | kBsS5313BmY | 8 Psychological Tricks That Make Any Website Feel Premium | 2026-10-09 | 21 | queued |  |
-| ThrillX | Z_FqZyUoCs8 | Landing Pages Aren't Hard. They're Misunderstood | 2026-09-09 | 14 | queued |  |
-| ThrillX | s_wGr2TYeHU | If You Don't Understand Psychology, You Don't Understand Landing Pages | 2026-08-09 | 10 | queued |  |
-| ThrillX | tAzpvg0TDZc | How To Build The PERFECT Landing Page | 2026-07-09 | 24 | queued |  |
-| ThrillX | Gsltg3BdDU4 | If You Only Watch One Landing Page Video, Make It This | 2026-07-09 | 22 | queued |  |
+| ThrillX | n0bAOv_fYtE | I Found the BEST Website Structure For 2027 | 2026-11-30 | 36 | studied |  |
+| ThrillX | bqe-Dl2iPaI | The Psychology of $100M Websites | 2026-11-25 | 22 | studied |  |
+| ThrillX | K_7_9Ym91ns | Give Me 18 Minutes, I’ll Save You Millions in Landing Page Mistakes | 2026-10-09 | 18 | studied |  |
+| ThrillX | kBsS5313BmY | 8 Psychological Tricks That Make Any Website Feel Premium | 2026-10-09 | 21 | studied |  |
+| ThrillX | Z_FqZyUoCs8 | Landing Pages Aren't Hard. They're Misunderstood | 2026-09-09 | 14 | studied |  |
+| ThrillX | s_wGr2TYeHU | If You Don't Understand Psychology, You Don't Understand Landing Pages | 2026-08-09 | 10 | studied |  |
+| ThrillX | tAzpvg0TDZc | How To Build The PERFECT Landing Page | 2026-07-09 | 24 | studied |  |
+| ThrillX | Gsltg3BdDU4 | If You Only Watch One Landing Page Video, Make It This | 2026-07-09 | 22 | studied |  |
 | ThrillX | A0WEJao8MoA | Brutally Honest Advice About Landing Pages in 15 Minutes | 2026-06-09 | 15 | queued |  |
 | ThrillX | Fev1MgT8ndM | The Only CRO Video You Will Ever Need | 2026-06-09 | 59 | queued |  |
 | ThrillX | _xo8LLa2JUY | I studied 1000 landing pages and learned this | 2026-06-09 | 11 | queued |  |

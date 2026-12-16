@@ -1,0 +1,35 @@
+---
+title: "If You Don't Understand Psychology, You Don't Understand Landing Pages"
+channel: "ThrillX"
+video_id: "s_wGr2TYeHU"
+url: "https://youtu.be/s_wGr2TYeHU"
+published: "2026-08-09"
+length_min: 10
+language: "en"
+studied: "2026-12-16"
+---
+
+# Video notes
+
+| # | Rule (our words) | Kind | Page types | Models | Example | At | Speaker's claim? |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Sell the deeper reason behind the outcome, not only the outcome: ask why the visitor wants it and write to that feeling, because the motive is what triggers action. | psychology | landing page, homepage | all | Extra income really buys security and peace of mind; weight loss really buys feeling attractive or being around for the kids | [01:26](https://youtu.be/s_wGr2TYeHU?t=86) | no |
+| 2 | Map your headline and copy to one of eight built-in human desires (loved ones, freedom from fear, social approval, status, attraction, comfort, long life, enjoyment of food and drink); the speaker reports big conversion lifts from working this way. | psychology | landing page | all | A framework of eight desires applied across many client pages | [02:33](https://youtu.be/s_wGr2TYeHU?t=153) | yes |
+| 3 | Combine two desires in one headline when they fit: a protective angle plus an urgency-against-danger angle. | copy | landing page | B2B services and lead-gen, Bookings and enrolments | A pool fence page with a headline about protecting kids and not waiting until it is too late | [03:07](https://youtu.be/s_wGr2TYeHU?t=187) | no |
+| 4 | For social approval, word the promise around what other people will think of the result. | copy | landing page | Bookings and enrolments, B2B services and lead-gen | A lawn care headline promising a lawn the neighbours will envy | [03:23](https://youtu.be/s_wGr2TYeHU?t=203) | no |
+| 5 | For status and winning, pair a headline about joining top people with proof of that company, such as a famous person shown with the group. | design | landing page | Bookings and enrolments | A film production course showing members shooting with a well-known celebrity | [03:34](https://youtu.be/s_wGr2TYeHU?t=214) | no |
+| 6 | Choose testimonials on purpose: pick the quote that voices the desire you are targeting, not just any praise. | copy | landing page, service page | Bookings and enrolments, D2C e-commerce | A med spa page quoting a customer about the compliments she began receiving | [03:48](https://youtu.be/s_wGr2TYeHU?t=228) | no |
+| 7 | For comfort, make the headline about physical ease and relaxation and add an image that shows it. | design | landing page, service page | B2B services and lead-gen, Bookings and enrolments | A bathroom remodel page built around comfort wording and a matching photo | [03:59](https://youtu.be/s_wGr2TYeHU?t=239) | no |
+| 8 | For long life and enjoyment of food and drink, say so directly in the headline; the food angle is rarer but works for the right product. | copy | landing page | Bookings and enrolments, D2C e-commerce | A personal training headline about a long full life and a nutrition client built on enjoying food | [04:11](https://youtu.be/s_wGr2TYeHU?t=251) | no |
+| 9 | Make pages easy to process: the simpler and clearer the page, the more the brain trusts it, and hard-to-read pages lose trust even when the claims are true. | psychology | all pages | all | Simple pages feel trustworthy; dense pages feel risky | [04:34](https://youtu.be/s_wGr2TYeHU?t=274) | no |
+| 10 | Cut jargon and describe what the buyer gets in everyday words; nobody knows what an abstract technical term means. The speaker reports an IT firm page with heavy jargon converting under 1%. | copy | landing page, service page | B2B services and lead-gen, SaaS and sign-up | An IT security offer whose old page was full of specialist terms | [05:09](https://youtu.be/s_wGr2TYeHU?t=309) | yes |
+| 11 | Use short sentences, plain words and a clean layout with plenty of space, and avoid long paragraphs, which add friction. | structure | all pages | all | A page with walls of text versus a spaced layout | [05:24](https://youtu.be/s_wGr2TYeHU?t=324) | no |
+| 12 | Write so a twelve-year-old could follow it: run the copy through a readability tool or an AI assistant asked for a fifth-grade rewrite. | testing | all pages | all | A readability app or chat assistant used as a copy check | [05:32](https://youtu.be/s_wGr2TYeHU?t=332) | no |
+| 13 | Show the work behind your product or offer, because people attach more value and trust to something when they can see the effort in it. | psychology | landing page, pricing | all | Visible effort makes a result feel more valuable | [06:29](https://youtu.be/s_wGr2TYeHU?t=389) | no |
+| 14 | When a search or calculation runs, show visible progress steps instead of an instant answer; the speaker describes a study where the slower, step-showing site was rated more trustworthy at the same prices. | design | product page, landing page | SaaS and sign-up, D2C e-commerce | Two flight comparison sites with identical prices, one displaying a status bar of what it was searching | [06:46](https://youtu.be/s_wGr2TYeHU?t=406) | yes |
+| 15 | Spell out everything included in a high-priced offer so the price is justified up front; the speaker reports that user testing and conversion data showed the offer felt more valuable and the price objection eased. | copy | landing page, pricing | B2B services and lead-gen, Bookings and enrolments | A franchise page that lists all facets of the offer under a headline promising profit | [07:53](https://youtu.be/s_wGr2TYeHU?t=473) | yes |
+| 16 | Show the visitor what they lose by not acting, not only what they gain, since losses feel stronger than equal gains. | psychology | landing page | all | A stronger close that names the cost of inaction | [08:19](https://youtu.be/s_wGr2TYeHU?t=499) | no |
+| 17 | Lead with a loss-framed headline that quantifies the money slipping away, then list what else is being lost below it. | copy | landing page | B2B services and lead-gen | A shipping-refund service headline about losing a large sum on every million shipped, followed by a list of other losses | [08:44](https://youtu.be/s_wGr2TYeHU?t=524) | no |
+| 18 | Treat the first impression as decisive: the speaker states that visitors judge a page in a fraction of a second and decide to stay or leave within a few seconds. | psychology | landing page, homepage | all | The top section sets a halo over the rest of the page | [08:58](https://youtu.be/s_wGr2TYeHU?t=538) | no |
+| 19 | Make the first screen look premium and polished (type, colours, branding, copy), because a cluttered or generic top section makes visitors judge everything else as poor. | design | landing page, homepage | all | A premium first screen versus a poorly put together one | [09:16](https://youtu.be/s_wGr2TYeHU?t=556) | no |
+| 20 | To get a positive first impression use a clean modern layout with space, a clear top-to-bottom visual hierarchy, and consistent fonts and colours. | design | all pages | all | A checklist for the top of the page | [09:48](https://youtu.be/s_wGr2TYeHU?t=588) | no |

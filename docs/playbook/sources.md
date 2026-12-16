@@ -90,13 +90,13 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | ThrillX | Wa5ZFlxB0pc | INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks | 2024-12-09 | 9 | studied |  |
 | ThrillX | BkhCVv3qzs8 | HotJar vs Microsoft Clarity: Which is Better For Your Website? (2025) | 2024-12-09 | 7 | studied |  |
 | ThrillX | nuq024eA5xM | ThrillX Reviews - Optimal Sports Management - Client Success Story | 2024-12-09 | 3 | studied |  |
-| ThrillX | c_rOsBGR5j8 | ThrillX Reviews - The Lion Group - Client Success Story | 2023-12-09 | 5 | queued |  |
-| ThrillX | 9mfR3dW_X4s | ThrillX Reviews - More Than A Bucket -  Client Success Story | 2023-12-09 | 4 | queued |  |
-| ThrillX | FT8fPLMS05o | ThrillX Reviews - Influence Hunter Client Success Story | 2023-12-09 | 4 | queued |  |
-| ThrillX | 17IuwsYFPDw | ThrillX Reviews - Vendisys Client Success Story | 2023-12-09 | 3 | queued |  |
-| ThrillX | 3JtfJLp4p4U | WMDC Case Study: How We More Than Doubled His Conversion Rate | 2023-12-09 | 6 | queued |  |
-| ThrillX | q7CNSVLaKBY | Turning Your Website Into a Revenue-Generating Machine \| The Business Creators' Radio Show \| ThrillX | 2023-12-09 | 41 | queued |  |
-| ThrillX | vQKgPIKgfpU | The Power of Data-Driven Design \| Customers Who Click Podcast - EP 188 \| Arsh Sanwarwala, ThrillX | 2023-12-09 | 41 | queued |  |
+| ThrillX | c_rOsBGR5j8 | ThrillX Reviews - The Lion Group - Client Success Story | 2023-12-09 | 5 | studied |  |
+| ThrillX | 9mfR3dW_X4s | ThrillX Reviews - More Than A Bucket -  Client Success Story | 2023-12-09 | 4 | studied |  |
+| ThrillX | FT8fPLMS05o | ThrillX Reviews - Influence Hunter Client Success Story | 2023-12-09 | 4 | studied |  |
+| ThrillX | 17IuwsYFPDw | ThrillX Reviews - Vendisys Client Success Story | 2023-12-09 | 3 | studied |  |
+| ThrillX | 3JtfJLp4p4U | WMDC Case Study: How We More Than Doubled His Conversion Rate | 2023-12-09 | 6 | studied |  |
+| ThrillX | q7CNSVLaKBY | Turning Your Website Into a Revenue-Generating Machine \| The Business Creators' Radio Show \| ThrillX | 2023-12-09 | 41 | studied |  |
+| ThrillX | vQKgPIKgfpU | The Power of Data-Driven Design \| Customers Who Click Podcast - EP 188 \| Arsh Sanwarwala, ThrillX | 2023-12-09 | 41 | studied |  |
 | ThrillX | gPX8hzTp1kI | Everything We Knew About CRO Was Wrong \| Secrets to Scaling Your eCommerce Brand \| ThrillX | 2023-12-09 | 26 | queued |  |
 | Errol Tiozon | RKJVSJLZ73o | How I Turn My Knowledge Into an AI Powered Service (Taglish) | 2026-12-11 | 46 | skipped | another topic outside page craft |
 | Errol Tiozon | kkyMMCyCWho | How a Breadwinner Mom Went  From Call Center Burnout to Confident Landing Page Strategist | 2026-02-09 | 93 | skipped | member story |
@@ -119,7 +119,7 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | Errol Tiozon | PgENaPrp34g | Basic Parts of a Landing Page | 2024-12-09 | 8 | studied |  |
 | Errol Tiozon | CO-GoWeNphQ | Conversion Design Foundation - Explained | 2024-12-09 | 32 | studied |  |
 | Errol Tiozon | Fy3xLUoc_Ew | Simple Framework for Getting Landing Page Clients | 2024-12-09 | 3 | skipped | freelancing talk |
-| Errol Tiozon | WDVQawNCOo8 | 6 Conversion Design Principles Every Landing Page Designers Should Know | 2024-12-09 | 2 | queued |  |
+| Errol Tiozon | WDVQawNCOo8 | 6 Conversion Design Principles Every Landing Page Designers Should Know | 2024-12-09 | 2 | studied |  |
 | Errol Tiozon | pA6Jdudk1Z8 | How Can We Niche Down Even If You Don't Know Your Skills Yet | 2024-12-09 | 2 | skipped | freelancing talk |
 | Errol Tiozon | rcKd5siglR8 | Client Red Flags And Warning Signs | 2023-12-09 | 1 | skipped | freelancing talk |
 | Errol Tiozon | VLIPScYe6TQ | Getting Premium Client With Zero Background In Freelancing | 2023-12-09 | 2 | skipped | freelancing talk |

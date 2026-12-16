@@ -1382,7 +1382,10 @@ class BuyingPathTests(unittest.TestCase):
         self.assertIn("| `pending` | NOT ESTABLISHED | NOT ESTABLISHED |", s)
 
     def test_brief_template_carries_the_risk_label(self):
-        self.assertIn(self.RISK, section(template, "Business model and buying path"))
+        s = section(template, "Business model and buying path")
+        self.assertIn(self.RISK, s)
+        self.assertIn("When the buying path is `Tender or committee` and the page goal is a form lead", flat(s))
+        self.assertIn("the row's Risk flags cell carries `" + self.RISK + "`", flat(s))
 
     def test_kickoff_asks_business_and_buying_path_third(self):
         self.assertTrue(self.kickoff_item(3).startswith("3. **Business and buying path.**"), self.kickoff_item(3))
@@ -1394,8 +1397,12 @@ class BuyingPathTests(unittest.TestCase):
         s = flat(audience_skill)
         for part in ("An existing brief without `## Business model and buying path`",
                      "ask the kickoff's business-and-buying-path question and add the section",
-                     "Never fill a guessed path", "`pending`", "left exactly as it was"):
+                     "Never fill a guessed path", "`pending`", "left exactly as it was",
+                     "A page whose business model and buying path are not on record"):
             self.assertIn(part, s)
+        r = flat(read("skills", "cro", "references", "research.md"))
+        self.assertIn("`## Business model and buying path` section is written per page from the kickoff's item 3 answers", r)
+        self.assertIn("a page with no answer is asked, never guessed", r)
 
     def test_kickoff_skips_business_question_for_a_filled_row(self):
         self.assertIn("Skipped for a page whose brief row is already filled.", self.kickoff_item(3))
@@ -1404,6 +1411,9 @@ class BuyingPathTests(unittest.TestCase):
         s = flat(section(template, "Business model and buying path"))
         self.assertIn("The buying path is how the purchase is made", s)
         self.assertIn("how the visitor reaches the page belongs in `## Traffic and awareness`", s)
+        self.assertIn("The page goal is the goal the buying path sets, not the first ask", s)
+        self.assertIn("the first ask, which is recorded with the temperature in `## Traffic and awareness`", s)
+        self.assertIn("Book a call (first ask: a free stockout-risk review of one product line)", s)
 
     def test_brief_names_fourteen_sections(self):
         self.assertIn("all fourteen sections", flat(template))

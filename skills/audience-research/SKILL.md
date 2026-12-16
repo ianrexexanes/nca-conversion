@@ -22,9 +22,9 @@ exhausted and the next mode is warranted.
 ## The brief
 
 Fill `assets/conversion-brief-template.md` — copy it, don't summarize it. Fourteen sections: Page modes and
-keywords, Traffic and awareness, Business model and buying path, ICP, Personas, Problems (ranked), Voice of customer, Competitive
-landscape, Differentiation, Objections, Proof available, Visual inventory, Register, Open and
-unconfirmed. Each section in the template states what it
+keywords, Traffic and awareness, Business model and buying path, ICP, Personas, Problems (ranked),
+Voice of customer, Competitive landscape, Differentiation, Objections, Proof available, Visual
+inventory, Register, Open and unconfirmed. Each section in the template states what it
 establishes and the failure mode of leaving it thin — read those before filling, not after.
 
 Three sections have their own reference file, because getting them wrong is expensive and the
@@ -47,6 +47,9 @@ still sizes the first ask. Write the risk flag in the row's Risk flags cell, as 
   section existed): ask the kickoff's business-and-buying-path question and add the section after
   Traffic and awareness. The brief is the client's record, and a row built from the page's current
   ask would make the page look correct by definition.
+- A page whose business model and buying path are not on record (a new brief written without the
+  kickoff having run): ask the kickoff's business-and-buying-path question, never guess. A row
+  built from a guess is built into the page and never questioned again.
 - Never fill a guessed path. A guess turns into the page goal and the success measure, and nobody
   checks it again. An answer of "both" or "don't know" is recorded as `pending`, with
   `NOT ESTABLISHED` for the page goal and the success measure.

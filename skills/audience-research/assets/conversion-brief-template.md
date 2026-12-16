@@ -89,7 +89,9 @@ buying paths.
 
 Business model is one of `B2B services and lead-gen`, `D2C e-commerce`, `SaaS and sign-up`,
 `Bookings and enrolments` or `pending`. Buying path sets the defaults below; the row records
-the page goal and success measure that follow from it, and the page goal is the ask.
+the page goal and success measure that follow from it. The page goal is the goal the buying path
+sets, not the first ask. Temperature sizes the first ask, which is recorded with the temperature in
+`## Traffic and awareness`: a cold page first asks for a smaller step toward the page goal.
 
 | Buying path | Page goal | Success measure |
 | --- | --- | --- |
@@ -125,7 +127,7 @@ on the spot never gets the sales measure it needs.
 | Page | Business model | Buying path | Deal size | Cycle length | Page goal | Success measure | Risk flags |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Inventory forecasting service page | B2B services and lead-gen | Through a salesperson | mid-sized annual licence | a few months, with a pilot first | Book a call | Leads | none |
-| Plant-manager outreach landing page | B2B services and lead-gen | Through a salesperson | mid-sized annual licence | a few months, with a pilot first | Book a call | Leads | none |
+| Plant-manager outreach landing page | B2B services and lead-gen | Through a salesperson | mid-sized annual licence | a few months, with a pilot first | Book a call (first ask: a free stockout-risk review of one product line) | Leads | none |
 
 A general tender example, for a firm selling to public-sector buyers (an archetype, not a client):
 

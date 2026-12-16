@@ -7,6 +7,10 @@ words (case and punctuation ignored) are the same.
 
     python3 scripts/check_overlap.py --sources <dir> [--sources <dir> ...] --checklist <dir> <files or dirs...>
 
+Named terms listed in overlap_terms.txt (next to this script) are not counted: a shared run that
+lies wholly inside one occurrence of a listed term is skipped. A run that reaches past the term is
+still a hit.
+
 Exit 0 when clean, 1 when there are hits, 2 on a usage error (a missing folder, nothing to read).
 """
 import argparse
@@ -17,6 +21,7 @@ import sys
 from pathlib import Path
 
 RUN = 8
+TERMS_FILE = Path(__file__).resolve().parent / "overlap_terms.txt"
 SOURCE_SUFFIXES = {".vtt", ".txt", ".md"}
 CHECKLIST_SUFFIXES = {".md", ".csv"}
 PUBLISHED_SUFFIXES = {".md", ".yml", ".json", ".cff", ".html"}
@@ -74,11 +79,34 @@ def _shingles(words: list[str], n: int):
         yield start, " ".join(words[start:start + n])
 
 
-def _runs(words: list[str], known, n: int) -> list[tuple[int, int]]:
-    """(start, stop) word positions of each maximal run of at least `n` words that `known` holds."""
+def load_terms(path: Path) -> list[list[str]]:
+    """The listed named terms as normalised word lists; blank lines and # comments are skipped."""
+    terms = []
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.lstrip().startswith("#"):
+            terms.append(normalise(line))
+    return [term for term in terms if term]
+
+
+def _marked(words: list[str], terms) -> set[int]:
+    """Every word position of `words` that lies inside an occurrence of one of `terms`."""
+    marked = set()
+    for term in terms:
+        size = len(term)
+        for start in range(len(words) - size + 1):
+            if words[start:start + size] == term:
+                marked.update(range(start, start + size))
+    return marked
+
+
+def _runs(words: list[str], known, n: int, marked=frozenset()) -> list[tuple[int, int]]:
+    """(start, stop) word positions of each maximal run of at least `n` words that `known` holds.
+
+    A window whose positions are all in `marked` (inside a listed term) does not count.
+    """
     runs, start, last = [], None, None
     for position, shingle in _shingles(words, n):
-        if shingle in known:
+        if shingle in known and not all(i in marked for i in range(position, position + n)):
             if start is None:
                 start = position
             last = position
@@ -90,11 +118,11 @@ def _runs(words: list[str], known, n: int) -> list[tuple[int, int]]:
     return runs
 
 
-def overlaps(published: str, source: str, n: int = RUN) -> list[str]:
+def overlaps(published: str, source: str, n: int = RUN, terms=()) -> list[str]:
     """Each maximal run of `n` or more consecutive words (normalised) that both texts hold."""
     words = normalise(published)
     known = {shingle for _, shingle in _shingles(normalise(source), n)}
-    return [" ".join(words[start:stop]) for start, stop in _runs(words, known, n)]
+    return [" ".join(words[start:stop]) for start, stop in _runs(words, known, n, _marked(words, terms))]
 
 
 def _row_cells(line: str):
@@ -219,6 +247,7 @@ def main(argv: list[str]) -> int:
         return stop.code if isinstance(stop.code, int) else 2
     index: dict[str, Path] = {}
     try:
+        terms = load_terms(TERMS_FILE)
         _index(args.sources, SOURCE_SUFFIXES, "sources", index)
         _index([args.checklist], CHECKLIST_SUFFIXES, "checklist", index)
         published = _published_files(args.targets)
@@ -229,7 +258,7 @@ def main(argv: list[str]) -> int:
             except OSError as error:
                 raise UsageError(f"cannot read {path}: {error}") from error
             words = [word for word, _ in tokens]
-            for start, stop in _runs(words, index, RUN):
+            for start, stop in _runs(words, index, RUN, _marked(words, terms)):
                 shared = " ".join(words[start:stop])
                 source = index[" ".join(words[start:start + RUN])]
                 hits.append(f"{path}:{tokens[start][1]}: {stop - start} shared words, also in {source}: {shared}")

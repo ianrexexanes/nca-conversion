@@ -1,0 +1,5 @@
+# Named terms the own-words check does not count as shared prose. Only a term the plugin
+# used before the 0.5.0 study belongs here, such as a framework's own labels. Never add a
+# sentence of advice. One term per line; blank lines and lines starting with # are skipped.
+# Used by the /cro score, factors 1 to 4.
+What's in it for me? Is it for me? Does it work? What do I do next?

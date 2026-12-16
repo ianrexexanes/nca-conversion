@@ -156,6 +156,29 @@ class OverlapsTests(OverlapTestCase):
         self.assertIn("c.vtt", out)
 
 
+class ListedTermTests(OverlapTestCase):
+    TERM = " ".join(WORDS[:8])
+
+    def test_overlap_skips_a_run_inside_a_listed_term(self):
+        published = "Our own intro.\n- " + self.TERM.replace(" ", "?\n- ") + "\nOur own outro."
+        terms = [check_overlap.normalise(self.TERM)]
+        self.assertEqual(check_overlap.overlaps(published, self.TERM, terms=terms), [])
+        self.assertEqual(check_overlap.overlaps(published, self.TERM), [self.TERM])
+
+    def test_overlap_flags_a_run_that_extends_past_a_listed_term(self):
+        published = self.TERM + " " + WORDS[8]
+        source = " ".join(WORDS[1:9])  # the last 8-word window holds a word outside the term
+        terms = [check_overlap.normalise(self.TERM)]
+        self.assertEqual(check_overlap.overlaps(published, source, terms=terms), [" ".join(WORDS[1:9])])
+
+    def test_shipped_terms_file_loads(self):
+        path = Path(check_overlap.__file__).resolve().parent / "overlap_terms.txt"
+        terms = check_overlap.load_terms(path)
+        self.assertGreaterEqual(len(terms), 1)
+        for term in terms:
+            self.assertGreaterEqual(len(term), check_overlap.RUN)
+
+
 class FolderTests(OverlapTestCase):
     def test_sources_repeat_and_folders_are_read_recursively(self):
         self.write("one/deep/er/a.vtt", "WEBVTT\n\n00:00:00.000 --> 00:00:02.000\n" + RUN8 + "\n")

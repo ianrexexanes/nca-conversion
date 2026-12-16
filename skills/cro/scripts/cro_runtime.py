@@ -14,10 +14,21 @@ CLARITY_FILE = Path.home() / ".config" / "nca-conversion" / "clarity.token"
 ALLOWED_METHODS = ("GET", "HEAD", "OPTIONS")
 OWN_ABORTS = ("net::ERR_FAILED", "net::ERR_BLOCKED_BY_CLIENT")
 
-# Registers first, in the capture phase, so teardown handlers never run; no worker runs.
+# Registers first, in the capture phase, so teardown handlers never run; no worker runs. Current Chromium forbids
+# unload by Permissions Policy by default and reports a listener for it as a page error, so that one listener is
+# added only where the document allows the feature (document.featurePolicy.allowsFeature); without that API, it is added.
 INIT_SCRIPT = """
 (() => {
+  const allowed = (feature) => {
+    try {
+      const policy = document.featurePolicy;
+      return !policy || typeof policy.allowsFeature !== 'function' || policy.allowsFeature(feature);
+    } catch (error) {
+      return true;
+    }
+  };
   for (const type of ['beforeunload', 'pagehide', 'unload', 'visibilitychange', 'freeze', 'pageswap']) {
+    if (type === 'unload' && !allowed('unload')) continue;
     window.addEventListener(type, (event) => event.stopImmediatePropagation(), true);
   }
   delete window.SharedWorker;

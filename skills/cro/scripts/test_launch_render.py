@@ -375,6 +375,79 @@ class LaunchRenderInputTests(unittest.TestCase):
                 self.assertNotIn("Traceback", done.stdout + done.stderr)
 
 
+class _PolicyPages(BaseHTTPRequestHandler):
+    """One tiny page; /allow also sends a Permissions-Policy header that lets the page use unload."""
+
+    def do_GET(self):
+        body = b"<!doctype html><title>policy</title><p>hello</p>"
+        self.send_response(200)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        if self.path == "/allow":
+            self.send_header("Permissions-Policy", "unload=(self)")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def log_message(self, *args):
+        pass
+
+
+# Runs before the guard: records every type the page registers a listener for on window.
+_SPY = "(() => { const add = window.addEventListener; window.__types = []; window.addEventListener = function (t) { window.__types.push(t); return add.apply(this, arguments); }; })();"
+
+
+@SKIP
+class GuardUnloadListenerTests(unittest.TestCase):
+    """The guard adds its unload listener only where the document allows the unload feature."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.server = ThreadingHTTPServer(("127.0.0.1", 0), _PolicyPages)
+        cls.server.daemon_threads = True
+        threading.Thread(target=cls.server.serve_forever, daemon=True).start()
+        cls.base = "http://127.0.0.1:%d" % cls.server.server_address[1]
+        cls.addClassCleanup(cls.server.server_close)
+        cls.addClassCleanup(cls.server.shutdown)
+
+    def load(self, path, *, no_policy_api=False):
+        """(listener types the guard registered, console and page-error texts) for one load under the guard."""
+        from playwright.sync_api import sync_playwright
+        import cro_runtime
+        seen = []
+        with sync_playwright() as p:
+            browser = cro_runtime.guarded_launch(p)
+            try:
+                context = browser.new_context()
+                context.add_init_script(_SPY)
+                if no_policy_api:
+                    context.add_init_script("Object.defineProperty(Document.prototype, 'featurePolicy', {get() { return undefined; }});")
+                context.add_init_script(cro_runtime.INIT_SCRIPT)
+                page = context.new_page()
+                page.on("console", lambda m: seen.append(m.text))
+                page.on("pageerror", lambda e: seen.append(str(e)))
+                page.goto(self.base + path)
+                page.wait_for_timeout(300)
+                types = page.evaluate("window.__types")
+            finally:
+                browser.close()
+        return types, seen
+
+    def test_a_page_that_forbids_unload_gets_no_unload_listener_and_no_policy_error(self):
+        types, seen = self.load("/")
+        self.assertNotIn("unload", types)
+        self.assertEqual([t for t in seen if "ermissions policy" in t], [], seen)
+        self.assertIn("beforeunload", types)  # the other teardown listeners are still registered
+
+    def test_a_page_that_allows_unload_still_gets_the_listener(self):
+        types, seen = self.load("/allow")
+        self.assertIn("unload", types)
+        self.assertEqual([t for t in seen if "ermissions policy" in t], [], seen)
+
+    def test_without_the_policy_api_the_listener_is_still_added(self):
+        types, _seen = self.load("/", no_policy_api=True)
+        self.assertIn("unload", types)
+
+
 @SKIP
 class LaunchRenderLeakPaths(GuardLeakPathsMixin, unittest.TestCase):
     @classmethod

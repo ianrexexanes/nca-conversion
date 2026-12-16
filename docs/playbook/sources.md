@@ -77,14 +77,14 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | ThrillX | lHB-8fPinIQ | 11 Landing Page Tricks To Get More Sales INSTANTLY | 2025-12-09 | 32 | studied |  |
 | ThrillX | 7cQOtkbZF7c | The Easiest CRO Tweaks To Boost Ecommerce Sales | 2024-12-09 | 13 | studied |  |
 | ThrillX | UUlV-DKNfHw | How to Design Ecommerce Product Pages That Actually Convert | 2024-12-09 | 20 | studied |  |
-| ThrillX | U_Jr8dQ3y6M | GymShark's Landing Page Sucks... Here's How I'd Fix It | 2024-12-09 | 19 | queued |  |
-| ThrillX | 8tENDVU-5co | Watch Me Double This Pet Brand's Conversion Rate on Shopify | 2024-12-09 | 22 | queued |  |
-| ThrillX | K8mFlN8PLK4 | CRO Is Changing In 2025… Here’s Everything You Need To Know | 2024-12-09 | 13 | queued |  |
-| ThrillX | Uhf2Sf4jipw | 5 Biggest CRO Mistakes Ecommerce Brands Make (and how to fix them) | 2024-12-09 | 33 | queued |  |
-| ThrillX | UVLjtOtS8G8 | The Best CRO Splitests for Ecommerce | 2024-12-09 | 38 | queued |  |
-| ThrillX | qQonDnD5xqs | Use Beauty and Brains for Better Website Conversions \| Agents of Change Podcast \| ThrillX | 2024-12-09 | 29 | queued |  |
-| ThrillX | MHSwAkXyCTg | The ONE Element That Skyrockets Website Conversions by 80%+ | 2024-12-09 | 22 | queued |  |
-| ThrillX | KxnBLujnpUE | Shopify CRO Audit \| Watch Me Increase Conversions For This Hemp Protein Brand | 2024-12-09 | 6 | queued |  |
+| ThrillX | U_Jr8dQ3y6M | GymShark's Landing Page Sucks... Here's How I'd Fix It | 2024-12-09 | 19 | studied |  |
+| ThrillX | 8tENDVU-5co | Watch Me Double This Pet Brand's Conversion Rate on Shopify | 2024-12-09 | 22 | studied |  |
+| ThrillX | K8mFlN8PLK4 | CRO Is Changing In 2025… Here’s Everything You Need To Know | 2024-12-09 | 13 | studied |  |
+| ThrillX | Uhf2Sf4jipw | 5 Biggest CRO Mistakes Ecommerce Brands Make (and how to fix them) | 2024-12-09 | 33 | studied |  |
+| ThrillX | UVLjtOtS8G8 | The Best CRO Splitests for Ecommerce | 2024-12-09 | 38 | studied |  |
+| ThrillX | qQonDnD5xqs | Use Beauty and Brains for Better Website Conversions \| Agents of Change Podcast \| ThrillX | 2024-12-09 | 29 | studied |  |
+| ThrillX | MHSwAkXyCTg | The ONE Element That Skyrockets Website Conversions by 80%+ | 2024-12-09 | 22 | studied |  |
+| ThrillX | KxnBLujnpUE | Shopify CRO Audit \| Watch Me Increase Conversions For This Hemp Protein Brand | 2024-12-09 | 6 | studied |  |
 | ThrillX | W03ewS6PLEs | Microsoft Clarity COMPLETE Tutorial in 2026 to Skyrocket Conversions | 2024-12-09 | 30 | queued |  |
 | ThrillX | _NclO9hQOW0 | How to Build a High Converting Website - THINK Business LIVE Podcast - Arsh and Jon Dwoskin | 2024-12-09 | 23 | queued |  |
 | ThrillX | Wa5ZFlxB0pc | INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks | 2024-12-09 | 9 | queued |  |

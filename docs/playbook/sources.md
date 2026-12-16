@@ -85,11 +85,11 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | ThrillX | qQonDnD5xqs | Use Beauty and Brains for Better Website Conversions \| Agents of Change Podcast \| ThrillX | 2024-12-09 | 29 | studied |  |
 | ThrillX | MHSwAkXyCTg | The ONE Element That Skyrockets Website Conversions by 80%+ | 2024-12-09 | 22 | studied |  |
 | ThrillX | KxnBLujnpUE | Shopify CRO Audit \| Watch Me Increase Conversions For This Hemp Protein Brand | 2024-12-09 | 6 | studied |  |
-| ThrillX | W03ewS6PLEs | Microsoft Clarity COMPLETE Tutorial in 2026 to Skyrocket Conversions | 2024-12-09 | 30 | queued |  |
-| ThrillX | _NclO9hQOW0 | How to Build a High Converting Website - THINK Business LIVE Podcast - Arsh and Jon Dwoskin | 2024-12-09 | 23 | queued |  |
-| ThrillX | Wa5ZFlxB0pc | INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks | 2024-12-09 | 9 | queued |  |
-| ThrillX | BkhCVv3qzs8 | HotJar vs Microsoft Clarity: Which is Better For Your Website? (2025) | 2024-12-09 | 7 | queued |  |
-| ThrillX | nuq024eA5xM | ThrillX Reviews - Optimal Sports Management - Client Success Story | 2024-12-09 | 3 | queued |  |
+| ThrillX | W03ewS6PLEs | Microsoft Clarity COMPLETE Tutorial in 2026 to Skyrocket Conversions | 2024-12-09 | 30 | studied |  |
+| ThrillX | _NclO9hQOW0 | How to Build a High Converting Website - THINK Business LIVE Podcast - Arsh and Jon Dwoskin | 2024-12-09 | 23 | studied |  |
+| ThrillX | Wa5ZFlxB0pc | INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks | 2024-12-09 | 9 | studied |  |
+| ThrillX | BkhCVv3qzs8 | HotJar vs Microsoft Clarity: Which is Better For Your Website? (2025) | 2024-12-09 | 7 | studied |  |
+| ThrillX | nuq024eA5xM | ThrillX Reviews - Optimal Sports Management - Client Success Story | 2024-12-09 | 3 | studied |  |
 | ThrillX | c_rOsBGR5j8 | ThrillX Reviews - The Lion Group - Client Success Story | 2023-12-09 | 5 | queued |  |
 | ThrillX | 9mfR3dW_X4s | ThrillX Reviews - More Than A Bucket -  Client Success Story | 2023-12-09 | 4 | queued |  |
 | ThrillX | FT8fPLMS05o | ThrillX Reviews - Influence Hunter Client Success Story | 2023-12-09 | 4 | queued |  |
@@ -111,13 +111,13 @@ At the time of this commit the table has 17 `studied` rows (16 videos and the ch
 | Errol Tiozon | S8s13raWI0Y | Why Mika left her job and pursued Landing Page Design Full-time | 2025-12-09 | 63 | skipped | member story |
 | Errol Tiozon | GAkHbzZrlj0 | Answering the Top Common Landing Page Questions (TAGALOG) | 2025-12-09 | 55 | studied |  |
 | Errol Tiozon | OeXCJQWr688 | Trends in Business of Landing Page Design in 2025 (TAGALOG) | 2025-12-09 | 96 | skipped | freelancing talk |
-| Errol Tiozon | SrTE7ZbNzIg | Landing Page VS Website VS Funnels | 2024-12-09 | 12 | queued |  |
+| Errol Tiozon | SrTE7ZbNzIg | Landing Page VS Website VS Funnels | 2024-12-09 | 12 | studied |  |
 | Errol Tiozon | ZTRGyqwPbuk | I Interviewed This Successful Landing Page Designer - Mika Nomura | 2024-12-09 | 57 | skipped | member story |
 | Errol Tiozon | xj1enodLYv0 | I Interviewed This Successful Landing Page Designer - LJ Gahi | 2024-12-09 | 65 | skipped | member story |
 | Errol Tiozon | oK_MwSVfUQ0 | How I create a Digital Product - Ep 2 | 2024-12-09 | 25 | skipped | another topic outside page craft |
 | Errol Tiozon | v0JxtjVE4XA | How I make a Digital Product - Ep 1 | 2024-12-09 | 21 | skipped | another topic outside page craft |
-| Errol Tiozon | PgENaPrp34g | Basic Parts of a Landing Page | 2024-12-09 | 8 | queued |  |
-| Errol Tiozon | CO-GoWeNphQ | Conversion Design Foundation - Explained | 2024-12-09 | 32 | queued |  |
+| Errol Tiozon | PgENaPrp34g | Basic Parts of a Landing Page | 2024-12-09 | 8 | studied |  |
+| Errol Tiozon | CO-GoWeNphQ | Conversion Design Foundation - Explained | 2024-12-09 | 32 | studied |  |
 | Errol Tiozon | Fy3xLUoc_Ew | Simple Framework for Getting Landing Page Clients | 2024-12-09 | 3 | skipped | freelancing talk |
 | Errol Tiozon | WDVQawNCOo8 | 6 Conversion Design Principles Every Landing Page Designers Should Know | 2024-12-09 | 2 | queued |  |
 | Errol Tiozon | pA6Jdudk1Z8 | How Can We Niche Down Even If You Don't Know Your Skills Yet | 2024-12-09 | 2 | skipped | freelancing talk |

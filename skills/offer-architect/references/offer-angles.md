@@ -60,6 +60,13 @@ proposal are usually not the same line.
 **Test an angle on the surface it was written for.** An angle written for cold traffic, tried on a
 page reached by people who already know the brand, tells you nothing about the angle.
 
+## The angle follows the buying path
+
+The page's row in the brief says how its buyer buys. For a `Tender or committee` buyer the angle has to
+make a committee-ready item worth taking, such as a spec sheet, a reference case or a comparison
+document, and not a cold call booking. The mechanism and the narrow audience carry that best, because a
+committee member forwards a claim they can defend.
+
 ## Naming the offer
 
 Giving the offer a name changes what it can do. Naming turns it from an instance of a category into a

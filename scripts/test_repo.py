@@ -1422,6 +1422,72 @@ class BuyingPathTests(unittest.TestCase):
         self.assertIn("Traffic and awareness, Business model and buying path,", s)
 
 
+class BuyingPathReadersTests(unittest.TestCase):
+    """The offer, page build and audit skills read the page's row in `## Business model and buying path`."""
+
+    def offer(self):
+        return read("skills", "offer-architect", "SKILL.md")
+
+    def test_offer_architect_reads_buying_path_first(self):
+        s = flat(section(self.offer(), "Read the brief first, if one exists"))
+        self.assertIn("`## Business model and buying path`", s)
+        self.assertIn("the page's row", s)
+        self.assertIn("temperature", s)
+        self.assertIn("NOT ESTABLISHED", s)
+
+    def test_offer_architect_committee_offer_rule(self):
+        s = flat(section(self.offer(), "Read the brief first, if one exists"))
+        self.assertIn("`Tender or committee`", s)
+        self.assertIn("never a cold \"Book a call\"", s)
+        for part in ("committee-ready", "low-commitment", "spec sheet", "reference case", "comparison document"):
+            self.assertIn(part, s)
+        angles = flat(read("skills", "offer-architect", "references", "offer-angles.md"))
+        self.assertIn("committee-ready item", angles)
+        self.assertIn("not a cold call booking", angles)
+
+    def test_page_build_picks_layout_by_model_path_and_type(self):
+        s = flat(read("skills", "conversion-page-build", "SKILL.md"))
+        self.assertIn("business model plus buying path plus page type picks the layout", s)
+        self.assertIn("`references/page-types-<model>.md`", s)
+        for model in ("b2b-services", "ecommerce", "saas", "bookings"):
+            self.assertIn("`" + model + "`", s)
+        self.assertIn("Buying-path variants", s)
+        self.assertIn("When the model is `pending`, the page has no row or that model's file does not exist yet, use `references/page-types.md`", s)
+        self.assertIn("Read each page's own row", s)
+
+    def test_audit_defines_ask_path_mismatch(self):
+        s = flat(section(cpa_skill(), "The page's row in the brief"))
+        for part in ("ASK-PATH MISMATCH", "\"Fix now\"", "whenever the row's buying path is not `pending`",
+                     "whatever the business model", "changes no factor score",
+                     "the page's primary ask, the row's buying path and the page goal the path sets",
+                     "A cold page that first asks for a smaller step toward that goal is not a mismatch"):
+            self.assertIn(part, s)
+
+    def test_audit_without_model_is_0_4_1(self):
+        s = section(cpa_skill(), "The page's row in the brief")
+        paragraphs = s.split("\n\n")
+        self.assertGreater(len(paragraphs), 1, "the audit skill has no section on the page's row in the brief")
+        first = flat(paragraphs[1])
+        self.assertIn("has no row for the page, or a row whose business model and buying path are both `pending`", first)
+        self.assertIn("is the 0.4.1 audit", first)
+        self.assertIn("nothing about buying paths or model checks", first)
+        self.assertNotIn("ASK-PATH MISMATCH", first)
+        flat_s = flat(s)
+        self.assertIn("Model checks run only when the row names a business model other than `pending`", flat_s)
+        self.assertIn("`references/checks-<model>.md`", flat_s)
+        self.assertIn("no model checks, with no error and no invented checks", flat_s)
+        self.assertIn("adjusts no factor score", flat_s)
+        self.assertIn("cited in that factor's evidence", flat_s)
+
+    def test_cro_audit_flags_ask_path_mismatch(self):
+        s = flat(audit_step(1))
+        for part in ("ASK-PATH MISMATCH", "under Fix now", "changes no factor score", "`Tender or committee`",
+                     "buying path is not `pending`", "is not a mismatch"):
+            self.assertIn(part, s)
+        self.assertIn("audited exactly as in 0.4.1", s)
+        self.assertIn("ASK-PATH MISMATCH", flat(audit_framework()))
+
+
 class HeroCommandTests(unittest.TestCase):
     def test_hero_asks_the_page_questions_first(self):
         for part in ("mode", "page role", "traffic", "awareness", "register", "language", "the one action"):

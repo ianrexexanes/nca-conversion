@@ -19,6 +19,13 @@ inputs here rather than things to re-decide: **Register**, the ranked **Objectio
 available**. Register in particular is set once per client and inherited — see
 `../audience-research/SKILL.md`.
 
+Take the page's row in `## Business model and buying path` as an input too. Its buying path sets the end
+goal the offer works toward and how success is measured; the temperature in `## Traffic and awareness`
+still sizes the first ask. For a `Tender or committee` buyer the offer is never a cold "Book a call".
+It is a committee-ready, low-commitment item the buyer can take to the committee: a spec sheet, a
+reference case or a comparison document. Where the path is `pending`, or the page has no row, write
+`NOT ESTABLISHED` for the goal and do not assume leads.
+
 Without a brief you can still run, but say so in the output and mark every audience claim
 `NOT ESTABLISHED — <what would close it>`. An offer designed against an assumed buyer is an offer
 whose diagnosis nobody can check later.

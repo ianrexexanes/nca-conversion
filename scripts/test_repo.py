@@ -3233,11 +3233,14 @@ class ModelCheckTests(unittest.TestCase):
         return rows
 
     def test_check_sets_have_the_row_shape(self):
+        self.assertEqual({p.name for p in self.REFS.glob("checks-*.md")}, set(self.MODELS))
         for name, model in self.MODELS.items():
             with self.subTest(file=name):
                 lines = self.text(name).splitlines()
                 self.assertEqual(lines[0], "# Checks: " + model)
                 self.assertEqual(lines.count(self.HEADER), 1)
+                table = [l for l in lines if l.startswith("|")]
+                self.assertEqual(len(table) - 2, len(self.rows(name)), "a row stands outside the table")
                 for row in self.rows(name):
                     self.assertEqual(len(row), 5, row)
                     check, _, priority, _, source = row
@@ -3258,6 +3261,22 @@ class ModelCheckTests(unittest.TestCase):
         top = flat(self.text("checks-ecommerce.md").split(self.HEADER)[0])
         self.assertIn("Read the General rows and the rows for the page's type", top)
 
+    def test_b2b_checks_cover_every_layout_page(self):
+        types = {row[1] for row in self.rows("checks-b2b-services.md")}
+        self.assertEqual(types, {"General", "Homepage", "Service page", "About", "Pricing or packages", "Case study",
+                                 "Contact"})
+
+    def test_general_rows_spare_the_pages_without_exits(self):
+        top = flat(self.text("checks-ecommerce.md").split(self.HEADER)[0])
+        self.assertIn("The checkout and the paid-ad landing page have no exits: skip the General rows on", top)
+
+    def test_a_fault_found_twice_is_reported_once(self):
+        said = "is reported once: it keeps its section"
+        for name in self.MODELS:
+            with self.subTest(file=name):
+                self.assertIn(said, flat(self.text(name).split(self.HEADER)[0]))
+        self.assertIn(said, audit_step(8))
+
     def test_audit_loads_check_sets_only_with_a_model(self):
         listed = flat(section(cpa_skill(), "What each reference file is for"))
         for name, model in self.MODELS.items():
@@ -3265,6 +3284,8 @@ class ModelCheckTests(unittest.TestCase):
                 self.assertTrue((self.REFS / name).is_file())
                 self.assertIn("`references/%s`" % name, listed)
                 self.assertIn("names `%s`" % model, listed)
+        self.assertIn("only when the page's row names `%s`" % self.MODELS["checks-b2b-services.md"], listed)
+        self.assertIn("only when it names `%s`" % self.MODELS["checks-ecommerce.md"], listed)
         self.assertIn("Model checks run only when the row names a business model other than `pending`", flat(cpa_skill()))
         self.assertIn("A row that names a business model other than `pending` also loads that model's check set", audit_step(1))
         self.assertIn("With no check set loaded, no output says anything about model checks", audit_step(8))
@@ -3288,6 +3309,7 @@ class ModelCheckTests(unittest.TestCase):
                      "conversion-page-build/references/page-types-<model>.md",
                      "When the model is `pending`, the page has no row", "conversion-page-build/references/page-types.md`"):
             self.assertIn(part, hero_step)
+        self.assertIn("It wins over the type above", hero_step)
         page_text = read("skills", "cro", "references", "page.md")
         page_step = step_of(page_text, 2)
         for part in ("names a business model other than `pending`", "page-types-<model>.md", "For every other page",

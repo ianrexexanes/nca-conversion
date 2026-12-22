@@ -208,7 +208,7 @@ Sources:
 
 ### Open the subheadline with the pain, then give the solution
 
-Name the frustration first, then list how your approach delivers the headline's result and the points that set you apart. People care how you work only once they believe you can fix the problem. One speaker keeps the pain first for cases where it is strong.
+Name the frustration first, then list how your approach delivers the headline's result and the points that set you apart. People care how you work only once they believe you can fix the problem. One speaker leads with the pain only when it is strong.
 
 Sources:
 
@@ -264,7 +264,7 @@ Sources:
 
 ### Build the first screen from the same set of parts
 
-Use a benefit headline, a subheadline on how, an action-worded button with reassurance under it, an image or video that shows the result or what you do, and proof. One speaker reports that conversions and qualified leads rose 132 percent on a client's rebuilt first screen. In another video the speaker names six principles for this section and says to meet at least four or five of them, because they work together.
+Use a benefit headline, a subheadline on how, an action-worded button with reassurance under it, an image or video that shows the result or what you do, and proof. One speaker reports that conversions and qualified leads rose 132 percent on a client's rebuilt first screen. In another video the speaker names six principles for this section: a clear offer, proof, a picture or video that backs it up, visual order, an easy button, and answers to fear and doubt. Meet at least four or five of them, because they work together.
 
 Sources:
 

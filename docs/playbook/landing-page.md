@@ -743,7 +743,7 @@ Sources:
 
 ### Open the subheadline with the pain, then the solution
 
-Name the frustration the visitor wants to escape, then list how your approach delivers the headline result in a short run of points. A subheadline that only repeats the service name wastes the slot. One speaker keeps the pain first for cases where it is strong.
+Name the frustration the visitor wants to escape, then list how your approach delivers the headline result in a short run of points. A subheadline that only repeats the service name wastes the slot. One speaker leads with the pain only when it is strong.
 
 Sources:
 
@@ -1570,7 +1570,7 @@ Sources:
 
 ### Use a standard layout with the gallery on one side and the buy area on the other
 
-A common version has the gallery on the left and the description and button on the right.
+Keep to the layout shoppers know, for example the gallery on the left and the description and button on the right.
 
 Sources:
 

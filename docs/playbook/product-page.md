@@ -154,7 +154,7 @@ Sources:
 
 ### Replace text walls with short value points and icons
 
-Visitors mostly scan, and big paragraphs get skipped or cause exits. Turn them into a couple of lines plus icons that name each benefit, with plenty of imagery. One speaker tells one drinks brand's test in several videos, with a conversion lift of 25 or 33 percent depending on the video, and reports 23 percent for another store that put four such icons on every product.
+Visitors mostly scan, and big paragraphs get skipped or cause exits. Turn them into a couple of lines plus icons that name each benefit, with plenty of imagery. One speaker tells one drinks brand's test in more than one video, with a conversion lift of 25 or 33 percent depending on the video, and reports 23 percent for another store that put four such icons on every product.
 
 Sources:
 

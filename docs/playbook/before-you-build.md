@@ -297,7 +297,7 @@ Sources:
 
 ### Read competitors' messaging to sharpen your own
 
-One client says the agency's notes on what others in the industry were doing gave the team ideas and helped it sharpen its own message. Look at what competitors say before you settle yours.
+One client says notes from its agency on what others in the industry were doing gave the team ideas and helped it sharpen its own message. Look at what competitors say before you settle yours.
 
 Sources:
 

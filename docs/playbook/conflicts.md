@@ -101,7 +101,7 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: A homepage, above all a shop's, may carry one or two prominent buttons on the first screen, one for each main group of visitors. ([Homepage: Place one or two main calls to action above the fold](homepage.md#place-one-or-two-main-calls-to-action-above-the-fold))
 - The plugin: The page procedure asks for one action with a single destination for every button, while the description of a home page gives each audience segment its own button to its own page. ([page.md](../../skills/cro/references/page.md), section "The /cro page procedure"; [page-types.md](../../skills/conversion-page-build/references/page-types.md), section "Home page")
-- Default: Until this is settled, a build follows the page procedure: one button, one destination. Neither the buying path nor the register says whether two audience buttons count as one action.
+- Default: Until this is settled, a homepage has one main button, or two when it serves two distinct groups, each leading to its own page. Every other page keeps one button and one destination. Neither the buying path nor the register says whether two audience buttons count as one action.
 - Still open: yes
 
 ### No button near the top of a long copy page
@@ -178,7 +178,7 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: Where shoppers balk at the price, move it under the trust signals and let a sticky button keep the action in reach; one speaker reports a 32 percent lift. Course pages may hold it until the end. ([Product page: Move the price lower and stack trust above it when price is the objection](product-page.md#move-the-price-lower-and-stack-trust-above-it-when-price-is-the-objection); [Pricing: Hold the price of a course or info product until the end](pricing.md#hold-the-price-of-a-course-or-info-product-until-the-end); [Social proof: Show proof before the price when shoppers balk at it](social-proof.md#show-proof-before-the-price-when-shoppers-balk-at-it))
 - The plugin: Consumer pages show the price before the click, and the audit counts a price nobody can see as a fault except on high-ticket or call-booked offers. ([section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "CTA"; [audit-framework.md](../../skills/conversion-page-audit/references/audit-framework.md), section "Solution")
-- Default: The price stays visible beside the button. Neither the buying path nor the register covers a proven price objection, for example at a shop that costs more than its rivals.
+- Default: The price stays visible beside the button. A shop whose brief records a price objection may test it lower, under the trust signals, as a split test with the price still on the page. Neither the buying path nor the register covers a proven price objection, for example at a shop that costs more than its rivals.
 - Still open: yes
 
 ### Crossed-out bonus values and a total value reveal
@@ -274,7 +274,7 @@ These are the places where the studied sources disagree with each other, or with
 
 ### A raised compare-at price to make the saving look larger
 
-- The sources: One speaker describes the same test in two videos. The crossed-out prices and the savings shown went up on every pack while buyers paid the same, so the deal felt bigger, and conversions rose by about 11.74 percent. ([note on the first video](sources/thrillx/lHB-8fPinIQ.md), row 27; [note on the second video](sources/thrillx/UUlV-DKNfHw.md), row 17)
+- The sources: One speaker describes the same test in two videos. The crossed-out prices and the savings shown went up on every pack while buyers paid the same, so the deal felt bigger. The same test also made each step up save the same amount. Conversions rose by about 11.74 percent. ([note on the first video](sources/thrillx/lHB-8fPinIQ.md), row 27; [note on the second video](sources/thrillx/UUlV-DKNfHw.md), row 17)
 - The plugin: A price anchor is believable only when the higher figure is real and published. ([pricing-and-anchoring.md](../../skills/offer-architect/references/pricing-and-anchoring.md), section "Does the anchor read as credible, or as pressure?")
 - Default: Use real former prices only. No buying path or register changes this.
 - Still open: no

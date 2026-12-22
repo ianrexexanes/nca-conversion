@@ -528,7 +528,7 @@ Sources:
 
 ### Steer buyers to the middle option by making each step up save the same amount
 
-One speaker says people drift toward the middle of three options because it feels safe. That speaker's test changed a second thing at once: the crossed-out prices went up while buyers paid the same.
+One speaker says people drift toward the middle of three options because it feels safe. The speaker tested this together with higher crossed-out prices, with buyers paying the same.
 
 Sources:
 

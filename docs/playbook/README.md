@@ -1,6 +1,6 @@
 # Conversion playbook
 
-This playbook holds 947 rules for pages that are built to convert. They come from two creators' video libraries and one checklist, and each rule is restated in our own words and linked to the moment in the source where it comes from. The plugin's page layouts and audit checks link to these rules, and anyone can open a rule's source and see whether it holds up. Neither creator wrote or reviewed this playbook, and neither has endorsed it.
+This playbook holds 946 rules for pages that are built to convert. They come from two creators' video libraries and one checklist, and each rule is restated in our own words and linked to the moment in the source where it comes from. The plugin's page layouts and audit checks link to these rules, and anyone can open a rule's source and see whether it holds up. Neither creator wrote or reviewed this playbook, and neither has endorsed it.
 
 ## Sources and credit
 
@@ -25,7 +25,7 @@ That makes 80 studied videos. A further 96 videos were skipped, each for a reaso
 | [case-study.md](case-study.md) | Case studies: what to show, how to make them believable and where to put them | 8 |
 | [contact-and-forms.md](contact-and-forms.md) | Contact pages and lead or sign-up forms: fields, length, surroundings and placement | 31 |
 | [all-pages.md](all-pages.md) | Rules for every page: copy basics, page jobs, navigation, calls to action, speed and the footer | 50 |
-| [before-you-build.md](before-you-build.md) | Research, discovery questions and audits to finish ahead of a design or rebuild | 53 |
+| [before-you-build.md](before-you-build.md) | Research, discovery questions and audits to finish ahead of a design or rebuild | 52 |
 | [psychology.md](psychology.md) | Buyer psychology and persuasion principles, each tied to an action on the page | 72 |
 | [design-hierarchy.md](design-hierarchy.md) | What a visitor sees first, and how layout, spacing, type, colour, images and mobile design help the sale | 80 |
 | [social-proof.md](social-proof.md) | Reviews, testimonials, ratings, press, client logos and trust seals, and where to place them | 52 |

@@ -10,7 +10,7 @@ Proof, visual design, buyer psychology and testing have their own files: [social
 
 ### Put most early effort into the first screen
 
-Every visitor sees the first screen, and several videos report that many never scroll past it, some putting the share at about 60 percent. The advice is to spend 80 to 90 percent of early design and copy effort there and to test it first. One video reports gains of over 130 percent from testing that section alone, and another reports rises of 64 and 132 percent for two clients.
+Every visitor sees the first screen, and several videos report that many never scroll past it, some putting the share at about 60 percent. The advice is to spend 80 to 90 percent of early design and copy effort there and to test it first. One speaker reports gains of over 130 percent from testing that section alone, and in another video names 64 and 132 percent for two clients.
 
 Sources:
 
@@ -208,7 +208,7 @@ Sources:
 
 ### Open the subheadline with the pain, then give the solution
 
-Name the frustration first, then list how your approach delivers the headline's result and the points that set you apart. People care how you work only once they believe you can fix the problem.
+Name the frustration first, then list how your approach delivers the headline's result and the points that set you apart. People care how you work only once they believe you can fix the problem. One speaker keeps the pain first for cases where it is strong.
 
 Sources:
 
@@ -217,6 +217,7 @@ Sources:
 - ThrillX, "The Only Landing Page Guide You'll Ever Need": [40:23](https://youtu.be/1AAcCET2Hiw?t=2423)
 - ThrillX, "Watch Me Fix This Business Owner's Landing Page in 19 Minutes": [03:25](https://youtu.be/nl9tqxzNk7E?t=205)
 - ThrillX, "The ONE Element That Skyrockets Website Conversions by 80%+": [06:34](https://youtu.be/MHSwAkXyCTg?t=394)
+- ThrillX, "The EXACT System to Turn Website Visitors In To Buyers": [23:56](https://youtu.be/UJ_F0J2a7aI?t=1436)
 
 ### Make every section headline carry its benefit
 
@@ -263,7 +264,7 @@ Sources:
 
 ### Build the first screen from the same set of parts
 
-Use a benefit headline, a subheadline on how, an action-worded button with reassurance under it, an image or video that shows the result or what you do, and proof. One speaker reports that conversions and qualified leads rose 132 percent on a client's before-and-after first screen.
+Use a benefit headline, a subheadline on how, an action-worded button with reassurance under it, an image or video that shows the result or what you do, and proof. One speaker reports that conversions and qualified leads rose 132 percent on a client's rebuilt first screen. In another video the speaker names six principles for this section and says to meet at least four or five of them, because they work together.
 
 Sources:
 
@@ -582,11 +583,12 @@ Sources:
 
 ### Turn text blocks into short value points with icons
 
-Give each short value point an icon so a shopper grasps the benefits at a glance. By one speaker's account, this lifted conversion 33 percent on a drinks brand, and a product-page version with four icons lifted it 23 percent.
+Give each short value point an icon so a shopper grasps the benefits at a glance. By one speaker's account, this lifted conversion 25 or 33 percent on a drinks brand, depending on the video, and a product-page version with four icons lifted it 23 percent.
 
 Sources:
 
 - ThrillX, "The Easiest CRO Tweaks To Boost Ecommerce Sales": [06:26](https://youtu.be/7cQOtkbZF7c?t=386)
+- ThrillX, "Increase Your Conversion Rate INSTANTLY With This CRO Concept [Ecommerce 2025]": [07:29](https://youtu.be/Mljd2UsicAY?t=449)
 
 ### Show best sellers and key products under the first screen
 
@@ -652,7 +654,7 @@ Sources:
 
 ### Add a second route to key collections with a row of category icons
 
-Many visitors never open the menu, so put icons that jump to collections at the top of the page. Several videos report an 18 percent conversion lift on a safety store after category icons from lower on the homepage went to the top, and another video reports gains of 25 to 50 percent or more from round icons with a sub-menu.
+Many visitors never open the menu, so put icons that jump to collections at the top of the page. Two videos report an 18 percent conversion lift on one safety store after category icons from lower on the homepage went to the top, and another video reports gains of 25 to 50 percent or more from round icons with a sub-menu.
 
 Sources:
 
@@ -704,7 +706,7 @@ Sources:
 
 ### Show the search field openly
 
-Do not hide it under a magnifier icon, on desktop or mobile, since hidden actions get used less. Several videos report that visitors who search convert several times more, with one saying two to four times and advising prominent search on large catalogs.
+Do not hide it under a magnifier icon, on desktop or mobile, since hidden actions get used less. Two videos report that visitors who search convert several times more, with one saying two to four times and advising prominent search on large catalogs.
 
 Sources:
 

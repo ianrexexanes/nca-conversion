@@ -743,7 +743,7 @@ Sources:
 
 ### Open the subheadline with the pain, then the solution
 
-Name the frustration the visitor wants to escape, then list how your approach delivers the headline result in a short run of points. A subheadline that only repeats the service name wastes the slot.
+Name the frustration the visitor wants to escape, then list how your approach delivers the headline result in a short run of points. A subheadline that only repeats the service name wastes the slot. One speaker keeps the pain first for cases where it is strong.
 
 Sources:
 
@@ -759,6 +759,7 @@ Sources:
 - ThrillX, "How to Create a High Converting Landing Page in 2025": [03:31](https://youtu.be/2bFkI0iTxzE?t=211)
 - ThrillX, "4 Proven Steps to Build a MILLION DOLLAR Landing Page": [14:47](https://youtu.be/KneaEGicMZ4?t=887)
 - ThrillX, "The ONE Element That Skyrockets Website Conversions by 80%+": [06:34](https://youtu.be/MHSwAkXyCTg?t=394)
+- ThrillX, "The EXACT System to Turn Website Visitors In To Buyers": [23:56](https://youtu.be/UJ_F0J2a7aI?t=1436)
 
 ### Back the hero headline with the pain and three or four value points
 
@@ -1569,7 +1570,7 @@ Sources:
 
 ### Use a standard layout with the gallery on one side and the buy area on the other
 
-For example, the gallery on the left and the description and button on the right.
+A common version has the gallery on the left and the description and button on the right.
 
 Sources:
 
@@ -1740,7 +1741,7 @@ Sources:
 
 ### Link every button to a separate contact page for high-anxiety offers
 
-This keeps the visitor from seeing more sections on the way to a form. It runs against the advice to scroll down to a form on the same page.
+When the purchase stirs strong feelings or worry, a contact page of its own spares the visitor from passing more sections on the way to the form. It runs against the advice to scroll down to a form on the same page.
 
 Sources:
 

@@ -50,7 +50,7 @@ Sources:
 
 ### Add a row of category icons as a second route into collections
 
-Many visitors never open the menu, especially on mobile, so a row of round or image-led category icons near the top gives them another way in. Several videos report an 18% conversion lift on a safety-products store after its category icons went to the top of the homepage, and another video reports gains of 25 to 50 percent or more in other tests. One speaker also reports a large lift from putting images in the navigation menu, with no figure given. Treat these as results to test, not promises.
+Many visitors never open the menu, especially on mobile, so a row of round or image-led category icons near the top gives them another way in. Two videos report an 18% conversion lift on one safety-products store after its category icons went to the top of the homepage, and another video reports gains of 25 to 50 percent or more in other tests. One speaker also reports a large lift from putting images in the navigation menu, with no figure given. Treat these as results to test, not promises.
 
 Sources:
 
@@ -70,7 +70,7 @@ Sources:
 
 ### Make search prominent on large catalogues
 
-One example is a store with over two thousand products where search was hard to find. One speaker reports from audits that visitors who search buy at two to four times the rate of those who do not.
+Put the search field where shoppers see it at once when the catalogue is large. One speaker's example is a store with over two thousand products and a hard-to-find search, and the speaker reports from audits that visitors who search buy at two to four times the rate of those who do not.
 
 Sources:
 

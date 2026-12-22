@@ -54,13 +54,13 @@ Sources:
 
 ### Lead with the benefit, not the feature
 
-Turn each feature into what it does for the visitor, and keep asking what is in it for them. One speaker suggests asking "so that what?" until you reach the business outcome, and reports that a cold-email client's headline about booked meetings and closed deals, in place of one about inbox placement, raised conversions and qualified leads by 134% in an A/B test. Example: wireless headphones sold as listening with no tangled cords.
+Turn each feature into what it does for the visitor, and keep asking what is in it for them. One speaker suggests asking "so that what?" until you reach the business outcome, and reports that a cold-email client's headline about booked meetings and closed deals, in place of one about inbox placement, raised conversions and qualified leads by 134 percent in an A/B test (146 percent in another video). Example: wireless headphones sold as listening with no tangled cords.
 
 Sources:
 
 - ThrillX, "I’ve built 400+ landing pages and learned this...": [23:56](https://youtu.be/6UUMjp_UuzQ?t=1436)
 - ThrillX, "How to Build a High Converting Website - THINK Business LIVE Podcast - Arsh and Jon Dwoskin": [05:46](https://youtu.be/_NclO9hQOW0?t=346)
-- ThrillX, "Give me 8 minutes, and I’ll improve your site conversion rate by 110%...": [03:27](https://youtu.be/hsUq8BfgEUo?t=207)
+- ThrillX, "Give me 8 minutes, and I’ll improve your site conversion rate by 110%...": [03:27](https://youtu.be/hsUq8BfgEUo?t=207), [04:31](https://youtu.be/hsUq8BfgEUo?t=271)
 - ThrillX, "How To Build a Landing Page SO Premium They Beg You To Buy": [11:45](https://youtu.be/vySA02B8SLE?t=705), [12:15](https://youtu.be/vySA02B8SLE?t=735)
 - ThrillX, "32 Landing Page Tricks To Get More Leads INSTANTLY": [05:39](https://youtu.be/y2BWcqdH7bA?t=339)
 
@@ -257,7 +257,7 @@ Sources:
 
 ### Fix the page before adding paid or social traffic
 
-If visitors do not act, every channel will look like a failure when the real fault is the page. Make the site convert first, then add sources.
+One client of an agency warns that a firm can pay for influencers, Facebook and TikTok, decide that no channel works, and miss that the limit is its own site. Make the site convert first, then add sources.
 
 Sources:
 
@@ -399,7 +399,7 @@ Sources:
 
 ### Avoid early pop-ups and make the cookie notice quick to close
 
-Let visitors close or accept the cookie notice in under two seconds.
+Hold back disruptive pop-ups early in the visit, and let visitors close or accept the cookie notice in under two seconds.
 
 Sources:
 
@@ -456,7 +456,7 @@ Sources:
 
 ### Do not install apps on the strength of a promised uplift
 
-One speaker reports that an app claiming a 30% lift had taken that number from another brand in another category. Check fit and test it.
+One speaker says stores add apps that promise a lift, such as 30 percent, and never see it, because the number came from another brand in another category. Check fit and test it.
 
 Sources:
 

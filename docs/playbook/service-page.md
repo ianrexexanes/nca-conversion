@@ -265,7 +265,7 @@ Sources:
 
 ### Put the lead form in the first screen for search visitors
 
-When a search-driven page draws high-intent visitors, the form takes the place of an image or video. For organic search and content traffic, keep the core first screen elements and add a form to them. The rest of the page then covers credibility, benefits and easy next steps. A local web design agency page ranking in search is one fit.
+Visitors from search are high intent, so a form in the first screen catches the lead at once. Two videos differ on the layout: one puts the form in place of the image or video, the other keeps the core first screen elements and adds a form to them. The rest of the page then covers credibility, benefits and easy next steps. A local web design agency page ranking in search is one fit.
 
 Sources:
 
@@ -316,7 +316,7 @@ Sources:
 
 ### Give the how it works section a benefit headline
 
-Head it with a benefit that makes success seem easy, and show numbered steps with benefit led titles. One example headline promises the dream lawn in just four steps. Also applies to Bookings and enrolments.
+Head it with a benefit that makes success seem easy, not with a vague process phrase, and show numbered steps with benefit led titles. One example headline promises the dream lawn in just four steps. Also applies to Bookings and enrolments.
 
 Sources:
 

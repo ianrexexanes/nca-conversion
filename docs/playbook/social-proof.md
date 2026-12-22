@@ -225,7 +225,7 @@ Sources:
 
 ### Add a quote from the outlet under each featured in logo
 
-Bare press logos are overused and tell the visitor little, and a repeated strip can lower trust. A short quote from the publication makes the logo count as evidence. One speaker reports that this change lifted one client's conversion 38 percent. Another video reports a large boost for a drinks brand.
+Bare press logos are overused and tell the visitor little, and a repeated strip can lower trust. A short quote from the publication makes the logo count as evidence. One speaker reports that this change alone lifted conversions 38 percent for a drinks brand that had been on a well-known podcast.
 
 Sources:
 
@@ -510,16 +510,17 @@ Sources:
 
 ### Give the main button more weight than the trust badges
 
-When the button and the badges share a colour, nothing reads as the main action. Keep badges on a quiet neutral bar. In one speaker's test of a redesigned first screen, with one large headline, a high contrast button and quieter badges among the changes, conversion rose 64 percent and revenue per visitor 72 percent.
+When the button and the badges share a colour, nothing reads as the main action. Keep badges on a quiet neutral bar. In one speaker's test of a redesigned first screen, with one large headline, a high contrast button and quieter badges among the changes, conversion rose 64 percent and revenue per visitor 52 to 72 percent, depending on the video.
 
 Sources:
 
 - ThrillX, "The Best CRO Splitests for Ecommerce": [10:00](https://youtu.be/UVLjtOtS8G8?t=600)
 - ThrillX, "Increase Your Conversion Rate INSTANTLY With This CRO Concept [Ecommerce 2025]": [12:20](https://youtu.be/Mljd2UsicAY?t=740)
+- ThrillX, "The BEST Conversion Rate Optimization Tutorial for Ecommerce in 2025": [35:57](https://youtu.be/eWWOJL1y8Qw?t=2157)
 
 ### Show proof on the homepage first screen, even for a known brand
 
-A review count or customer figure at the top builds trust at once, and every nudge to engage helps. Show awards and certifications, ratings from a review platform and logos of featured outlets or carried brands somewhere on the homepage. One speaker reports a 64 percent conversion rise and 52 percent more revenue per visitor from a redesign that combined proof with a value proposition and benefits bar.
+A review count or customer figure at the top builds trust at once, and every nudge to engage helps. Show awards and certifications, ratings from a review platform and logos of featured outlets or carried brands somewhere on the homepage. One speaker reports a 64 percent conversion rise and 52 to 72 percent more revenue per visitor, depending on the video, from a redesign that combined proof with a value proposition and benefits bar.
 
 Sources:
 
@@ -529,6 +530,7 @@ Sources:
 - ThrillX, "Watch Me Double This Pet Brand's Conversion Rate on Shopify": [03:45](https://youtu.be/8tENDVU-5co?t=225)
 - ThrillX, "The Easiest CRO Tweaks To Boost Ecommerce Sales": [10:59](https://youtu.be/7cQOtkbZF7c?t=659)
 - ThrillX, "The BEST Conversion Rate Optimization Tutorial for Ecommerce in 2025": [35:57](https://youtu.be/eWWOJL1y8Qw?t=2157)
+- ThrillX, "Increase Your Conversion Rate INSTANTLY With This CRO Concept [Ecommerce 2025]": [12:20](https://youtu.be/Mljd2UsicAY?t=740)
 - [304+ Shopify checklist: home page](sources/errol-checklist/home.md), items 2, 4, 13, 20
 
 ### Add selling sections beyond a hero, a product row and reviews

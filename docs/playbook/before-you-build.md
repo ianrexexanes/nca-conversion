@@ -256,7 +256,7 @@ Sources:
 
 ### Audit the current site and name its problems before redesigning
 
-Walk through what is there and list concrete improvements, then change those, instead of redesigning on a hunch. Base the plan on what the company is trying to tell its buyers. One client says that is what set the agency's review apart from the stock ones others sent. A free audit before any build also shows the client how you think.
+Walk through what is there, list concrete improvements, then change those instead of redesigning on a hunch. Four clients of one agency say their projects began this way. One says the review stood out from the stock ones others sent because it looked at what the company wanted to tell its buyers. Another calls an audit the best start, since it shows how the agency thinks and gives findings to use right away.
 
 Sources:
 
@@ -297,7 +297,7 @@ Sources:
 
 ### Read competitors' messaging to sharpen your own
 
-Look at what competitors in the same industry say, then use it as inspiration for a sharper message to your customers.
+One client says the agency's notes on what others in the industry were doing gave the team ideas and helped it sharpen its own message. Look at what competitors say before you settle yours.
 
 Sources:
 
@@ -381,7 +381,7 @@ Sources:
 
 ### Lead the client with a recommended direction and plain explanations
 
-When the owner is not a design expert, bring a clear direction instead of only taking orders. Explain the options in plain terms. One client says the builder's clear explanations are what won them over.
+One client with little web design experience chose an agency because it said what the site should do instead of only taking orders. Another says the builder's clear explanations were what won them over. Bring a clear direction and explain the options in plain terms.
 
 Sources:
 
@@ -471,14 +471,6 @@ Apply surveys, user tests and recordings to the pages with the most traffic, rev
 Sources:
 
 - ThrillX, "Everything We Knew About CRO Was Wrong | Secrets to Scaling Your eCommerce Brand | ThrillX": [20:28](https://youtu.be/gPX8hzTp1kI?t=1228)
-
-### Settle the platform question with a specialist before the build
-
-A new business with no online presence may not know whether it needs Shopify or WordPress. One founder in that position reports that almost all sales now come through the resulting Shopify store.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - More Than A Bucket -  Client Success Story": [02:08](https://youtu.be/9mfR3dW_X4s?t=128)
 
 ### Add a referral and retention system and a customer community
 

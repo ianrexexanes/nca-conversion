@@ -110,7 +110,7 @@ Sources:
 
 ### Show a progress bar toward free shipping or the next discount
 
-Tell shoppers how much more they need to spend, and set the free-shipping level from your average order value. A bar at the top of the cart makes the next step obvious. One speaker says such a bar lifts order value. The same speaker reports 18 to 30 percent with free-gift tiers above the shipping level, depending on the gift. Once the threshold is met, highlight it clearly, for instance in bold green.
+Tell shoppers how much more they need to spend, and set the free-shipping level from your average order value. A bar at the top of the cart makes the next step obvious. One speaker calls such a bar a big lever for order value, and cites order values 18 to 30 percent higher with free-gift tiers above the shipping level, depending on the gift. Once the threshold is met, highlight it clearly, for instance in bold green.
 
 Sources:
 
@@ -146,7 +146,7 @@ Sources:
 
 ### Track average order value next to conversion rate
 
-Push both numbers, not only conversion. One store did so to make its paid ads more profitable.
+Push both numbers, not only conversion. One client says its store pushed both to make its paid ads more profitable.
 
 Sources:
 

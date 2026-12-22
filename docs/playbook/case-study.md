@@ -66,7 +66,7 @@ Sources:
 
 ### Show what you do and how well you do it
 
-The founder of a sports agency says that being able to show this on the site has helped the firm win clients, and reports growing from one athlete to about 28.
+The founder of a sports agency says that being able to show on the site what the firm does, and how well, has helped it win clients, and reports growing from one athlete to about 28.
 
 Sources:
 

@@ -86,11 +86,11 @@ Sources:
 
 ### Make each step up save the same amount to steer buyers to the middle option
 
-A drinks brand pushed shoppers to the three-pack this way. One speaker reports about 12 percent higher conversion and about 5 percent higher order value and revenue per visitor. In that speaker's test the crossed-out prices went up at the same time while the real prices stayed the same, so the result does not show what true savings would do.
+A drinks brand pushed shoppers to the three-pack this way. One speaker reports about 12 percent higher conversion and about 5 percent higher order value and revenue per visitor. The test changed a second thing at once: the crossed-out prices went up while buyers paid the same.
 
 Sources:
 
-- ThrillX, "11 Landing Page Tricks To Get More Sales INSTANTLY": [23:10](https://youtu.be/lHB-8fPinIQ?t=1390)
+- ThrillX, "11 Landing Page Tricks To Get More Sales INSTANTLY": [22:11](https://youtu.be/lHB-8fPinIQ?t=1331), [23:10](https://youtu.be/lHB-8fPinIQ?t=1390)
 
 ### Hold the price of a course or info product until the end
 

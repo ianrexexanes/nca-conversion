@@ -154,7 +154,7 @@ Sources:
 
 ### Replace text walls with short value points and icons
 
-Visitors mostly scan, and big paragraphs get skipped or cause exits. Turn them into a couple of lines plus icons that name each benefit, with plenty of imagery. One speaker reports a 33% conversion lift on a drinks brand and 23% on a product-page version with four icons, and a quarter more conversions for a drinks brand in another video.
+Visitors mostly scan, and big paragraphs get skipped or cause exits. Turn them into a couple of lines plus icons that name each benefit, with plenty of imagery. One speaker tells one drinks brand's test in several videos, with a conversion lift of 25 or 33 percent depending on the video, and reports 23 percent for another store that put four such icons on every product.
 
 Sources:
 
@@ -618,7 +618,7 @@ Sources:
 
 ### Improve the product interface along with the marketing site
 
-One software group had the same team improve its websites, the user experience of two products and its LinkedIn company page.
+The founder of one software group says the same team improved its websites first, and then the user experience of two products and the LinkedIn company page.
 
 Sources:
 

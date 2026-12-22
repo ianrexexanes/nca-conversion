@@ -896,7 +896,7 @@ Sources:
 
 ### Test picture-based navigation
 
-One speaker says it suits nearly any product type, not only clothing, and reports two reworked menus with product images beating a text menu in one test. Images alone raised conversions about 61.7 percent, images with price and reviews about 29 percent, and revenue per user rose about 91 percent in both. Both menus were also larger, with changed items and a new bestsellers tab.
+One speaker says it suits nearly any product type, not only clothing, and reports two reworked menus with product images beating a text menu in one test. The menu with images only converted about 61.7 percent better, the one with images, price and reviews about 29 percent better, and revenue per user rose about 91 percent in both. Both menus were also larger, with changed items and a new bestsellers tab.
 
 Sources:
 
@@ -969,7 +969,7 @@ Sources:
 
 ### Test more than copy
 
-Landing page layouts, offers, pricing approach and post-purchase upsells are all testable levers.
+One client lists what was tested on its store: landing page designs, offers, pricing and upsells after the purchase.
 
 Sources:
 
@@ -1057,7 +1057,7 @@ Sources:
 
 ### Test reassurance badges under the add-to-cart button
 
-Returns, guarantee, warranty and shipping badges. One speaker reports about 16 percent more conversions and revenue per visitor on a client store, and 30 percent more conversions in a store test. The same speaker reports about 25 percent from a bundle of trust changes, including reviews, a testimonial, a guarantee and FAQs. Also applies to SaaS and sign-up.
+Returns, guarantee, warranty and shipping badges. One speaker reports about 16 percent more conversions and revenue per visitor on a client store, and in another video 30 percent more conversions from the same kind of badges, possibly on the same store. The same speaker reports about 25 percent from a bundle of trust changes, including reviews, a testimonial, a guarantee and FAQs. Also applies to SaaS and sign-up.
 
 Sources:
 
@@ -1078,7 +1078,7 @@ Sources:
 
 ### Swap dense description text for scannable benefit icons
 
-One speaker reports a 25 percent conversion lift and 16 percent more revenue per visitor on a client page, and in another video about 33 percent more conversions.
+One speaker reports a 25 percent conversion lift and 16 percent more revenue per visitor on a drinks brand's page, and in another video about 33 percent more conversions for what looks like the same test.
 
 Sources:
 

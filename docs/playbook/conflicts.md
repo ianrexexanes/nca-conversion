@@ -248,7 +248,7 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: Leave source logos and reviewer profile links dead, since each outbound click can cost a visitor. A mark that people keep clicking should scroll to the reviews or stop looking like a button. ([Social proof: Keep logos and source marks from sending visitors off the page](social-proof.md#keep-logos-and-source-marks-from-sending-visitors-off-the-page); [Social proof: Do not style items as buttons if they lead nowhere](social-proof.md#do-not-style-items-as-buttons-if-they-lead-nowhere))
 - The plugin: Checkable proof ranks higher, and one example is a platform badge that the reader can click through to the platform. ([proof-library.md](../../skills/conversion-page-build/references/proof-library.md), section "Where proof goes")
-- Default: A badge from a review platform links to that platform in a new tab, because proof a reader can check counts for more. A rating line of your own scrolls to the reviews on the page, and plain logo strips stay unlinked. One speaker reports click data but no effect on conversions. Neither the buying path nor the register bears on it.
+- Default: A badge from a review platform links to that platform in a new tab, because proof a reader can check counts for more. A landing page keeps no exits, so there the badge stays unlinked and names the platform, the score and the number of reviews. A rating line of your own scrolls to the reviews on the page, and plain logo strips stay unlinked. One speaker reports click data but no effect on conversions. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### Stating the visitor's doubts openly
@@ -274,7 +274,7 @@ These are the places where the studied sources disagree with each other, or with
 
 ### A raised compare-at price to make the saving look larger
 
-- The sources: One speaker suggests lifting the crossed-out price while charging the same, so the deal feels bigger. In another video the same speaker reports about 11.74 percent more conversions after a saving was added to a pack whose price had not changed. ([note on the first video](sources/thrillx/lHB-8fPinIQ.md), row 27; [note on the second video](sources/thrillx/UUlV-DKNfHw.md), row 17)
+- The sources: One speaker describes the same test in two videos. The crossed-out prices and the savings shown went up on every pack while buyers paid the same, so the deal felt bigger, and conversions rose by about 11.74 percent. ([note on the first video](sources/thrillx/lHB-8fPinIQ.md), row 27; [note on the second video](sources/thrillx/UUlV-DKNfHw.md), row 17)
 - The plugin: A price anchor is believable only when the higher figure is real and published. ([pricing-and-anchoring.md](../../skills/offer-architect/references/pricing-and-anchoring.md), section "Does the anchor read as credible, or as pressure?")
 - Default: Use real former prices only. No buying path or register changes this.
 - Still open: no

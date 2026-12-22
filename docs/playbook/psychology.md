@@ -419,7 +419,7 @@ Sources:
 
 ### Show what you do and how well you do it
 
-The founder of a sports agency says that being able to show this on the site has helped the firm win clients, and reports growing from one athlete to about 28.
+The founder of a sports agency says that being able to show on the site what the firm does, and how well, has helped it win clients, and reports growing from one athlete to about 28.
 
 Sources:
 
@@ -427,7 +427,7 @@ Sources:
 
 ### Treat a higher-converting site as what unlocks inbound growth
 
-The owner of one agency says that relying on outbound alone limited the firm, and reports that conversion work opened up inbound channels and made it more profitable.
+The founder of one agency says that relying on outbound alone limited the firm, and reports that conversion work opened up inbound channels and made it more profitable.
 
 Sources:
 
@@ -490,7 +490,7 @@ Sources:
 
 ### Cut the number of choices on the product page
 
-Too many options cause decision paralysis, so merge bundles and remove surplus elements. Session recordings show whether visitors pick the cheapest option or leave when they reach a long list. One speaker reports that cutting a drink brand's bundles from five to three raised conversion by 53 percent and order value by 13.5 percent, and another video reports 56 percent and 13.5 percent for what looks like the same case.
+Too many options cause decision paralysis, so merge bundles and remove surplus elements. Session recordings show whether visitors pick the cheapest option or leave when they reach a long list. One speaker reports that cutting a drink brand's bundles from five to three raised conversion by 53 to 56 percent, depending on the video, and order value by 13.5 percent.
 
 Sources:
 
@@ -528,11 +528,11 @@ Sources:
 
 ### Steer buyers to the middle option by making each step up save the same amount
 
-One speaker says people drift toward the middle of three options because it feels safe and balanced. In that speaker's test the crossed-out prices went up at the same time while the real prices stayed the same, so the result does not show what true savings would do.
+One speaker says people drift toward the middle of three options because it feels safe. That speaker's test changed a second thing at once: the crossed-out prices went up while buyers paid the same.
 
 Sources:
 
-- ThrillX, "11 Landing Page Tricks To Get More Sales INSTANTLY": [23:10](https://youtu.be/lHB-8fPinIQ?t=1390)
+- ThrillX, "11 Landing Page Tricks To Get More Sales INSTANTLY": [22:11](https://youtu.be/lHB-8fPinIQ?t=1331), [23:10](https://youtu.be/lHB-8fPinIQ?t=1390)
 
 ### Move trust builders above the price when testers feel sticker shock
 

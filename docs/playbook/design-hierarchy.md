@@ -8,7 +8,7 @@ Rules are grouped by business model. Under each rule, Sources lists the videos i
 
 ### Rank every element by size, weight and colour
 
-Decide what matters most and make it larger, bolder or higher in contrast, then quiet everything else. The eye should travel headline, supporting text, button, and a page where all items look alike gives it no path. Several videos report that one store's conversion rate rose 64 percent and its revenue per visitor 72 percent once the competing elements in its first screen were put in order, and that redesigns of this kind brought 80 percent more conversions for a store and 187 percent more qualified leads for a B2B client.
+Decide what matters most and make it larger, bolder or higher in contrast, then quiet everything else. The eye should travel headline, supporting text, button, and a page where all items look alike gives it no path. Several videos report that one store's conversion rate rose 64 percent and its revenue per visitor 52 to 72 percent, depending on the video, once the competing elements in its first screen were put in order, and that redesigns of this kind brought 80 percent more conversions for a store and 187 percent more qualified leads for a B2B client.
 
 Sources:
 
@@ -65,7 +65,7 @@ Sources:
 
 ### Make the main button the most visible thing on the page
 
-Give the main call to action a strongly contrasting colour, a large size and a real button shape so the intended action is never in doubt. A speaker saw a plain text link get no clicks and suggests aiming for a 3 to 5 percent click rate on CTAs. Word it around the benefit and put fear-reducers beside it, such as a guarantee or return policy.
+Give the main call to action a strongly contrasting colour, a large size and a real button shape so the intended action is never in doubt. Its size and weight are worth testing. A speaker saw a plain text link get no clicks and suggests aiming for a 3 to 5 percent click rate on CTAs. Word it around the benefit and put fear-reducers beside it, such as a guarantee or return policy.
 
 Sources:
 
@@ -77,6 +77,7 @@ Sources:
 - ThrillX, "How to create a killer landing page (to explode your business)": [03:21](https://youtu.be/Fe32Q1It8X8?t=201)
 - ThrillX, "I Studied 1000 Landing Pages, Here's What Works in 2026": [03:45](https://youtu.be/PcwuZJNJny4?t=225)
 - ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [02:57](https://youtu.be/Rl-Tx58lDu0?t=177)
+- ThrillX, "The Best CRO Splitests for Ecommerce": [07:30](https://youtu.be/UVLjtOtS8G8?t=450)
 
 ### Style secondary buttons quieter than the main one
 
@@ -553,7 +554,7 @@ Sources:
 
 ### Show the value proposition as a visual breakdown with added context
 
-A table of effort against income makes scalability or earning potential concrete. In a comparison of ticks and crosses for a complex offer, add a short line beside each mark, and use a real image for each step where possible. Also applies to Bookings and enrolments.
+A table of effort against income makes scalability or earning potential concrete. In a comparison of ticks and crosses for a complex offer, add a short line beside each mark. When the breakdown shows steps, give each one a real image where possible. Also applies to Bookings and enrolments.
 
 Sources:
 
@@ -563,7 +564,7 @@ Sources:
 
 ### Make the layout carry comfort and speed cues
 
-Where buyers want comfort, build the headline and image around physical ease. Where they want speed, button wording that names the quick outcome signals it too. Comfort wording also applies to Bookings and enrolments. Also applies to Bookings and enrolments.
+Where buyers want comfort, build the headline and image around physical ease. Where they want speed, button wording that names the quick outcome signals it too. Also applies to Bookings and enrolments.
 
 Sources:
 

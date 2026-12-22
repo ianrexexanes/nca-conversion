@@ -36,7 +36,7 @@ Sources:
 
 ### Lead the about page with a founder or origin story
 
-A relatable story from someone who faced the same problem, or a worse one, and fixed it makes the result feel possible. One source says the about page is among a service site's five most visited pages and often decides higher-ticket purchases, so it should be personal, with mission, proof, founder story, value points and team. Tell the company's own story, briefly and plainly, so the site reads as a narrative, not a transaction.
+A relatable story from someone who faced the same problem, or a worse one, and fixed it makes the result feel possible. One source says the about page is among a service site's five most visited pages and often decides higher-ticket purchases, so it should be personal, with mission, proof, founder story, value points and team. One client says that telling the company's own story, clearly and briefly, made its site feel like more than a business transaction.
 
 Sources:
 

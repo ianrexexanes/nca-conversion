@@ -10,7 +10,7 @@ Proof, visual design, buyer psychology and testing have their own files: [social
 
 ### Cut every form field that does not earn its place
 
-Every extra field is another step before the visitor converts. One speaker reports that each one or two extra fields cost 10 to 25 percent of conversions, and another names four fields as the usual balance of lead quality and volume. A speaker also says long forms of eight to ten fields lose most people by the third or fourth field.
+Every extra field is another step before the visitor converts. One speaker reports that each one or two extra fields cost 10 to 25 percent of conversions, and another video names four fields as the usual balance of lead quality and volume. A speaker also says long forms of eight to ten fields lose most people by the third or fourth field.
 
 Sources:
 
@@ -23,7 +23,7 @@ Sources:
 
 ### Use one full name field instead of first and last name
 
-Merging the two boxes removes a field at no cost to most businesses. Keep them apart only when the business truly needs them separate. One speaker expects the merge to lift submissions, and another suggests also dropping company name when the email address already shows it.
+Merging the two boxes removes a field. Keep them apart only when the business truly needs them separate. One speaker expects the merge to lift submissions, and another video suggests also dropping company name when the email address already shows it.
 
 Sources:
 
@@ -89,17 +89,9 @@ Sources:
 - ThrillX, "32 Landing Page Tricks To Get More Leads INSTANTLY": [02:01](https://youtu.be/y2BWcqdH7bA?t=121)
 - ThrillX, "The EXACT System to Turn Website Visitors In To Buyers": [42:08](https://youtu.be/UJ_F0J2a7aI?t=2528)
 
-### Write the headline and bullets as outcomes the visitor wants
-
-Pull the wording from the company's real value propositions and phrase it as results, such as more repeat customers or bookings made in seconds.
-
-Sources:
-
-- ThrillX, "INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks": [02:20](https://youtu.be/Wa5ZFlxB0pc?t=140)
-
 ### List three to five benefits and next steps beside the form
 
-Short selling points about what happens after submitting, plus the next steps, turn a bare form into a clear process. Below the form, add proof, how it works and FAQs, because hesitant visitors scroll for comfort. One speaker reports this layout, with four fields, bullets, a testimonial and a next-steps note, was one of several changes behind a 142 percent rise in conversions and qualified leads for an agency client.
+Short selling points about what happens after submitting, plus the next steps, turn a bare form into a clear process. Below the form, add proof, how it works and FAQs, because hesitant visitors scroll for comfort. One speaker reports that a form area with four fields, bullets, a testimonial and a next-steps note was one of several changes behind a 142 percent rise in conversions and qualified leads for an agency client.
 
 Sources:
 
@@ -109,17 +101,6 @@ Sources:
 - ThrillX, "I Found the BEST Website Structure For 2027": [34:27](https://youtu.be/n0bAOv_fYtE?t=2067)
 - ThrillX, "4 Proven Steps to Build a MILLION DOLLAR Landing Page": [19:29](https://youtu.be/KneaEGicMZ4?t=1169)
 
-### Build the form block as headline, bullets, one big button and a trust line
-
-A benefit headline, three or four bullets on what to expect, one large button and a risk-reducer under it make a complete block. Put proof beside the form and stack the fields in one vertical column.
-
-Sources:
-
-- ThrillX, "The Only Landing Page Guide You'll Ever Need": [50:22](https://youtu.be/1AAcCET2Hiw?t=3022)
-- ThrillX, "Copy This Landing Page, It'll Blow Up Your Business": [04:56](https://youtu.be/iiUsnjUu5PE?t=296)
-- ThrillX, "If I Wanted to Create a Landing Page in 2025, I’d Do This": [07:50](https://youtu.be/-dqF9P2qf_8?t=470)
-- ThrillX, "The EXACT System to Turn Website Visitors In To Buyers": [42:08](https://youtu.be/UJ_F0J2a7aI?t=2528)
-
 ### Use a single column form and split long ones into steps
 
 Side-by-side fields break the reading flow. For many questions, split the form into steps with a progress bar. One speaker reports seeing single column win in A/B tests on high-traffic B2B and software sites.
@@ -127,14 +108,6 @@ Side-by-side fields break the reading flow. For many questions, split the form i
 Sources:
 
 - ThrillX, "32 Landing Page Tricks To Get More Leads INSTANTLY": [16:18](https://youtu.be/y2BWcqdH7bA?t=978)
-
-### Move the form up on the contact page
-
-A giant, redundant "Contact us" heading that pushes the form far down costs visitors. One speaker reports that on one B2B contact page about a quarter of visitors left before seeing the form. Use a purposeful heading and put the form near the top.
-
-Sources:
-
-- ThrillX, "Microsoft Clarity COMPLETE Tutorial in 2026 to Skyrocket Conversions": [19:27](https://youtu.be/W03ewS6PLEs?t=1167)
 
 ### Treat new traffic as cold and offer a light freebie for contact details
 
@@ -200,15 +173,15 @@ Sources:
 
 ### Default to a pop-up form opened by the button
 
-A pop-up that dims the page gives instant feedback and keeps focus on the form. One speaker says it consistently beat alternatives. Another source advises a dedicated page for complex, high-ticket offers.
+A pop-up that dims the page gives instant feedback and keeps focus on the form. One speaker says it consistently beat alternatives. The same video advises a dedicated page for complex, high-ticket offers.
 
 Sources:
 
-- ThrillX, "The Only CRO Video You Will Ever Need": [46:52](https://youtu.be/Fev1MgT8ndM?t=2812)
+- ThrillX, "The Only CRO Video You Will Ever Need": [46:52](https://youtu.be/Fev1MgT8ndM?t=2812), [47:30](https://youtu.be/Fev1MgT8ndM?t=2850)
 
 ### Try a softer button label that scrolls to an on-page form
 
-One speaker reports that renaming a "book a call" button to "learn more" lifted conversions about 200 percent. Test the softer label with a scroll to a form on the same page.
+One speaker reports that for one B2B client, renaming a "book a call" button to "learn more" and having it scroll to the form lifted conversions about 200 percent. Test the softer label with a scroll to a form on the same page.
 
 Sources:
 
@@ -278,6 +251,33 @@ Deliver it as a short screen recording, link it from the top navigation and repe
 Sources:
 
 - ThrillX, "How to Build a High Converting Website - THINK Business LIVE Podcast - Arsh and Jon Dwoskin": [11:52](https://youtu.be/_NclO9hQOW0?t=712)
+
+### Write the headline and bullets as outcomes the visitor wants
+
+Pull the wording from the company's real value propositions and phrase it as results, such as more repeat customers or bookings made in seconds. Also applies to SaaS and sign-up.
+
+Sources:
+
+- ThrillX, "INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks": [02:20](https://youtu.be/Wa5ZFlxB0pc?t=140)
+
+### Build the form block as headline, bullets, one big button and a trust line
+
+A benefit headline, three or four bullets on what to expect, one large button and a risk-reducer under it make a complete block. Put proof beside the form and stack the fields in one vertical column. Also applies to SaaS and sign-up.
+
+Sources:
+
+- ThrillX, "The Only Landing Page Guide You'll Ever Need": [50:22](https://youtu.be/1AAcCET2Hiw?t=3022)
+- ThrillX, "Copy This Landing Page, It'll Blow Up Your Business": [04:56](https://youtu.be/iiUsnjUu5PE?t=296)
+- ThrillX, "If I Wanted to Create a Landing Page in 2025, I’d Do This": [07:50](https://youtu.be/-dqF9P2qf_8?t=470)
+- ThrillX, "The EXACT System to Turn Website Visitors In To Buyers": [42:08](https://youtu.be/UJ_F0J2a7aI?t=2528)
+
+### Move the form up on the contact page
+
+A giant, redundant "Contact us" heading that pushes the form far down costs visitors. One speaker reports that on one B2B contact page about a quarter of visitors left before seeing the form. Use a purposeful heading and put the form near the top.
+
+Sources:
+
+- ThrillX, "Microsoft Clarity COMPLETE Tutorial in 2026 to Skyrocket Conversions": [19:27](https://youtu.be/W03ewS6PLEs?t=1167)
 
 ## D2C e-commerce
 

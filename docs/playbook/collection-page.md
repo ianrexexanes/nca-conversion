@@ -20,7 +20,7 @@ Sources:
 
 ### Show as many products as possible in the first screen
 
-Shoppers who see more products at once browse and click more. One speaker says to drop large banner images, and another found in scroll data that a heavy top section lost visitors before they reached the first product buttons, about a fifth of them in one audit. In one example, removing the banner took a page from two visible products to four.
+Shoppers who see more products at once browse and click more. One speaker says to drop large banner images, and another video found in scroll data that a heavy top section lost visitors before they reached the first product buttons, about a fifth of them in one audit. In one example, removing the banner took a page from two visible products to four.
 
 Sources:
 
@@ -39,7 +39,7 @@ Sources:
 
 ### Send shoppers straight to products from the navigation
 
-Stores tend to lose people between landing and the first product view. One speaker reports that in audits this step is the weakest for roughly nine in ten brands, and a store with a low product-view rate has a findability problem. Find the step where your shoppers actually convert, make navigation and buttons follow it, and drop a "Shop all" link that contradicts the category links. For a large catalogue, use a nested menu that limits what shows at once and keep the shop menu open up front.
+One video reports that most stores lose people between landing and the first product view. One speaker reports that in audits this step is the weakest for roughly nine in ten brands, and a store with a low product-view rate has a findability problem. Find the step where your shoppers actually convert, make navigation and buttons follow it, and drop a "Shop all" link that contradicts the category links. For a large catalogue, use a nested menu that limits what shows at once and keep the shop menu open up front.
 
 Sources:
 
@@ -50,7 +50,7 @@ Sources:
 
 ### Add a row of category icons as a second route into collections
 
-Many visitors never open the menu, especially on mobile, so a row of round or image-led category icons near the top gives them another way in. Speakers report an 18% conversion lift on a safety-products store, an 18 percent lift from moving category icons to the first screen in one A/B test, and gains of 25 to 50 percent plus in other tests. One speaker also reports a large lift from putting images in the navigation menu, with no figure given. Treat these as results to test, not promises.
+Many visitors never open the menu, especially on mobile, so a row of round or image-led category icons near the top gives them another way in. Several videos report an 18% conversion lift on a safety-products store after its category icons went to the top of the homepage, and another video reports gains of 25 to 50 percent or more in other tests. One speaker also reports a large lift from putting images in the navigation menu, with no figure given. Treat these as results to test, not promises.
 
 Sources:
 
@@ -70,7 +70,7 @@ Sources:
 
 ### Make search prominent on large catalogues
 
-In a store with thousands of products, a hard-to-find search costs sales. One speaker reports from audits that visitors who search buy at two to four times the rate of those who do not.
+One example is a store with over two thousand products where search was hard to find. One speaker reports from audits that visitors who search buy at two to four times the rate of those who do not.
 
 Sources:
 
@@ -78,7 +78,7 @@ Sources:
 
 ### Show sort options in the open and default to best sellers
 
-Keep sorting visible instead of burying it in the filter menu, and on mobile separate filter from sort so shoppers can pick best sellers or price in one tap. Show trending, top-rated and best-selling products first, since new visitors trust what others already buy. One speaker reports a 30 to 80 percent conversion lift from this in repeated tests. Offer the usual options (price, best sellers, newest, most popular, biggest discount) and place the control at the upper right over the listing.
+Keep sorting visible instead of burying it in the filter menu, and on mobile separate filter from sort so shoppers can pick best sellers or price in one tap. Show trending, top-rated and best-selling products first, with best sellers as the default because first-time visitors trust what other shoppers buy. One speaker reports a 30 to 80 percent conversion lift from this in repeated tests. Offer the usual options (price, best sellers, newest, most popular, biggest discount) and place the control at the upper right over the listing.
 
 Sources:
 
@@ -120,7 +120,7 @@ Sources:
 
 ### Let shoppers combine several filters at once
 
-Shoppers narrow a list by stacking criteria, so selecting one filter should not clear another.
+Selecting one filter should not clear another.
 
 Sources:
 
@@ -161,7 +161,7 @@ Sources:
 
 ### Choose the layout by what drives the decision
 
-Use a grid when images decide the purchase and a list when product attributes decide it. A grid of three to four products per row is the checklist's default.
+Use a grid when images decide the purchase and a list when product attributes decide it. The checklist suggests showing three to four products per row.
 
 Sources:
 
@@ -203,7 +203,7 @@ Sources:
 
 ### Reveal a second product photo on hover
 
-Showing extra product photos when the pointer hovers over a card gives shoppers more to judge without leaving the page.
+Show extra product photos when the pointer hovers over a card.
 
 Sources:
 

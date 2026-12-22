@@ -203,6 +203,9 @@ class CitedTitleTests(OverlapTestCase):
     def test_overlap_flags_a_title_that_is_not_listed(self):
         self.assertEqual(self.cited(f'- Channel, "{RUN8}"' + self.LINK, OTHER8), 1)
 
+    def test_overlap_flags_copied_words_added_to_a_listed_title(self):
+        self.assertEqual(self.cited(f'- Channel, "{OTHER8} {RUN8}"' + self.LINK, OTHER8), 1)
+
     def test_overlap_flags_a_listed_title_without_its_timestamp_link(self):
         self.assertEqual(self.cited(f'- Channel, "{RUN8}" is worth a look', RUN8), 1)
 

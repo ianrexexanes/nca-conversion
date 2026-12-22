@@ -8,7 +8,7 @@ Rules are grouped by business model. Under each rule, Sources lists the videos i
 
 ### Settle the page's single goal before you design
 
-Name the one action the page exists for, such as a form fill, a booked call, a sign-up or a purchase, and state it as a visitor action, for example a click on add to cart. Each goal needs different steps and data, so every later choice should serve that action. A site that only informs has a different structure from one built to sell.
+Name the one action the page exists for, such as a form fill, a booked call, a sign-up or a purchase, and state it as a visitor action, for example a click on add to cart. Each goal needs different steps and data. Every later choice should serve that action. A site that only informs has a different structure from one built to sell.
 
 Sources:
 
@@ -102,7 +102,7 @@ Sources:
 
 ### Skip or shorten the pain section when the ad already covered the pain
 
-If the ad introduced the problem, repeating it wastes space. Keep the pain section for colder traffic such as outbound.
+Keep the pain section for colder traffic such as outbound.
 
 Sources:
 
@@ -256,7 +256,7 @@ Sources:
 
 ### Audit the current site and name its problems before redesigning
 
-Walk through what is there and list concrete improvements, then change those, instead of redesigning on a hunch. Base the plan on what the company is trying to tell its buyers, because a tailored review earns more trust than a stock one. A free audit before any build also shows the client how you think.
+Walk through what is there and list concrete improvements, then change those, instead of redesigning on a hunch. Base the plan on what the company is trying to tell its buyers. One client says that is what set the agency's review apart from the stock ones others sent. A free audit before any build also shows the client how you think.
 
 Sources:
 
@@ -352,6 +352,14 @@ Sources:
 
 - Errol Tiozon, "Answering the Top Common Landing Page Questions (TAGALOG)": [35:30](https://youtu.be/GAkHbzZrlj0?t=2130)
 
+### Treat a funnel request and a landing page request as the same build work
+
+Use the vocabulary the client uses so the offer is understood. Course creators, coaches, info product sellers and agencies usually say funnel. Shop owners, startups, tech firms and local trades with no marketing background usually say landing page or one page site.
+
+Sources:
+
+- Errol Tiozon, "Landing Page VS Website VS Funnels": [06:41](https://youtu.be/SrTE7ZbNzIg?t=401), [07:08](https://youtu.be/SrTE7ZbNzIg?t=428)
+
 ## B2B services and lead-gen
 
 ### Check what the client really needs before pitching a landing page
@@ -373,7 +381,7 @@ Sources:
 
 ### Lead the client with a recommended direction and plain explanations
 
-When the owner is not a design expert, bring a clear direction instead of only taking orders. Explain the options in plain terms, since a builder who teaches the owner what is possible wins trust quickly.
+When the owner is not a design expert, bring a clear direction instead of only taking orders. Explain the options in plain terms. One client says the builder's clear explanations are what won them over.
 
 Sources:
 
@@ -388,17 +396,9 @@ Sources:
 
 - Errol Tiozon, "Answering the Top Common Landing Page Questions (TAGALOG)": [19:45](https://youtu.be/GAkHbzZrlj0?t=1185)
 
-### Ask what the site must do for the client's own customers
-
-Needs often grow past the first brief. For example, one sports agency discovered mid project that it needed an online shop to sell to its athletes and fans. Also applies to D2C e-commerce.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [01:32](https://youtu.be/nuq024eA5xM?t=92)
-
 ### Answer change requests fast and show the pros and cons of each edit
 
-You can then mention your open, quick revision process in the page's proof.
+One client names the quick replies and the weighing of each edit as a favourite part of the project.
 
 Sources:
 
@@ -474,7 +474,7 @@ Sources:
 
 ### Settle the platform question with a specialist before the build
 
-A new business with no online presence often cannot judge Shopify against WordPress alone. One speaker reports that almost all sales for one such seller now come through the resulting Shopify store.
+A new business with no online presence may not know whether it needs Shopify or WordPress. One founder in that position reports that almost all sales now come through the resulting Shopify store.
 
 Sources:
 
@@ -487,14 +487,6 @@ Affiliates or resellers can bring buyers back, and a community, such as a group 
 Sources:
 
 - Errol Tiozon, "Conversion Design Foundation - Explained": [20:04](https://youtu.be/CO-GoWeNphQ?t=1204)
-
-### Treat a funnel request and a landing page request as the same build work
-
-Use the vocabulary the client uses so the offer is understood. Course creators, coaches, info product sellers and agencies say funnel. Shop owners, startups, tech firms and local trades with no marketing background say landing page or one page site. Also applies to SaaS and sign-up.
-
-Sources:
-
-- Errol Tiozon, "Landing Page VS Website VS Funnels": [06:41](https://youtu.be/SrTE7ZbNzIg?t=401), [07:08](https://youtu.be/SrTE7ZbNzIg?t=428)
 
 ## SaaS and sign-up
 

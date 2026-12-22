@@ -8,7 +8,7 @@ Rules are grouped by business model. Under each rule, Sources lists the videos i
 
 ### Put two kinds of social proof in the first screen
 
-Pair different kinds, for example a review score with press logos, or a customer count with result photos. Speakers say split tests favoured two kinds over one, and one has seen qualified leads rise 132 percent on an education client's page. Put one near the headline and one near the button, and keep the rest of the first screen plain.
+Pair different kinds, for example a review score with press logos, or a customer count with result photos. Several videos say split tests favoured two kinds over one. One speaker reports a 132 percent rise in qualified leads on an education client's page after a rebuild of the whole first screen. Put one near the headline and one near the button, and keep the rest of the first screen plain.
 
 Sources:
 
@@ -34,15 +34,16 @@ Sources:
 - ThrillX, "aesthetic landing page blueprint [for leads + conversions]": [08:54](https://youtu.be/usNJksomiYk?t=534)
 - ThrillX, "4 Proven Steps to Build a MILLION DOLLAR Landing Page": [07:46](https://youtu.be/KneaEGicMZ4?t=466)
 - ThrillX, "speedrunning a landing page from scratch (i show everything)": [40:11](https://youtu.be/ELhTIZXlgjo?t=2411)
+- ThrillX, "Give me 8 minutes, and I’ll improve your site conversion rate by 110%...": [01:57](https://youtu.be/hsUq8BfgEUo?t=117)
 
 ### Show proof in the first screen so people have a reason to keep reading
 
-Many visitors leave before they scroll, so trust built at the top gives them a reason to stay. One speaker says about 60 percent never scroll past the hero, and another says top converting sites open with proof. Move proof up when a scroll map shows few people reach it.
+Many visitors leave before they scroll, so trust built at the top gives them a reason to stay. One speaker says about 60 percent never scroll past the hero, and that top converting sites open with proof. Move proof up when a scroll map shows few people reach it.
 
 Sources:
 
 - ThrillX, "How to Create a High Converting Landing Page in 2025": [10:08](https://youtu.be/2bFkI0iTxzE?t=608)
-- ThrillX, "How to create a killer landing page (to explode your business)": [02:52](https://youtu.be/Fe32Q1It8X8?t=172), [06:02](https://youtu.be/Fe32Q1It8X8?t=362)
+- ThrillX, "How to create a killer landing page (to explode your business)": [02:52](https://youtu.be/Fe32Q1It8X8?t=172)
 - ThrillX, "The ONE Element That Skyrockets Website Conversions by 80%+": [07:29](https://youtu.be/MHSwAkXyCTg?t=449)
 - ThrillX, "How to Build a High Converting Website - THINK Business LIVE Podcast - Arsh and Jon Dwoskin": [05:24](https://youtu.be/_NclO9hQOW0?t=324)
 - ThrillX, "4 Proven Steps to Build a MILLION DOLLAR Landing Page": [06:49](https://youtu.be/KneaEGicMZ4?t=409)
@@ -59,7 +60,7 @@ Sources:
 
 ### Choose fewer, stronger proof items over a weak pile
 
-Lead with the proof that carries the most weight for your audience. Skip a thin review count, and pick two or three chosen testimonials or one solid number instead. Proof added only to tick a box, or scattered with no doubt in mind, can do more harm than good.
+Lead with the proof that carries the most weight for your audience. Skip a thin review count, and pick a few chosen testimonials instead. Proof added only to tick a box, or scattered with no doubt in mind, can do more harm than good.
 
 Sources:
 
@@ -75,7 +76,7 @@ Sources:
 
 ### Pick proof that backs the exact result you promise
 
-A generic compliment does nothing next to a specific claim. Choose the testimonial that speaks to the outcome in the headline, such as a quote about a fuller head of hair on a hair-loss page. Where the testimonial sits matters less than whether it matches the promise.
+A generic compliment does nothing next to a specific claim. Choose the testimonial that speaks to the outcome in the headline, such as a quote about a fuller head of hair on a hair-loss page.
 
 Sources:
 
@@ -123,7 +124,7 @@ Sources:
 
 ### Prefer video, result photos and screenshots over plain text quotes
 
-Plain text quotes are seen everywhere and widely ignored. Show the result itself, such as finished work or a before-and-after photo, or a customer on video, and put visual proof first below the first screen. From testing visual proof, one speaker saw gains of 50 to 70 percent, and another 80 to 100 percent or more. Screenshots styled like real social posts also work.
+Plain text quotes are seen everywhere and widely ignored. Show the result itself, such as finished work or a before-and-after photo, or a customer on video. One video places video testimonials, as the strongest proof, right after the pain section. One speaker reports gains from testing visual proof of 50 to 70 percent in one video and 80 to 100 percent or more in another. Screenshots of real social posts also work.
 
 Sources:
 
@@ -161,7 +162,7 @@ Sources:
 
 ### Give each review a short headline that sums it up
 
-People skim, and some cannot play video audio, so a headline carries the point. Pull the strongest short phrase or result from the review and leave the customer's words unchanged. In one speaker's view, many visitors will not read the body.
+People skim, and some cannot play the sound of a video, so a headline carries the point. Pull the strongest short phrase or result from the review and leave the customer's words unchanged. In one speaker's view, many visitors will not read the body.
 
 Sources:
 
@@ -171,6 +172,7 @@ Sources:
 - ThrillX, "Watch me build a $1M landing page in 20 minutes": [14:18](https://youtu.be/Yx75GnB86PI?t=858)
 - ThrillX, "speedrunning a landing page from scratch (i show everything)": [56:04](https://youtu.be/ELhTIZXlgjo?t=3364)
 - ThrillX, "The World's Shortest Landing Page Guide You Will Ever Need": [00:40](https://youtu.be/D4Bl1erYxgo?t=40)
+- ThrillX, "The NEW Way Of Landing Pages in 2026": [14:32](https://youtu.be/1gvPLQzrbmM?t=872)
 
 ### Headline the proof section with a benefit, not a label
 
@@ -191,7 +193,7 @@ Sources:
 
 ### Lay reviews out in the open, not in a carousel
 
-Hidden slides go mostly unseen. Speakers cite under 1 percent, or 1 to 2 percent, of visitors clicking past the first slide. Show reviews in a grid or stack on every device, and on mobile use a show more button if the list is long.
+Hidden slides go mostly unseen. One speaker reports carousel engagement of under 1 percent, and in another video that only 1 to 2 percent of visitors click past the first slide. Show reviews in a grid or stack on every device, and on mobile use a show more button if the list is long.
 
 Sources:
 
@@ -210,7 +212,7 @@ Sources:
 
 ### Build a wall of love that mixes video, images and text
 
-A dense block of mixed reviews signals many happy customers at a glance, even if few are read. Use it where trust is the barrier. Add a verifiable source logo to each review.
+A dense block of mixed reviews signals many happy customers at a glance, even if few are read. Use it where trust is the barrier. Put a verifiable source logo on each review.
 
 Sources:
 
@@ -219,10 +221,11 @@ Sources:
 - ThrillX, "8 Psychological Tricks That Make Any Website Feel Premium": [12:33](https://youtu.be/kBsS5313BmY?t=753)
 - ThrillX, "How To Build a Landing Page SO Premium They Beg You To Buy": [06:59](https://youtu.be/vySA02B8SLE?t=419)
 - ThrillX, "How To Build The PERFECT Landing Page": [12:56](https://youtu.be/tAzpvg0TDZc?t=776)
+- ThrillX, "speedrunning a landing page from scratch (i show everything)": [38:07](https://youtu.be/ELhTIZXlgjo?t=2287)
 
 ### Add a quote from the outlet under each featured in logo
 
-Bare press logos are overused and tell the visitor little, and a repeated strip can lower trust. A short quote from the publication makes the logo count as evidence. This change lifted one client's conversion 38 percent, according to one speaker, and another reports a large boost for a drinks brand.
+Bare press logos are overused and tell the visitor little, and a repeated strip can lower trust. A short quote from the publication makes the logo count as evidence. One speaker reports that this change lifted one client's conversion 38 percent. Another video reports a large boost for a drinks brand.
 
 Sources:
 
@@ -236,7 +239,7 @@ Sources:
 
 ### Keep logos and source marks from sending visitors off the page
 
-An outbound link is a visitor lost before they convert, so leave review source logos unlinked. One speaker's heatmap showed testimonial profile and website links drawing about 3 percent of clicks. One source says dead clicks on logo strips matter little when you do not want visitors to leave.
+An outbound link is a visitor lost before they convert, so leave review source logos unlinked. One speaker's heatmap showed testimonial profile and website links drawing about 3 percent of clicks. Another video says dead clicks on logo strips matter little when you do not want visitors to leave.
 
 Sources:
 
@@ -247,7 +250,7 @@ Sources:
 
 ### Do not style items as buttons if they lead nowhere
 
-Visitors click what looks clickable. If people click a logo row or a review badge and nothing happens, either drop the button look or make the element scroll to the content it points at. One source advises the opposite for review source marks, which should stay unlinked.
+Visitors click what looks clickable. If people click a logo row or a review badge and nothing happens, either drop the button look or make the element scroll to the content it points at.
 
 Sources:
 
@@ -257,7 +260,7 @@ Sources:
 
 ### Follow a page order that puts proof right after the first screen
 
-A common skeleton runs from the first screen to proof, then value points, then a closing section. Established sites follow it, and a ready order saves designing from a blank page. Treat the page as your salesperson, with several proof blocks and objection answers, since the ad only earns the click.
+A common skeleton runs from the first screen to proof, then value points, then a closing section. Some videos put a pain block between the first screen and proof. Established sites follow it, and a ready order saves designing from a blank page. Treat the page as your salesperson, with several proof blocks and objection answers, since the ad only earns the click.
 
 Sources:
 
@@ -271,7 +274,7 @@ Sources:
 
 ### Repeat proof between value sections and again near the end
 
-Each scroll is another chance to win a doubter, and most visitors never reach reviews left at the bottom. Speakers recommend three to five proof sections across a page, each matched to the value point above it. One reports a 187 percent lift in qualified leads on a redesign that included this among other changes, and another found two proof items, one at the top and one lower, beat one.
+Each scroll is another chance to win a doubter. One speaker says most visitors never reach reviews left at the bottom. Several videos recommend three to five proof sections across a page, each matched to the value point above it. One speaker reports a 187 percent lift in qualified leads on a redesign that included this among other changes. Another video reports that two proof items, one at the top and one lower, beat one.
 
 Sources:
 
@@ -286,10 +289,11 @@ Sources:
 - ThrillX, "Use Beauty and Brains for Better Website Conversions | Agents of Change Podcast | ThrillX": [06:07](https://youtu.be/qQonDnD5xqs?t=367)
 - ThrillX, "Watch me build a $1M landing page in 20 minutes": [08:50](https://youtu.be/Yx75GnB86PI?t=530)
 - ThrillX, "Alex Hormozi's Advice on Landing Pages": [11:20](https://youtu.be/CNRiNz0YYlM?t=680)
+- ThrillX, "How to create a killer landing page (to explode your business)": [06:02](https://youtu.be/Fe32Q1It8X8?t=362)
 
-### Put proof right under the first screen for visitors searching for you
+### Put proof right under the first screen for visitors searching for what you sell
 
-Visitors from search or search ads already feel the need, so skip building the pain and move social proof straight after the first screen, such as a wall of mixed reviews. For these visitors the job is building trust.
+Visitors from search or search ads already feel the need, so skip or shorten the pain section and move social proof straight after the first screen, such as a wall of mixed reviews. For these visitors the job is building trust.
 
 Sources:
 
@@ -300,7 +304,7 @@ Sources:
 
 ### Add a pain section after the first screen for cold or unaware visitors
 
-When the audience knows little, or the offer solves a deep problem or is complex, name their biggest problem first so they think it is about them, then present your solution and proof. Keep it longer for cold traffic and shorter for informed visitors, and put the proof block after it.
+When the audience knows little, or the offer solves a deep problem or is complex, name their biggest problem first so they think it is about them, then present your solution and proof. Keep it longer for cold traffic and shorter for informed visitors. Videos differ on order, and one puts this block after the proof section.
 
 Sources:
 
@@ -312,7 +316,7 @@ Sources:
 
 ### Choose the pain section format to suit the offer
 
-Use before and after visuals where results can be seen, and a text letter where the problem is emotional or abstract. A visual pain section compares the old and new state with images and icons. One speaker reports bigger conversion gains and better lead quality from adding such a section.
+Use before and after visuals where results can be seen, and a text letter where the problem is emotional or abstract. A visual pain section compares the old and new state with images and icons. One speaker reports bigger conversion gains and better lead quality from adding a pain section in either format.
 
 Sources:
 
@@ -338,7 +342,7 @@ Sources:
 
 ### Put reviews or testimonials next to the contact form
 
-The form is the last step, and some visitors hesitate there. A testimonial, reviews, press mentions or stats beside the form help. A common layout puts the form at the top, with FAQs, proof and a how it works section beneath it.
+The form is the last step, and some visitors hesitate there. A testimonial, reviews, press mentions or stats beside the form help. One layout puts the form at the top, with FAQs, proof and a how it works section beneath it.
 
 Sources:
 
@@ -358,7 +362,7 @@ Sources:
 
 ### Give most weight to what other people say about you
 
-People trust other people's opinions over a brand's own claims, and many ask how legitimate a business is. Collect testimonials and face to face results, use stories from customers, and let your clients' own numbers carry headlines.
+People trust other people's opinions over a brand's own claims, and many ask how legitimate a business is. Collect testimonials and face to face results, and let your own proof numbers carry headlines.
 
 Sources:
 
@@ -378,7 +382,7 @@ Sources:
 
 ### Mine your reviews for the topics and words to reuse in copy
 
-Gather reviews from your site, Google, Trustpilot, Amazon and similar into one sheet, tag each by topic, motivation, value or anxiety, and count the topics. Reuse the customers' own phrases for struggles and missed benefits, and test the findings. One suggested shortcut is running all reviews through a text summary tool to list the most mentioned topics.
+Gather reviews from your site, Google, Trustpilot, Amazon and similar into one sheet, tag each by topic, motivation, value or anxiety, and count the topics. Reuse the customers' own phrases for struggles and missed benefits, and test the findings. One suggested shortcut is to give all reviews to an AI chat tool and ask which topics come up most.
 
 Sources:
 
@@ -390,49 +394,19 @@ Sources:
 - ThrillX, "The BEST Conversion Rate Optimization Tutorial for Ecommerce in 2025": [31:14](https://youtu.be/eWWOJL1y8Qw?t=1874)
 - ThrillX, "The Best CRO Splitests for Ecommerce": [11:00](https://youtu.be/UVLjtOtS8G8?t=660)
 
-## B2B services and lead-gen
-
-### Sell business buyers on trust and results
-
-Show many value and proof sections, case studies and thought leadership, and make getting in touch very easy. Back results with a concrete before-and-after figure, and say plainly where no metrics exist. One speaker reports a 20 to 30 percent conversion gain and about 30 percent more traffic from SEO across five brands, and another a client growing from one athlete to about 28 clients.
-
-Sources:
-
-- ThrillX, "If I Wanted to Create a Landing Page in 2025, I’d Do This": [02:21](https://youtu.be/-dqF9P2qf_8?t=141)
-- ThrillX, "ThrillX Reviews - Vendisys Client Success Story": [01:44](https://youtu.be/17IuwsYFPDw?t=104)
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [01:58](https://youtu.be/nuq024eA5xM?t=118)
-- ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [37:41](https://youtu.be/q7CNSVLaKBY?t=2261)
-
-### Use a named testimonial from a real client, on video where you can
-
-A named face with a role and company builds more trust, in one speaker's view, than anonymous text. Let the quote speak to your credentials and track record, so it answers whether you can be trusted. Put it near the top of the page or in a case study.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [00:06](https://youtu.be/nuq024eA5xM?t=6), [00:18](https://youtu.be/nuq024eA5xM?t=18)
-- ThrillX, "Watch me build a $1M landing page in 20 minutes": [13:48](https://youtu.be/Yx75GnB86PI?t=828)
-
 ### Pair client logos with the outcomes they got
 
-Recognisable client names build credibility, and results beside them build more. Add a later block of logos with a retention figure, so trust builds again late on the page. In an example from one speaker, the logos appeared with a 98 percent retention number.
+Recognisable client names build credibility, and pairing them with the outcomes they got builds trust on two fronts. Add a later block of logos with a retention figure, so trust builds again late on the page. In an example from one speaker, the logos appeared with a 98 percent retention number.
 
 Sources:
 
-- ThrillX, "Watch me build a $1M landing page in 20 minutes": [16:17](https://youtu.be/Yx75GnB86PI?t=977)
+- ThrillX, "Watch me build a $1M landing page in 20 minutes": [08:50](https://youtu.be/Yx75GnB86PI?t=530), [16:17](https://youtu.be/Yx75GnB86PI?t=977)
 - ThrillX, "INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks": [03:49](https://youtu.be/Wa5ZFlxB0pc?t=229)
 - ThrillX, "Use Beauty and Brains for Better Website Conversions | Agents of Change Podcast | ThrillX": [14:51](https://youtu.be/qQonDnD5xqs?t=891)
 
-### Shape the proof section around the case studies you have
-
-Adapt the section to the evidence you hold. One client page set video reviews beside the results that brand got for its own customers.
-
-Sources:
-
-- ThrillX, "Copy This Landing Page, It'll Blow Up Your Business": [06:47](https://youtu.be/iiUsnjUu5PE?t=407)
-
 ### Put proof in the lead form block
 
-Build the form block in order: a benefit headline, a few bullets on what to expect, the fields, the button, then a testimonial or a line that eases fear. Skip a heading like contact us. A common contact layout has the form on the right, and on the left an action heading, a short checklist of what happens next, then the testimonials. Also applies to Bookings and enrolments.
+Build the form block in order: a benefit headline, a few bullets on what to expect, the fields, the button, then a testimonial or a line that eases fear. Another video puts the proof before the form. Skip a heading like contact us. A common contact layout has the form on the right, and on the left an action heading, a short checklist of what happens next, then the testimonials.
 
 Sources:
 
@@ -443,6 +417,33 @@ Sources:
 - ThrillX, "The Best Landing Page Structure for 2026": [10:49](https://youtu.be/vwhR2M0SQtI?t=649)
 - ThrillX, "Use Beauty and Brains for Better Website Conversions | Agents of Change Podcast | ThrillX": [15:44](https://youtu.be/qQonDnD5xqs?t=944)
 - ThrillX, "Copy This Landing Page, It'll Blow Up Your Business": [03:47](https://youtu.be/iiUsnjUu5PE?t=227)
+
+## B2B services and lead-gen
+
+### Sell business buyers on trust and results
+
+Show many value and proof sections, case studies and thought leadership, and make getting in touch very easy. Before-and-after case studies help with people who are attached to their own taste.
+
+Sources:
+
+- ThrillX, "If I Wanted to Create a Landing Page in 2025, I’d Do This": [02:21](https://youtu.be/-dqF9P2qf_8?t=141)
+- ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [37:41](https://youtu.be/q7CNSVLaKBY?t=2261)
+
+### Give written reviews a photo, a job title and a source
+
+Show the stars, the quote, a real photo, the job title, the company and where the review was published. A photo and a source make it harder to dismiss a review as invented.
+
+Sources:
+
+- ThrillX, "Watch me build a $1M landing page in 20 minutes": [13:48](https://youtu.be/Yx75GnB86PI?t=828)
+
+### Shape the proof section around the evidence you hold
+
+If you have video reviews, set them beside the results the brand's customers got, as one client page did.
+
+Sources:
+
+- ThrillX, "Copy This Landing Page, It'll Blow Up Your Business": [06:47](https://youtu.be/iiUsnjUu5PE?t=407)
 
 ### Show the result in the first screen of a lead page
 
@@ -509,7 +510,7 @@ Sources:
 
 ### Give the main button more weight than the trust badges
 
-When the button and the badges share a colour, nothing reads as the main action. Keep badges on a quiet neutral bar. In one speaker's test of a single headline and one high contrast button, conversion rose 64 percent and revenue per visitor 72 percent.
+When the button and the badges share a colour, nothing reads as the main action. Keep badges on a quiet neutral bar. In one speaker's test of a redesigned first screen, with one large headline, a high contrast button and quieter badges among the changes, conversion rose 64 percent and revenue per visitor 72 percent.
 
 Sources:
 
@@ -518,7 +519,7 @@ Sources:
 
 ### Show proof on the homepage first screen, even for a known brand
 
-A review count or customer figure at the top builds trust at once, and every nudge to engage helps. Add awards and certifications, ratings from a review platform and logos of featured outlets or carried brands. One speaker reports a 64 percent conversion rise and 52 percent more revenue per visitor from a redesign that combined proof with a value proposition and benefits bar.
+A review count or customer figure at the top builds trust at once, and every nudge to engage helps. Show awards and certifications, ratings from a review platform and logos of featured outlets or carried brands somewhere on the homepage. One speaker reports a 64 percent conversion rise and 52 percent more revenue per visitor from a redesign that combined proof with a value proposition and benefits bar.
 
 Sources:
 
@@ -571,7 +572,7 @@ Sources:
 
 ### Show proof before the price when shoppers balk at it
 
-For a product seen as pricey, lead with units sold, photos of use, customer videos and benefit copy, then the price and bundles. Move the price down the page, though not to the very bottom. Several tests of that idea brought gains of over 80 percent, by one speaker's account. Also applies to Bookings and enrolments, where info products can hold the price until after the content and many reviews.
+For a product seen as pricey, lead with units sold, photos of use, customer videos and benefit copy, then the price and bundles. Move the price down the page. One video stops short of the very bottom, and another puts price and bundles last. Several tests of that idea brought gains of over 80 percent, by one speaker's account. Also applies to Bookings and enrolments, where info products can hold the price until after the content and many reviews.
 
 Sources:
 
@@ -627,7 +628,7 @@ Sources:
 
 ### Put one testimonial right under the button for simple offers
 
-For simple offers that need trust more than explanation, proof under the button can beat several quotes. In one speaker's test, one testimonial gave about a 14 percent lift against 2.4 for several.
+For simple offers that need trust more than explanation, one testimonial under the button can beat several. In one speaker's test, one testimonial gave about a 14 percent lift against 2.4 for several.
 
 Sources:
 
@@ -635,7 +636,7 @@ Sources:
 
 ### End a course page with a value stack and module testimonials
 
-Summarise what is included, then list each module with its benefit and a testimonial so the buyer feels they get their money's worth. Close the buy section with a benefit headline, value bullets, testimonials and a guarantee just above the button.
+Summarise what is included, then list each module with its benefit and a testimonial so the buyer feels they get their money's worth. Give the buy section a benefit headline, value bullets and testimonials, and put a guarantee just above the buy section.
 
 Sources:
 
@@ -644,7 +645,7 @@ Sources:
 
 ### Build the proof section to answer the beliefs that block sign-up
 
-Use discovery calls, forum comments and member feedback to find wrong beliefs, then answer them directly instead of dropping in generic reviews. In one example, reviews were filtered by player rank.
+Use discovery calls, forum comments and member feedback to find wrong beliefs, then answer them directly instead of dropping in generic reviews. In a gaming coaching example, visitors could filter reviews by the player's rank.
 
 Sources:
 

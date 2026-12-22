@@ -75,7 +75,7 @@ Sources:
 
 ### Match the closing action to the business model
 
-Lead-gen closes best with a form and a few bullets on what to expect. A membership closes with plans, such as quarterly and annual, nudging buyers to the higher one.
+For lead-gen, close with a form and a few bullets on what to expect. A membership closes with plans, such as quarterly and annual, nudging buyers to the higher one.
 Also applies to SaaS and sign-up.
 
 Sources:
@@ -86,7 +86,7 @@ Sources:
 
 ### Make each step up save the same amount to steer buyers to the middle option
 
-One speaker reports about 12 percent higher conversion and about 5 percent higher order value and revenue per visitor from this and the anchoring change together.
+A drinks brand pushed shoppers to the three-pack this way. One speaker reports about 12 percent higher conversion and about 5 percent higher order value and revenue per visitor. In that speaker's test the crossed-out prices went up at the same time while the real prices stayed the same, so the result does not show what true savings would do.
 
 Sources:
 
@@ -143,7 +143,7 @@ Sources:
 
 ### Build the buy section from a benefit headline, bullets and proof
 
-Open with a benefit headline, follow with a stack of value bullets and testimonials, and put a guarantee just above the button.
+Open it with a benefit headline, follow with a stack of value bullets and testimonials, and put a guarantee just above the buy section.
 
 Sources:
 

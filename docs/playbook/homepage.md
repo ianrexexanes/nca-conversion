@@ -10,7 +10,7 @@ Proof, visual design, buyer psychology and testing have their own files: [social
 
 ### Put most early effort into the first screen
 
-Every visitor sees the first screen, and several speakers report that many never scroll past it, with one putting the share at about 60 percent. Speakers suggest spending 80 to 90 percent of early design and copy effort there and testing it first. One has seen gains of over 130 percent from testing that section alone, and another reports rises of 64 and 132 percent for two clients.
+Every visitor sees the first screen, and several videos report that many never scroll past it, some putting the share at about 60 percent. The advice is to spend 80 to 90 percent of early design and copy effort there and to test it first. One video reports gains of over 130 percent from testing that section alone, and another reports rises of 64 and 132 percent for two clients.
 
 Sources:
 
@@ -60,7 +60,7 @@ Sources:
 
 ### Write the headline as the outcome the visitor gets, not who you are
 
-A headline that names the company, describes the business or hides behind a slogan wastes the most-read line. State the result the visitor wants and why it matters to them, in plain words. Speakers report lifts of 60 to 80 percent from headline tests alone, 80 and 157 percent on two rebuilt pages, and 146 percent from one client rewrite.
+A headline that names the company, describes the business or hides behind a slogan wastes the most-read line. State the result the visitor wants and why it matters to them, in plain words. Several videos report lifts of 60 to 80 percent from headline tests alone, 80 and 157 percent on two rebuilt pages, and 146 percent for one client whose first screen was rebuilt around a clearer benefit.
 
 Sources:
 
@@ -92,7 +92,7 @@ Sources:
 
 ### Build the headline from an action verb, the biggest outcome and extra benefits
 
-A workable pattern is the largest result the visitor wants, the time frame and the emotional payoff, with two or three supporting benefits tied to your method. A fear remover, a guarantee or a number can sit alongside. Treat it as a starting point and fit it to the brand.
+One workable pattern opens with an action verb, names the largest result the visitor wants and adds two or three further benefits that come from what you sell or how you work. Another combines the end result, the time frame and the emotional payoff.
 
 Sources:
 
@@ -112,7 +112,7 @@ Sources:
 
 ### Put a number and a time frame on the promise
 
-A quantified result lands harder than a vague one, and a time frame shows how soon the visitor gets it. Use figures people can picture, such as a customer count or a result within a set number of days or weeks, and put the time frame in the headline or subheadline.
+One speaker says a quantified result lands harder than a vague one. A time frame shows how soon the visitor gets it. Use figures people can picture, such as a customer count or a result within a set number of days or weeks, and put the time frame in the headline or subheadline.
 
 Sources:
 
@@ -125,7 +125,7 @@ Sources:
 
 ### Name the feeling the buyer wants underneath the result
 
-Ask what the customer wants so that they can feel or do something deeper, and headline that end state. Confidence, for example, can sell better than the plain fix.
+Ask what the customer wants so that they can feel or do something deeper, and headline that end state. A skincare buyer, for example, may want confidence, not just clear skin.
 
 Sources:
 
@@ -144,7 +144,7 @@ Sources:
 
 ### Use concrete words, not soft or clever ones
 
-Words like better or transform give the reader nothing to picture, so promise a tangible result. Be clear rather than clever, because visitors from ads or search know nothing about you. Check each headline on someone outside your field: they should grasp what you sell and why it matters in about three seconds.
+Words like better or transform give the reader nothing to picture, so promise a tangible result. Be clear rather than clever, because visitors from ads or search know nothing about you.
 
 Sources:
 
@@ -192,7 +192,7 @@ Sources:
 
 ### Use the subheadline to explain how you deliver the promise
 
-The line under the headline should show the method or the distinctive mechanism, not restate the promise in other words. Many speakers also use it to say who you are and what sets you apart. In one speaker's view, who you are matters less here than how you deliver. Keep the same stacked order on mobile.
+The line under the headline should show the method or the distinctive mechanism, not restate the promise in other words. Several videos also use it to say who you are and what sets you apart. In one speaker's view, who you are matters less here than how you deliver. Keep the same stacked order on mobile.
 
 Sources:
 
@@ -208,7 +208,7 @@ Sources:
 
 ### Open the subheadline with the pain, then give the solution
 
-Name the frustration first, then list how your approach delivers the headline's result and the points that set you apart. People care how you work only once they believe you can fix the problem. Skip the pain callout when the pain is weak.
+Name the frustration first, then list how your approach delivers the headline's result and the points that set you apart. People care how you work only once they believe you can fix the problem.
 
 Sources:
 
@@ -263,7 +263,7 @@ Sources:
 
 ### Build the first screen from the same set of parts
 
-Use a benefit headline, a subheadline on how, an action-worded button with reassurance under it, an image or video that shows the result or what you do, and proof. On mobile, make everything fit in the first screen. A speaker says to apply the six principles together and aim for at least four or five, and reports a 132 percent rise in conversions and qualified leads from one before-and-after hero.
+Use a benefit headline, a subheadline on how, an action-worded button with reassurance under it, an image or video that shows the result or what you do, and proof. One speaker reports that conversions and qualified leads rose 132 percent on a client's before-and-after first screen.
 
 Sources:
 
@@ -276,7 +276,7 @@ Sources:
 
 ### Put proof in the first screen
 
-Strong proof at arrival starts trust early and carries over to later pages, such as reviews at the very top or a count of customers served. A speaker has seen quick wins like this bring gains of up to 80 percent.
+Strong proof at arrival starts trust early and carries over to later pages, such as reviews at the very top or a count of customers served. One speaker reports gains upwards of 80 percent for one client from a whole set of quick wins such as this.
 
 Sources:
 
@@ -307,7 +307,7 @@ Sources:
 
 ### Choose a full site or a landing page by the job and the traffic source
 
-A multi-page site suits a business that must inform or sell many things, and suits organic search and blog traffic. A landing page is one standalone page with a single goal, best for paid ad traffic. A website lets visitors roam, while a landing page walks them down one chosen path, so mixing the two jobs dilutes both.
+A multi-page site suits a business that must inform or sell many things, and suits organic search and blog traffic. A landing page is one standalone page with a single goal, best for paid ad traffic. A website lets visitors roam, while a landing page walks them down one chosen path. Mixing the two jobs dilutes both.
 
 Sources:
 
@@ -317,7 +317,7 @@ Sources:
 
 ### Plan the whole sales system, not only the page
 
-Landing pages, the website, funnels, calls, chat automation and ongoing testing all belong to it, and each part needs a job.
+Landing pages, the website, funnels, calls, chat automation and ongoing testing all belong to it.
 
 Sources:
 
@@ -352,7 +352,7 @@ Sources:
 
 ### Add three to five value proposition sections after the first screen
 
-Treat this block as the second most important area after the first screen, and use six to eight sections for complex offers. On a homepage, use value points about the company as a whole rather than one product or service, and spread them through the page.
+Treat this block as the second most important area after the first screen, and go up to six to eight sections for complex offers. On a homepage, use value points about the company as a whole rather than one product or service, and spread them through the page.
 
 Sources:
 
@@ -386,7 +386,7 @@ Sources:
 
 ### End the homepage with FAQs, content links and a closing block
 
-After the first screen, add further blocks in order: more proof, how it works, a team block and FAQs. Finish with links to blog posts for internal search and a closer that works like a small first screen: benefit headline, three reasons to act, button, reassurance, image and proof.
+After the first screen, add further blocks in order: more proof, how it works, a team block and FAQs. Finish with links to blog posts for internal SEO and a closer that works like a small first screen: benefit headline, three reasons to act, button, reassurance, image and proof.
 
 Sources:
 
@@ -395,16 +395,16 @@ Sources:
 
 ### Do not cut a page short for fear that nobody scrolls
 
-Visitors read a long page when they have a real problem and the page works like a salesperson. One speaker says the agency's best-performing builds run to many sections. Give people reasons to keep going rather than stripping to two or three sections.
+Visitors read a long page when they have a real problem, and extra length is fine when the page works like a salesperson. One speaker says the agency's best-performing builds run to many sections. Give people reasons to keep going rather than stripping to two or three sections.
 
 Sources:
 
 - ThrillX, "The EXACT System to Turn Website Visitors In To Buyers": [03:41](https://youtu.be/UJ_F0J2a7aI?t=221)
 - ThrillX, "I Found the BEST Website Structure For 2027": [02:20](https://youtu.be/n0bAOv_fYtE?t=140)
 
-### Fix an unclear message and confusing navigation first
+### Fix an unclear message and confusing navigation
 
-A visitor who lands on the homepage and cannot tell where to go gets lost, so settle these before refining anything else.
+A visitor who lands on the homepage and cannot tell where to go gets lost. One client says this happened on its old site, where the message was unclear and the site hard to navigate.
 
 Sources:
 
@@ -496,17 +496,17 @@ Sources:
 
 - Errol Tiozon, "Landing Page Design VS Funnel Design (Tagalog)": [06:07](https://youtu.be/WO98_2xM5Mg?t=367)
 
-### Show the breadth of services in a short, plain list
+### Tell a newcomer who you are, what you offer and how you differ
 
-A visitor then sees the business as one place to get everything. A newcomer with no track record is judged first on how the site looks and reads, so also say who you are, what you offer and why you beat the alternatives.
+The founder of one sports-marketing startup says a good site was a must for this, so that people could see how the firm stood out from its rivals.
 
 Sources:
 
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [00:50](https://youtu.be/nuq024eA5xM?t=50), [01:04](https://youtu.be/nuq024eA5xM?t=64)
+- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [01:04](https://youtu.be/nuq024eA5xM?t=64)
 
 ### Tell the company story while staying clear and concise
 
-A purposeful narrative about the company's history and offer reads less like a business transaction.
+One client says a site that tells who the company is and what it does feels like a story and not like a business transaction.
 
 Sources:
 
@@ -528,9 +528,9 @@ Sources:
 
 - ThrillX, "The ONE Element That Skyrockets Website Conversions by 80%+": [18:30](https://youtu.be/MHSwAkXyCTg?t=1110)
 
-### Start with a simple site and plan for growth
+### Plan for a site that can grow
 
-Add a store or other new section when the client base outgrows the first version. Also applies to D2C e-commerce.
+The founder of a sports agency began with a simple site and later added a store for client apparel, videos and phone cases, once the firm had more clients. Also applies to D2C e-commerce.
 
 Sources:
 
@@ -565,7 +565,7 @@ Sources:
 
 ### Tell the founders' story with the mission and vision
 
-A short account of who started the store and why gives shoppers a reason to trust it and a sense of what it stands for.
+Say who started the store, together with the mission and vision behind it.
 
 Sources:
 
@@ -582,7 +582,7 @@ Sources:
 
 ### Turn text blocks into short value points with icons
 
-By one speaker's account, this lifted conversion 33 percent on a drinks brand, and a product-page version with four icons lifted it 23 percent.
+Give each short value point an icon so a shopper grasps the benefits at a glance. By one speaker's account, this lifted conversion 33 percent on a drinks brand, and a product-page version with four icons lifted it 23 percent.
 
 Sources:
 
@@ -632,7 +632,7 @@ Sources:
 
 ### Aim the homepage at getting visitors onto product pages
 
-One speaker reports this is where most audited stores underperform, and that in audits a low product-view rate is a findability problem. Give every page and section one job that moves the visitor to the next stage, and test navigation that sends visitors straight to products.
+One speaker reports this is where most audited stores underperform. When few sessions view a product, treat it as a findability problem. Give every page and section one job that moves the visitor to the next stage, and test navigation that sends visitors straight to products.
 
 Sources:
 
@@ -652,7 +652,7 @@ Sources:
 
 ### Add a second route to key collections with a row of category icons
 
-Many visitors never open the menu, so put icons that jump to collections at the top of the page. Speakers report an 18 percent conversion lift on a safety store, 18 percent from moving heavily clicked category icons up on a client site, and 25 to 50 percent plus gains from round icons with a sub-menu.
+Many visitors never open the menu, so put icons that jump to collections at the top of the page. Several videos report an 18 percent conversion lift on a safety store after category icons from lower on the homepage went to the top, and another video reports gains of 25 to 50 percent or more from round icons with a sub-menu.
 
 Sources:
 
@@ -704,7 +704,7 @@ Sources:
 
 ### Show the search field openly
 
-Do not hide it under a magnifier icon, on desktop or mobile, since hidden actions get used less. Speakers report that visitors who search convert several times more, with one saying two to four times, and recommend making search prominent on large catalogs.
+Do not hide it under a magnifier icon, on desktop or mobile, since hidden actions get used less. Several videos report that visitors who search convert several times more, with one saying two to four times and advising prominent search on large catalogs.
 
 Sources:
 
@@ -713,7 +713,7 @@ Sources:
 
 ### Rotate placeholder text in the search bar
 
-Cycle through shopping reasons, products or current promotions, fed by your own search data, to hint where to start. A speaker saw conversion rise sharply in a client test but gave no figure, and another reports lifts of 20 to 80 percent.
+Cycle through shopping reasons, products or current promotions, fed by your own search data, to hint where to start. One video reports a sharp conversion rise in a client test but gives no figure, and another reports lifts of 20 to 80 percent.
 
 Sources:
 
@@ -755,7 +755,7 @@ Sources:
 
 ### Translate material and build specifics into customer benefits
 
-For commodity goods this lifts the page above price comparison, and the speaker reports inbound leads arrived more pre-sold.
+Explain the material and build details, then say why each one matters to the end customer. One speaker says this lifts pages for commodity goods above price comparison and that inbound leads arrived more pre-sold.
 
 Sources:
 
@@ -799,7 +799,7 @@ Sources:
 
 ### Use the word investment instead of price, fee or package
 
-It makes the visitor think about what they gain. One speaker reports the site converts very well.
+It makes the visitor think about what they gain. One speaker reports that a med spa site using the word throughout converts very well.
 
 Sources:
 

@@ -8,7 +8,7 @@ studied: "2026-12-16"
 
 # Checklist notes: general
 
-Errol Tiozon's 304+ Comprehensive Shopify Optimization Checklist, general items, in our own words. Errol Tiozon on YouTube: https://www.youtube.com/c/ErrolTiozon
+Errol Tiozon's [304+ Comprehensive Shopify Optimization Checklist](https://erroltiozon.notion.site/300-cro-checklist), general items, in our own words. Errol Tiozon on YouTube: https://www.youtube.com/c/ErrolTiozon
 
 | Check (our words) | Section | Impact | Cost | Source |
 | --- | --- | --- | --- | --- |

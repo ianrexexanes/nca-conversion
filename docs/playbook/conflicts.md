@@ -15,12 +15,12 @@ These are the places where the studied sources disagree with each other, or with
 
 - One side: Stock warnings, reservation notices and dispatch cutoff times near the button or in the cart get people to act. ([Cart and checkout: Use scarcity and urgency messages in the cart and checkout](cart-and-checkout.md#use-scarcity-and-urgency-messages-in-the-cart-and-checkout); [Product page: Use urgency and scarcity wording near the main button](product-page.md#use-urgency-and-scarcity-wording-near-the-main-button); [Psychology: Use gentle urgency such as an order cutoff time](psychology.md#use-gentle-urgency-such-as-an-order-cutoff-time))
 - The other side: Countdowns and invented stock counts are tricks to drop, a hold timer hurts where buyers need months, and discounts or timers can win orders while losing repeat business and raising returns. ([Psychology: Skip countdown timers, fake stock and other cheap tricks](psychology.md#skip-countdown-timers-fake-stock-and-other-cheap-tricks); [Cart and checkout: Remove a basket hold timer when buyers take months to decide](cart-and-checkout.md#remove-a-basket-hold-timer-when-buyers-take-months-to-decide); [Cart and checkout: Judge discounts and timers by net results, not conversion alone](cart-and-checkout.md#judge-discounts-and-timers-by-net-results-not-conversion-alone))
-- Default: The register decides what is allowed, and every case needs a true reason. Conservative B2B (DACH), Technical / industrial and Mission / nonprofit pages take at most a real date. Consumer / lifestyle and Direct-response pages on the "On the spot" path may use a real stock figure or cutoff, checked against returns and repeat orders. A buyer who needs months gets no hold timer.
+- Default: Every case needs a true reason, and the register decides what form it takes. Conservative B2B (DACH) pages may name a real capacity or date. Technical / industrial pages keep to a dated fact such as a lead time, and Mission / nonprofit pages to a real deadline with its reason. Consumer / lifestyle pages may name a real season, booking window or stock figure, and Direct-response pages a real deadline, cap or dated price step. On the "On the spot" path, check the effect against returns and repeat orders. A buyer who needs months gets no hold timer.
 - Still open: no
 
 ### Where a button on a landing page should lead
 
-- One side: Each button should scroll to the form on the same page, because opening another page invites people to leave. One speaker reports a test lift of about 22 percent for this over a separate sign-up page. ([Landing page: Make section buttons scroll to the form on the same page](landing-page.md#make-section-buttons-scroll-to-the-form-on-the-same-page); [Testing: Point the top button straight at the form on the same page](testing.md#point-the-top-button-straight-at-the-form-on-the-same-page))
+- One side: Each button should scroll to the form on the same page, because opening another page invites people to leave. One speaker reports a test lift of about 220 percent for this over a separate sign-up page. ([Landing page: Make section buttons scroll to the form on the same page](landing-page.md#make-section-buttons-scroll-to-the-form-on-the-same-page); [Testing: Point the top button straight at the form on the same page](testing.md#point-the-top-button-straight-at-the-form-on-the-same-page))
 - The other side: A button may open a pop-up form, or, for costly or nerve-racking purchases, a separate contact page with nothing else to distract. ([Landing page: Open a pop-up form from the button](landing-page.md#open-a-pop-up-form-from-the-button); [Contact and forms: Send complex, high-ticket offers to a dedicated form page](contact-and-forms.md#send-complex-high-ticket-offers-to-a-dedicated-form-page); [Landing page: Link every button to a separate contact page for high-anxiety offers](landing-page.md#link-every-button-to-a-separate-contact-page-for-high-anxiety-offers))
 - Default: Where the page carries a form, every button leads to it, and a pop-up holding that form counts as the same place. A large deal sold "Through a salesperson" or by "Tender or committee" may be built with no form on the page and every button going to one contact page. No register changes this.
 - Still open: no
@@ -48,7 +48,7 @@ These are the places where the studied sources disagree with each other, or with
 
 ### Savings shown as a percentage or as money
 
-- One side: State the saving as a sum of money, so the buyer does no arithmetic. Speakers report a 25 percent lift for one brand after that change. ([Product page: State the exact saving in each bundle label](product-page.md#state-the-exact-saving-in-each-bundle-label); [Psychology: State the saving as an amount next to the price](psychology.md#state-the-saving-as-an-amount-next-to-the-price))
+- One side: State the saving as a sum of money, so the buyer does no arithmetic. One speaker reports a 25 percent lift for one brand after that change. ([Product page: State the exact saving in each bundle label](product-page.md#state-the-exact-saving-in-each-bundle-label); [Psychology: State the saving as an amount next to the price](psychology.md#state-the-saving-as-an-amount-next-to-the-price))
 - The other side: When the sum looks small, a percentage may land better, since a figure the reader cannot place weakens the headline. ([Landing page: Show savings in the form the buyer can judge](landing-page.md#show-savings-in-the-form-the-buyer-can-judge))
 - Default: Money first, which more of the sources give. Use a percentage when the sum looks trivial, and test the two. The buying path and register do not decide it.
 - Still open: no
@@ -81,24 +81,17 @@ These are the places where the studied sources disagree with each other, or with
 - Default: The buying path decides. "Sign up alone" and "On the spot" take the shortest form that completes the action. "Through a salesperson" and "Tender or committee" may keep a qualifying field when the brief shows sales needs it before replying.
 - Still open: no
 
-### Whether review marks and logos should react to a click
-
-- One side: Leave source marks and logo strips unlinked, because each outbound click risks losing the visitor. ([Social proof: Keep logos and source marks from sending visitors off the page](social-proof.md#keep-logos-and-source-marks-from-sending-visitors-off-the-page))
-- The other side: When people click a badge or logo and nothing happens, make it scroll to what it points at, or stop it looking like a button. ([Social proof: Do not style items as buttons if they lead nowhere](social-proof.md#do-not-style-items-as-buttons-if-they-lead-nowhere))
-- Default: Plain logo strips stay unlinked, and a badge that visitors keep clicking scrolls to the reviews on the same page, which meets both concerns. The buying path and register do not matter here.
-- Still open: no
-
 ### How much traffic a split test needs
 
-- One side: Some set the floor near 25,000 to 30,000 monthly visitors to a single page. ([Testing: Run split tests only when the page has enough traffic](testing.md#run-split-tests-only-when-the-page-has-enough-traffic))
-- The other side: Others set it between 40,000 and 80,000 visitors, with several hundred conversions on top. ([Testing: Run split tests only when the page has enough traffic](testing.md#run-split-tests-only-when-the-page-has-enough-traffic))
-- Default: Use no fixed floor. The plugin works out from the page's own conversion rate and traffic whether a test can finish. Neither the buying path nor the register bears on it, and the sources share no number to count.
+- One side: One video sets the floor near 25,000 to 30,000 monthly visitors to a single page. ([Testing: Run split tests only when the page has enough traffic](testing.md#run-split-tests-only-when-the-page-has-enough-traffic))
+- The other side: Other videos set it between 40,000 and 80,000 visitors, most of them with several hundred conversions on top. ([Testing: Run split tests only when the page has enough traffic](testing.md#run-split-tests-only-when-the-page-has-enough-traffic))
+- Default: Use no fixed floor, although more of the videos ask for 40,000 visitors or more. The plugin works out from the page's own conversion rate and traffic whether a test can finish. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### Whether proof or the picture of the result comes first
 
 - One side: One talk gives four parts in a set order: promise, picture, proof, then the push to act. ([Landing page: Follow a proven section order and adapt it to the audience](landing-page.md#follow-a-proven-section-order-and-adapt-it-to-the-audience))
-- The other side: Another talk by the same speaker places proof right after the promise and paints the result afterwards. ([Case study: Put proof next to the promise](case-study.md#put-proof-next-to-the-promise))
+- The other side: Another talk by the same speaker places proof right after the promise and paints the result afterwards. ([Case study: Put proof next to the promise](case-study.md#put-proof-next-to-the-promise); [note on that talk](sources/errol-tiozon/GAkHbzZrlj0.md), rows 3 to 5)
 - Default: Proof comes before the detailed value sections, as the plugin's long page order and the common order in the topic rule both have it. The hero can still pair the promise with a picture of the result. The buying path and register do not settle it, and one speaker gives both orders.
 - Still open: no
 
@@ -115,34 +108,34 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: One speaker reports that a page of about 3,000 words, with no button until far down, drew serious buyers, with leads near 66 dollars and about six times the ad spend returned in the first month. ([Landing page: Use a very long copy-led page when lead quality matters more than volume](landing-page.md#use-a-very-long-copy-led-page-when-lead-quality-matters-more-than-volume))
 - The plugin: The hero and the closer always show the button, and it is never missing from two neighbouring sections. ([page.md](../../skills/cro/references/page.md), section "The /cro page procedure"; [section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "Repeating the action")
-- Default: Keep the plugin's rule. The reported figures compare whole pages, so they do not show that the missing button produced them. Long copy itself is already allowed.
+- Default: Keep the plugin's rule. The reported figures compare whole pages, so they do not show that the missing button produced them. Long copy itself is already allowed. Neither the buying path nor the register bears on it.
 - Still open: yes
 
 ### Buttons that open a separate contact page
 
 - The sources: For anxious, costly or complex purchases, send buttons to a contact page of its own so nothing else stands between the visitor and the form. ([Landing page: Link every button to a separate contact page for high-anxiety offers](landing-page.md#link-every-button-to-a-separate-contact-page-for-high-anxiety-offers); [Contact and forms: Send complex, high-ticket offers to a dedicated form page](contact-and-forms.md#send-complex-high-ticket-offers-to-a-dedicated-form-page))
 - The plugin: All buttons share one destination, and on a page that has a form the destination is that form. ([page.md](../../skills/cro/references/page.md), section "The /cro page procedure")
-- Default: A page with its own form keeps the buttons on it. A page built without one may point every button at a single contact page. The case for leaving an existing form comes with no measured result.
+- Default: A page with its own form keeps the buttons on it. A page built without one, likeliest where the deal is sold "Through a salesperson" or by "Tender or committee", may point every button at a single contact page. No register changes this. The case for leaving an existing form comes with no measured result.
 - Still open: no
 
 ### The search phrase in a small heading beside the benefit headline
 
 - The sources: Set the target phrase in small type, inside the main heading or as that heading, so the line visitors notice is about the benefit. ([Homepage: Put the target search phrase in a small H1 beside the benefit headline](homepage.md#put-the-target-search-phrase-in-a-small-h1-beside-the-benefit-headline); [Landing page: Optimise a landing page for conversion, not for search](landing-page.md#optimise-a-landing-page-for-conversion-not-for-search))
-- The plugin: On a Search page the one main heading holds the phrase early and states the promise along with it; a Direct page expects no phrase. ([hero.md](../../skills/cro/references/hero.md), section "The /cro hero procedure")
+- The plugin: On a Search page the one main heading holds the phrase early and states the promise along with it; a Direct page expects no phrase. ([hero-build.md](../../skills/hook-lab/references/hero-build.md), section "By mode")
 - Default: The page mode decides: a Search page follows the plugin and a Direct page has nothing to place. The smaller type comes from one speaker without a measured result.
 - Still open: no
 
 ### How many value blocks a page carries
 
 - The sources: Plan three or four value points for a simple offer and up to eight or ten for a complex one, with homepage counts that also start at three. ([Landing page: Plan several benefit blocks, one for each thing that sets you apart](landing-page.md#plan-several-benefit-blocks-one-for-each-thing-that-sets-you-apart); [Homepage: Add three to five value proposition sections after the first screen](homepage.md#add-three-to-five-value-proposition-sections-after-the-first-screen))
-- The plugin: The long page has a single value section holding four to eight blocks. ([page-architecture.md](../../skills/conversion-page-build/references/page-architecture.md), section "The long-form order")
-- Default: Four to eight, which overlaps most of the range the sources give. The buying path and register set no count.
+- The plugin: The long page has a single value section holding four to eight blocks, while a home page repeats a short loop for each audience and has no block count. ([page-architecture.md](../../skills/conversion-page-build/references/page-architecture.md), section "The long-form order"; [page-types.md](../../skills/conversion-page-build/references/page-types.md), section "Home page")
+- Default: On a long page, four to eight, which overlaps most of the range the sources give. A home page follows its loops, so no count applies to it. The buying path and register set no count.
 - Still open: no
 
 ### Pain and selling points inside the hero of a Search page
 
 - The sources: Under the hero headline, name the sharpest pain and stack three or four selling points. ([Landing page: Back the hero headline with the pain and three or four value points](landing-page.md#back-the-hero-headline-with-the-pain-and-three-or-four-value-points))
-- The plugin: A Search page hero carries no benefit lines, while a Direct page hero may carry up to five. ([hero.md](../../skills/cro/references/hero.md), section "The /cro hero procedure")
+- The plugin: A Search page hero carries no benefit lines, while a Direct page hero may carry up to five. ([hero-build.md](../../skills/hook-lab/references/hero-build.md), section "By mode")
 - Default: The page mode decides. A Direct page may take the lines; a Search page leaves the pain for further down.
 - Still open: no
 
@@ -156,22 +149,22 @@ These are the places where the studied sources disagree with each other, or with
 ### Urgency and scarcity beside the button
 
 - The sources: Announce a limited offer at the top and put low stock or deadline lines beside the button, in the cart and on product cards. ([Homepage: Put the store-wide offer at the top](homepage.md#put-the-store-wide-offer-at-the-top); [Landing page: Show scarcity and urgency near the main button](landing-page.md#show-scarcity-and-urgency-near-the-main-button); [Product page: Use urgency and scarcity wording near the main button](product-page.md#use-urgency-and-scarcity-wording-near-the-main-button); [Collection page: Flag low stock on the card](collection-page.md#flag-low-stock-on-the-card))
-- The plugin: Urgency needs a true reason, invented countdowns and stock counts are barred, and the register shapes what form it may take. ([section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "Closer"; [page.md](../../skills/cro/references/page.md), section "The /cro page procedure")
-- Default: True reasons only. Conservative B2B (DACH), Technical / industrial and Mission / nonprofit pages take at most a real date. Consumer / lifestyle and Direct-response pages may show a real stock figure, cutoff or deadline.
+- The plugin: Urgency needs a true reason, invented countdowns and stock counts are barred, and the register shapes what form it may take. ([section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "Closer"; [hero-build.md](../../skills/hook-lab/references/hero-build.md), section "Register translation"; [page.md](../../skills/cro/references/page.md), section "The /cro page procedure")
+- Default: True reasons only, in the form the register allows. The entry [Whether timers, reservation notes and other urgency devices help](#whether-timers-reservation-notes-and-other-urgency-devices-help) lists that form for each register.
 - Still open: no
 
 ### One proof section or several spread through the page
 
 - The sources: Spread two or three blocks of proof down the page, the strongest straight after the pain. ([Landing page: Spread two to three proof sections through the page](landing-page.md#spread-two-to-three-proof-sections-through-the-page))
 - The plugin: There is one proof section, with more proof beside each repeated button and again in the closer. ([page-architecture.md](../../skills/conversion-page-build/references/page-architecture.md), section "The long-form order"; [proof-library.md](../../skills/conversion-page-build/references/proof-library.md), section "Where proof goes")
-- Default: The plugin's layout already puts proof in several places, so it stands.
+- Default: The plugin's layout already puts proof in several places, so it stands. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### Moving a section up when data shows visitors value it
 
 - The sources: When data shows people care about a section that few of them reach, move it higher. ([Landing page: Raise a section that customers love but few visitors reach](landing-page.md#raise-a-section-that-customers-love-but-few-visitors-reach))
 - The plugin: Sections follow a set sequence because each relies on what came before, and the order is not to be changed as a matter of style. ([page-architecture.md](../../skills/conversion-page-build/references/page-architecture.md), section "The spine underneath the eleven")
-- Default: A new build follows the set order. A move led by live page data is a change to test, not a build choice.
+- Default: A new build follows the set order. A move led by live page data is a change to test, not a build choice. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### Softer button labels such as learn more
@@ -199,12 +192,12 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: List every part of the offer, ideally eight to twelve, because each one is a further reason to buy. ([Before you build: List every part of the offer on paper before you write](before-you-build.md#list-every-part-of-the-offer-on-paper-before-you-write); [Pricing: List everything included so the price looks justified](pricing.md#list-everything-included-so-the-price-looks-justified))
 - The plugin: A bonus earns its place by answering an objection from the brief, not by making the list longer. ([section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "Value stack")
-- Default: Take the full inventory as research. The page shows what is really included, and adds bonuses only where they answer a ranked objection.
+- Default: Take the full inventory as research. The page shows what is really included, and adds bonuses only where they answer a ranked objection. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### A wall of reviews and where it goes
 
-- The sources: Flood the page with many customers' images, video and words where trust is the barrier, and for people who searched for the offer, put reviews directly under the first screen. ([About page: Use a wall of proof where trust is the barrier](about.md#use-a-wall-of-proof-where-trust-is-the-barrier); [Social proof: Put proof right under the first screen for visitors searching for you](social-proof.md#put-proof-right-under-the-first-screen-for-visitors-searching-for-you))
+- The sources: Flood the page with many customers' images, video and words where trust is the barrier, and for people who searched for the offer, put reviews directly under the first screen. ([About page: Use a wall of proof where trust is the barrier](about.md#use-a-wall-of-proof-where-trust-is-the-barrier); [Social proof: Put proof right under the first screen for visitors searching for what you sell](social-proof.md#put-proof-right-under-the-first-screen-for-visitors-searching-for-what-you-sell))
 - The plugin: A wall of testimonials goes lower down, after the argument, and proof otherwise sits next to the claim it supports. ([proof-library.md](../../skills/conversion-page-build/references/proof-library.md), section "Where proof goes"; [section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "Proof")
 - Default: The wall follows the argument. Warm visitors already get the proof section right after the hero, which can hold several kinds of proof. One speaker argues for an early wall without a measured result.
 - Still open: no
@@ -213,7 +206,7 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: One checklist wants related offers, alternative items and comparisons shown on the product page. ([Product page: Offer relevant cross-sells and comparisons](product-page.md#offer-relevant-cross-sells-and-comparisons))
 - The plugin: The page asks for one action and counts any other link as an exit. ([section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "Repeating the action"; [page-types.md](../../skills/conversion-page-build/references/page-types.md), section "The four skeletons")
-- Default: One action stands. This rests on a single checklist with no measured result, and no check scores the shape of a product page.
+- Default: One action stands. This rests on a single checklist with no measured result, and no check scores the shape of a product page. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### Plain low-grade wording against specialist terms
@@ -239,23 +232,23 @@ These are the places where the studied sources disagree with each other, or with
 
 ### A guarantee beside the first button
 
-- The sources: Show the refund, return or trial promise early, under or next to the button. ([Pricing: Reduce perceived risk with a guarantee, return policy or free trial](pricing.md#reduce-perceived-risk-with-a-guarantee-return-policy-or-free-trial))
+- The sources: Show the refund, return or trial promise early, under or next to the button. ([Product page: Place guarantees and objection answers beside the main button](product-page.md#place-guarantees-and-objection-answers-beside-the-main-button); [Landing page: Put reassurance directly under the main button](landing-page.md#put-reassurance-directly-under-the-main-button))
 - The plugin: The guarantee section follows proof and objections, a short reassurance line sits under each button, and Direct-response states the risk reversal beside it. ([section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), sections "Guarantee" and "Repeating the action" and "CTA")
 - Default: The register decides. Direct-response puts it beside the button; elsewhere one line there names the commitment and the full terms come later.
 - Still open: no
 
 ### Skipping the pain section for visitors who are already aware
 
-- The sources: Where an ad has raised the pain already, or the visitor searched for the answer, the pain section can be cut or trimmed. ([Before you build: Skip or shorten the pain section when the ad already covered the pain](before-you-build.md#skip-or-shorten-the-pain-section-when-the-ad-already-covered-the-pain); [Social proof: Put proof right under the first screen for visitors searching for you](social-proof.md#put-proof-right-under-the-first-screen-for-visitors-searching-for-you))
+- The sources: Where an ad has raised the pain already, or the visitor searched for the answer, the pain section can be cut or trimmed. ([Before you build: Skip or shorten the pain section when the ad already covered the pain](before-you-build.md#skip-or-shorten-the-pain-section-when-the-ad-already-covered-the-pain); [Social proof: Put proof right under the first screen for visitors searching for what you sell](social-proof.md#put-proof-right-under-the-first-screen-for-visitors-searching-for-what-you-sell))
 - The plugin: Warm visitors read proof before pain, and the long sales page keeps every section. ([page-architecture.md](../../skills/conversion-page-build/references/page-architecture.md), section "Skeleton by awareness"; [page-types.md](../../skills/conversion-page-build/references/page-types.md), section "Sales page (long-form)")
 - Default: Keep the section, after the proof and short for warm visitors. The advice to remove it comes with no measured result.
 - Still open: no
 
 ### Whether review source marks link out to the platform
 
-- The sources: Leave source logos and reviewer profile links dead, since each outbound click can cost a visitor. ([Social proof: Keep logos and source marks from sending visitors off the page](social-proof.md#keep-logos-and-source-marks-from-sending-visitors-off-the-page))
+- The sources: Leave source logos and reviewer profile links dead, since each outbound click can cost a visitor. A mark that people keep clicking should scroll to the reviews or stop looking like a button. ([Social proof: Keep logos and source marks from sending visitors off the page](social-proof.md#keep-logos-and-source-marks-from-sending-visitors-off-the-page); [Social proof: Do not style items as buttons if they lead nowhere](social-proof.md#do-not-style-items-as-buttons-if-they-lead-nowhere))
 - The plugin: Checkable proof ranks higher, and one example is a platform badge that the reader can click through to the platform. ([proof-library.md](../../skills/conversion-page-build/references/proof-library.md), section "Where proof goes")
-- Default: The badge stays clickable, ideally opening in a new tab, and plain logo strips stay unlinked. One speaker reports click data but no effect on conversions.
+- Default: A badge from a review platform links to that platform in a new tab, because proof a reader can check counts for more. A rating line of your own scrolls to the reviews on the page, and plain logo strips stay unlinked. One speaker reports click data but no effect on conversions. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### Stating the visitor's doubts openly
@@ -269,19 +262,19 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: Fix a crowded first screen by trimming words rather than shrinking type, with fewer bullets and shorter headline stacks, above all on a phone. ([Design hierarchy: Make the headline about three to four times the size of body text](design-hierarchy.md#make-the-headline-about-three-to-four-times-the-size-of-body-text); [Design hierarchy: Compact the first screen so more information shows without crowding](design-hierarchy.md#compact-the-first-screen-so-more-information-shows-without-crowding); [Design hierarchy: Trim the mobile hero stack](design-hierarchy.md#trim-the-mobile-hero-stack))
 - The plugin: Design changes how a page looks and may not move, cut or hide the approved words. ([design.md](../../skills/cro/references/design.md), section "The /cro design procedure")
-- Default: A line that does not fit goes back to the copy and wireframe step as a change there, and design follows.
+- Default: A line that does not fit goes back to the copy and wireframe step as a change there, and design follows. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### A fixed traffic floor before split testing
 
-- The sources: Do not split test a page below a set monthly visitor number, with the number differing between speakers. ([Testing: Run split tests only when the page has enough traffic](testing.md#run-split-tests-only-when-the-page-has-enough-traffic))
+- The sources: Do not split test a page below a set monthly visitor number, with the number differing from video to video. ([Testing: Run split tests only when the page has enough traffic](testing.md#run-split-tests-only-when-the-page-has-enough-traffic))
 - The plugin: Whether a test can finish follows from the baseline rate, the size of lift worth finding and the page's traffic. ([test-design.md](../../skills/conversion-page-audit/references/test-design.md), section "What a minimum detectable effect costs at low traffic")
-- Default: The plugin's sum stands. It already rules out tests that would run too long and still allows a bold change on modest traffic.
+- Default: The plugin's sum stands. It already rules out tests that would run too long and still allows a bold change on modest traffic. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### A raised compare-at price to make the saving look larger
 
-- The sources: One speaker suggests lifting the crossed-out price while charging the same, so the deal feels bigger. ([note on that source](sources/thrillx/lHB-8fPinIQ.md), row 27)
+- The sources: One speaker suggests lifting the crossed-out price while charging the same, so the deal feels bigger. In another video the same speaker reports about 11.74 percent more conversions after a saving was added to a pack whose price had not changed. ([note on the first video](sources/thrillx/lHB-8fPinIQ.md), row 27; [note on the second video](sources/thrillx/UUlV-DKNfHw.md), row 17)
 - The plugin: A price anchor is believable only when the higher figure is real and published. ([pricing-and-anchoring.md](../../skills/offer-architect/references/pricing-and-anchoring.md), section "Does the anchor read as credible, or as pressure?")
 - Default: Use real former prices only. No buying path or register changes this.
 - Still open: no

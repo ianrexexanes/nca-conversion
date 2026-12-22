@@ -8,7 +8,7 @@ Rules are grouped by business model. Under each rule, Sources lists the videos i
 
 ### Install a free recording and heatmap tool before you change anything
 
-Free tools such as Microsoft Clarity show clicks, scroll depth and session recordings, which tell you far more than bounce rate. Speakers start every page project here, so they see real behaviour before editing, and pair it with analytics for the big picture.
+Free tools such as Microsoft Clarity show clicks, scroll depth and session recordings, which tell you far more than bounce rate. The advice is to start every page project here, so that you see real behaviour before editing, and to pair it with analytics for the big picture.
 
 Sources:
 
@@ -47,7 +47,7 @@ Sources:
 
 ### Treat best practices and competitor tests as starting points
 
-Principles such as less friction hold, but how they play out depends on the brand and audience, and a rule like a three-click limit can fail for a complex offer. One speaker reports that copied tests often lowered conversions, and another notes that common conventions sometimes lose in a test. Use them as a baseline, then check with your own data.
+Principles such as less friction hold, but how they play out depends on the brand and audience, and a rule like a three-click limit can fail for a complex offer. One speaker reports that copied tests often lowered conversions, and also notes that common conventions sometimes lose in a test. Use them as a baseline, then check with your own data.
 
 Sources:
 
@@ -85,7 +85,7 @@ Sources:
 
 ### Check the main button's click share against rough benchmarks
 
-One speaker aims for 3 to 5 percent of clicks on the call to action and reports that a page without a real button earns nothing. The same speaker treats under 1 percent as a weak first screen. Another speaker reports that around 40 to 50 percent of visitors not scrolling past the first screen is normal, while 70 to 90 percent is a content problem.
+One speaker aims for 3 to 5 percent of clicks on the call to action and reports that a page without a real button earns nothing. The same speaker treats under 1 percent as a weak first screen. The same speaker reports that around 40 to 50 percent of visitors not scrolling past the first screen is normal, while 70 to 90 percent is a content problem.
 
 Sources:
 
@@ -94,7 +94,7 @@ Sources:
 
 ### Check that your most persuasive content is actually reached on the scroll map
 
-Use the 25, 50 and 75 percent checkpoints and the average mobile fold. If case studies, testimonials or reviews sit where few visitors arrive, improve what is above them or move them higher. Speakers report testimonials seen by only 30 to 40 percent, case studies reached by about a third, and 80 percent of one page's visitors staying in the top section. If most visitors never scroll past the top, fix that section first.
+Use the 25, 50 and 75 percent checkpoints and the average mobile fold. If case studies, testimonials or reviews sit where few visitors arrive, improve what is above them or move them higher. Several videos report testimonials seen by only 30 to 40 percent, case studies reached by about a third, and 80 percent of one page's visitors staying in the top section. If most visitors never scroll past the top, fix that section first.
 
 Sources:
 
@@ -131,7 +131,7 @@ Sources:
 
 ### Watch recordings in focused sessions until the same friction repeats
 
-Clear an hour or two, ask why behind every click and scroll, and note which pages visitors view, where they hesitate and where they act. Look for patterns across several sessions, such as clicks on non-clickable items, navigation loops and rapid clicking, and fix real usability problems even when the percentage looks small. Speakers suggest at least 100 recordings, with one mentioning over four hundred. Rewatch after every change, together with heat and scroll maps.
+Clear an hour or two, ask why behind every click and scroll, and note which pages visitors view, where they hesitate and where they act. Look for patterns across several sessions, such as clicks on non-clickable items, navigation loops and rapid clicking, and fix real usability problems even when the percentage looks small. There is no set number: one video says at least 100 recordings, and another gives a range from about a hundred to past four hundred. Rewatch after every change, together with heat and scroll maps.
 
 Sources:
 
@@ -159,7 +159,7 @@ Sources:
 
 ### Check engagement time and bounce against rough benchmarks
 
-One speaker aims for 30 to 40 seconds of average engagement on strong pages and treats 5 to 10 seconds as trouble. They want bounce at 40 to 50 percent or lower and call 70 to 80 percent a serious issue. For landing pages, another speaker aims for over 30 seconds on page, sees under 10 to 15 seconds as a page problem, and wants bounce below roughly 50 to 60 percent. Also compare mobile and desktop.
+One speaker aims for 30 to 40 seconds of average engagement on strong pages and treats 5 to 10 seconds as trouble. They want bounce at 40 to 50 percent or lower and call 70 to 80 percent a serious issue. In another video, on landing pages, the speaker aims for over 30 seconds on page, sees under 10 to 15 seconds as a page problem, and wants bounce below roughly 50 to 60 percent. Also compare mobile and desktop.
 
 Sources:
 
@@ -214,7 +214,7 @@ Sources:
 
 ### Run a five second test before you redesign
 
-Ask people from your target audience for their first impression, then ask them to scroll and say who they think the site is for. Answers such as overwhelming or cluttered tell you to rework the information hierarchy.
+In a remote five second test, ask people from your target audience for their first impression. Answers such as overwhelming or cluttered tell you to rework the information hierarchy. Another video has paid testers scroll and say who they think the site is for.
 
 Sources:
 
@@ -223,7 +223,7 @@ Sources:
 
 ### Ask on page surveys what nearly stopped visitors
 
-Ask what nearly stopped them from buying or submitting. After they convert, ask what drove them and what worried them. Stores use friction surveys, and service or software businesses use post-purchase or post-sign-up ones.
+Ask what nearly stopped them from buying or submitting. After they convert, ask what drove them and what worried them. Stores use friction surveys, and service or software businesses use post-purchase ones.
 
 Sources:
 
@@ -248,7 +248,7 @@ Sources:
 
 ### Walk every page as a visitor before collecting data
 
-A first pass on your own catches obvious problems. Ask whether the page is clear, guides you onward and answers what is in it for you, and whether it answers the visitor's three burning questions. If a visitor has to stop and work out what matters, simplify.
+A first pass on your own catches obvious problems. Ask whether the page is clear, guides you onward and answers what is in it for you. If a visitor has to stop and work out what matters, simplify.
 
 Sources:
 
@@ -274,7 +274,7 @@ Sources:
 
 ### Fix the page's conversion rate before you buy more traffic
 
-If visitors arrive from search and ads but few act, treat it as a page problem first. Doubling conversion rate gives the same lead gain as doubling traffic with no extra ad spend, and every later euro then works harder. One speaker warns that a strong rate on small or high-intent traffic can be inflated and the flaws show at volume. Another says most clients have a poorly optimised page, not a traffic problem.
+If visitors arrive from search and ads but few act, treat it as a page problem first. Doubling conversion rate gives the same lead gain as doubling traffic with no extra ad spend, and every later euro then works harder. One speaker warns that a strong rate on small or high-intent traffic can be inflated and the flaws show at volume. Another video says most clients have a poorly optimised page, not a traffic problem.
 
 Sources:
 
@@ -287,7 +287,7 @@ Sources:
 
 ### Run split tests only when the page has enough traffic
 
-Below a certain volume a test takes months, and a one-lead gap may be chance. The speakers' agency minimums differ: about 25,000 to 30,000 monthly visitors, 40,000 to 50,000 with 300 to 500 conversions, or 50,000 to 80,000 with 500 conversions. Use a sample-size calculator to set duration and test count, and run fewer tests on a page with only a few hundred or a thousand visitors a week.
+Below a certain volume a test takes months, and a one-lead gap may be chance. The minimum traffic the speaker gives differs from video to video: about 25,000 to 30,000 monthly visitors, 40,000 to 50,000 with 300 to 500 conversions, or 50,000 to 80,000 with 500 conversions. Use a sample-size calculator to set duration and test count, and run fewer tests on a page with only a few hundred or a thousand visitors a week.
 
 Sources:
 
@@ -321,12 +321,12 @@ Sources:
 
 ### Test one change at a time
 
-Change a single element such as the headline, image or button so you know which change moved the result and risk stays low. On a landing page the goal is always the same, so results are easy to read. One speaker runs only one test per cycle or week, which forces you to pick the change you expect to pay off most. One source advises the opposite for pages with too little traffic for a clean split.
+Change a single element such as the headline, image or button so you know which change moved the result and risk stays low. On a landing page the goal is always the same, so results are easy to read. The advice is also to run only one test per cycle or week, so that you have to pick the change you expect to pay off most. When traffic is too low for a clean split, one video advises changing several things together instead.
 
 Sources:
 
 - ThrillX, "Alex Hormozi's Advice on Landing Pages": [02:45](https://youtu.be/CNRiNz0YYlM?t=165)
-- ThrillX, "The Only CRO Video You Will Ever Need": [03:18](https://youtu.be/Fev1MgT8ndM?t=198)
+- ThrillX, "The Only CRO Video You Will Ever Need": [03:18](https://youtu.be/Fev1MgT8ndM?t=198), [04:07](https://youtu.be/Fev1MgT8ndM?t=247)
 - ThrillX, "11 Landing Page Tricks To Get More Sales INSTANTLY": [30:00](https://youtu.be/lHB-8fPinIQ?t=1800)
 - ThrillX, "Alex Hormozi's Landing Page Strategy for 2026": [12:11](https://youtu.be/zA0B-VwOPn4?t=731)
 - Errol Tiozon, "Landing page vs website (Tagalog) - Errol Tiozon": [08:37](https://youtu.be/NgkDM29KaMA?t=517)
@@ -334,7 +334,7 @@ Sources:
 
 ### Test the headline and the hero image first
 
-The first screen is where visitors decide to stay, and some clients get months of tests from these two alone. Above-the-fold tests have given lifts up to 130 percent, one speaker reports. Another reports a headline-only first test for a coaching client giving about a 12 percent lift, worth thousands of extra leads a year.
+The first screen is where visitors decide to stay, and some clients get months of tests from these two alone. Above-the-fold tests have given lifts of 130 percent or more, one speaker reports. Another video reports a headline-only first test for a coaching client giving about a 12 percent lift, projected at thousands of extra leads a year.
 
 Sources:
 
@@ -346,7 +346,7 @@ Sources:
 
 ### Test stacks of two or three kinds of proof near the top
 
-Combine, for example, a review score, a testimonial and a customer count, or testimonials, tick lists, logo bars and stats. Speakers report this works in repeated A/B tests on their high-traffic sites, and one reports gains of 10 to 15 percent on average at that scale.
+Combine, for example, a review score, a testimonial and a customer count, or testimonials, tick lists, logo bars and stats. One speaker reports that this works in repeated A/B tests on high-traffic sites. The same speaker reports gains of 10 to 15 percent on average from repeated first-screen tests for one insurance client.
 
 Sources:
 
@@ -354,7 +354,7 @@ Sources:
 - ThrillX, "Why Beautiful Landing Pages Don’t Convert": [07:32](https://youtu.be/nI9gXo9OZP8?t=452)
 - ThrillX, "The Only CRO Video You Will Ever Need": [34:18](https://youtu.be/Fev1MgT8ndM?t=2058)
 
-### Make social proof verifiable and test it
+### Make social proof verifiable
 
 Proof that shows images or video, a name and photo, and a source lifted conversion by roughly 60 to 80 percent in one speaker's account. Treat it as that speaker's own agency result.
 
@@ -407,7 +407,7 @@ Sources:
 
 ### Run tests in a dedicated tool and read results beside analytics
 
-A testing tool sets up simple split and redirect tests in minutes and tracks them in one place. One speaker runs an A/B test every month this way. Pair behaviour tools with tests of whole site versions, so you see how visitors act and then learn which version wins.
+A testing tool sets up simple split and redirect tests in minutes and tracks them in one place. Read the results there and cross-check them with your analytics. One video advises an A/B test every month this way. Pair behaviour tools with tests of whole site versions, so you see how visitors act and then learn which version wins.
 
 Sources:
 
@@ -444,7 +444,7 @@ Sources:
 
 ### Run each test for at least a week with a calculator
 
-A week smooths out swings in demand and ad performance. Speakers usually run one and a half to three weeks, shorter only with very high traffic. Set the length with a sample-size calculator using your traffic and conversion figures.
+A week smooths out swings in demand and ad performance. The usual advice is one and a half to three weeks, shorter only with very high traffic. One video asks for at least two weeks. Set the length with a sample-size calculator using your traffic and conversion figures.
 
 Sources:
 
@@ -457,7 +457,7 @@ Sources:
 
 ### Set your significance threshold by how much risk you accept
 
-One speaker accepts 85 to 90 percent and notes that many use 95 percent, while others wait for significance without naming a figure. Testing tools report it, and a calculator shows when a result is not chance.
+One speaker accepts 85 to 90 percent and notes that many use 95 percent. Testing tools report it, and a calculator shows when a result is not chance.
 
 Sources:
 
@@ -501,7 +501,7 @@ Sources:
 
 ### Keep testing even when a page already converts well
 
-Speakers report no conversion ceiling: they say small gains compound, markets and audiences shift, and a page that reached one revenue level will not carry the next. They report still testing monthly for clients at 5 to 7 percent, with several tests a month at 300,000 to 400,000 visitors and growth stalling past about 40,000 to 50,000 visitors without testing. A test can win on add-to-cart rate or order value without lifting conversions, so read each metric.
+Several videos report no conversion ceiling: small gains compound, markets and audiences shift, and a page that reached one revenue level will not carry the next. The speaker reports still testing monthly for clients at 5 to 7 percent, with several tests a month at 300,000 to 400,000 monthly visitors. The same speaker reports that growth stalls around 40,000 to 50,000 visitors a month without testing. A test can win on add-to-cart rate or order value without lifting conversions, so read each metric.
 
 Sources:
 
@@ -553,7 +553,7 @@ Sources:
 
 ### Project a win over a full year
 
-A small monthly lift becomes thousands of extra leads over twelve months. One speaker projects about 4,300 extra webinar registrations a year from one headline test.
+Work out what a test win is worth over twelve months to see its true value. One speaker projects about 4,300 extra webinar registrations a year from one headline test.
 
 Sources:
 
@@ -561,11 +561,11 @@ Sources:
 
 ### Reuse what a test teaches in ads, offers and product decisions
 
-A winning image or message shows what the audience responds to well beyond the page. The same collage idea raised ad click-through, one speaker reports.
+A winning image or message shows what the audience responds to well beyond the page. One speaker reports that a hero collage of client content, reused in ads, raised ad click-through.
 
 Sources:
 
-- ThrillX, "Alex Hormozi's Advice on Landing Pages": [09:39](https://youtu.be/CNRiNz0YYlM?t=579)
+- ThrillX, "Alex Hormozi's Advice on Landing Pages": [07:44](https://youtu.be/CNRiNz0YYlM?t=464), [09:39](https://youtu.be/CNRiNz0YYlM?t=579)
 
 ### Make a separate page for each ad channel
 
@@ -626,7 +626,7 @@ Sources:
 
 ### Find a middle ground when a test clashes with brand rules
 
-For example, try a red text accent instead of a red button. Default to what users respond to over the owner's taste.
+If a test result clashes with brand rules, seek a compromise, for instance red in a text accent rather than on the button. Default to what users respond to over the owner's taste.
 
 Sources:
 
@@ -634,11 +634,11 @@ Sources:
 
 ### Try contact form fixes first
 
-One speaker asserts these changes bring a big lift and reports, without figures, seeing the same mistakes constantly.
+Try small form changes first, such as a label for each field apart from its placeholder, or fields that appear after the visitor starts. One speaker asserts that changes like these bring a big lift and reports, without figures, seeing the same mistakes constantly.
 
 Sources:
 
-- ThrillX, "INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks": [08:37](https://youtu.be/Wa5ZFlxB0pc?t=517)
+- ThrillX, "INSTANTLY 4X Your Website Leads and SAAS Sign-Ups With These Simple Contact Form Hacks": [06:44](https://youtu.be/Wa5ZFlxB0pc?t=404), [07:50](https://youtu.be/Wa5ZFlxB0pc?t=470), [08:37](https://youtu.be/Wa5ZFlxB0pc?t=517)
 
 ## B2B services and lead-gen
 
@@ -685,7 +685,7 @@ Sources:
 
 ### Choose the testing tool by site type
 
-One speaker uses a general split-test platform for non-store sites and an e-commerce specific one for Shopify, and names GoSeller and IntelliGems. Also applies to D2C e-commerce.
+One speaker uses a general split-test platform for non-store sites and an e-commerce specific one for Shopify, naming IntelliGems for the latter. Also applies to D2C e-commerce.
 
 Sources:
 
@@ -731,7 +731,7 @@ Sources:
 
 - ThrillX, "6 Years of Landing Page Advice in 44 Minutes": [09:07](https://youtu.be/P99JF3BhNjs?t=547)
 
-### Try copy-only changes before touching the design
+### Try copy-only changes for quick results
 
 A technical product page went from no leads to four over a weekend, then fourteen the next week, with the design unchanged, one speaker reports.
 
@@ -791,7 +791,7 @@ Sources:
 
 ### Check the purchase funnel steps against rough benchmarks
 
-Map the path from homepage to product page, add to cart, checkout and purchase in analytics, then find the weakest step and focus there. One speaker gives roughly 50 to 70 percent for view product, 12 to 20 percent for add to cart, 40 to 60 percent for begin checkout and 45 to 60 percent for purchase. Another gives similar ranges and treats them as rough.
+Map the path from homepage to product page, add to cart, checkout and purchase in analytics, then find the weakest step and focus there. One speaker gives roughly 50 to 70 percent for view product, 12 to 20 percent for add to cart, 40 to 60 percent for begin checkout and 45 to 60 percent for purchase. Another video gives similar ranges and treats them as rough.
 
 Sources:
 
@@ -849,7 +849,7 @@ Sources:
 
 ### Compare click share with scroll reach and move heavily used items up
 
-An element that draws many clicks but sits where few visitors scroll is in the wrong place. One speaker reports a pet store whose collection links, turned into icons in the first screen, lifted conversion 72 percent and revenue per visitor 83 percent, and then another 15 percent sitewide once reused in the menu. Another reports an 18 percent lift from clickable category thumbnails near the top.
+An element that draws many clicks but sits where few visitors scroll is in the wrong place. One speaker reports a pet store whose collection links, turned into icons in the first screen, lifted conversion 72 percent and revenue per visitor 83 percent, and then another 15 percent sitewide once reused in the menu. Another video reports an 18 percent lift from clickable category thumbnails near the top.
 
 Sources:
 
@@ -862,7 +862,7 @@ Sources:
 
 ### Define your own page regions in the area map and compare their click share
 
-For example, compare two competing menu options, the navigation and a sticky filter.
+Draw your own regions on the area map and compare the clicks each one gets, for instance the navigation against a sticky filter, or two rival menu options.
 
 Sources:
 
@@ -870,7 +870,7 @@ Sources:
 
 ### Remove unused elements beside the add-to-cart button
 
-Check click heatmaps and drop things nobody uses, such as a wish list, quantity box or secondary buy button. Keep one clear button, reassurance and a testimonial. For one client, clearing clutter raised revenue per user about 42 percent, one speaker reports.
+Check click heatmaps and drop things nobody uses, such as a wish list, quantity box or secondary buy button. Keep one clear button, reassurance and a testimonial.
 
 Sources:
 
@@ -896,7 +896,7 @@ Sources:
 
 ### Test picture-based navigation
 
-One speaker says it suits nearly any product type, not only clothing, and reports an image menu beating a text menu in two variants (conversions up about 6.7 percent with images only and about 29 percent with price and reviews added, with revenue per user up about 91 percent in both).
+One speaker says it suits nearly any product type, not only clothing, and reports two reworked menus with product images beating a text menu in one test. Images alone raised conversions about 61.7 percent, images with price and reviews about 29 percent, and revenue per user rose about 91 percent in both. Both menus were also larger, with changed items and a new bestsellers tab.
 
 Sources:
 
@@ -929,7 +929,7 @@ Sources:
 
 ### Host swapped images in the store's own file area
 
-When a test swaps an image, upload the new file to the store's file area and replace every old image link so the variation loads reliably. Also test button size and weight to make the main action stand out.
+When a test swaps an image, upload the new file to the store's file area and replace every old image link so the variation loads reliably.
 
 Sources:
 
@@ -977,12 +977,13 @@ Sources:
 
 ### Run store tests that cover search, finding a product, add to cart and checkout
 
-Remote think-aloud sessions with recorded testers surface usability problems and show what the brand feels like. Start with first impressions and the copy on the first screen, then set tasks and watch how testers move.
+Remote think-aloud sessions with recorded testers surface usability problems and show what the brand feels like. Start with first impressions and the copy on the first screen, then set tasks that cover search, product finding, the cart and checkout, and watch how testers move.
 
 Sources:
 
 - ThrillX, "5 Biggest CRO Mistakes Ecommerce Brands Make (and how to fix them)": [02:00](https://youtu.be/Uhf2Sf4jipw?t=120)
 - ThrillX, "Everything We Knew About CRO Was Wrong | Secrets to Scaling Your eCommerce Brand | ThrillX": [17:51](https://youtu.be/gPX8hzTp1kI?t=1071)
+- ThrillX, "The Only Landing Page Guide You'll Ever Need": [30:50](https://youtu.be/1AAcCET2Hiw?t=1850)
 
 ### Turn each tester remark into a test hypothesis
 
@@ -994,7 +995,7 @@ Sources:
 
 ### Test branding choices that may hurt readability with real users first
 
-Learn how people respond before committing to changes.
+Before you commit to a branding choice that may hurt readability, use a user testing tool to see how real people respond.
 
 Sources:
 
@@ -1010,7 +1011,7 @@ Sources:
 
 ### Combine offer work, design and ongoing testing
 
-One speaker reports a gas-mask store with over 100,000 monthly visits gaining a 174 percent conversion lift and 32 percent higher order value over a few years, and another client doubling conversion rate and revenue through many tests. Continuous testing on key pages added about 2.39 million in projected revenue, per the speaker.
+One speaker reports a gas-mask store with over 100,000 monthly visits gaining a 174 percent conversion lift, 32 percent higher order value and about 2.39 million dollars in projected revenue over a few years of testing. In another video, a client says the conversion rate more than doubled after many tests and that this doubled revenue.
 
 Sources:
 
@@ -1020,7 +1021,7 @@ Sources:
 
 ### Repeat one winning idea in several forms
 
-Speakers report that on a store with price objections, moving price lower and adding trust elements above it gave a 32 percent lift, then 88 percent cumulatively, and elsewhere 80 percent or more. Usage videos above the price gave a 25 percent lift, and moving bundles lower gave roughly 90 percent cumulatively. Find out why a test won, then test the same idea in other forms.
+One speaker reports that on a store with price objections, moving the price lower and adding trust elements above it gave a 32 percent lift, then 88 percent cumulatively. Other videos, on what looks like the same store, report 25 percent from usage videos above the price alone, and put the whole series at 80 to roughly 90 percent. Find out why a test won, then test the same idea in other forms.
 
 Sources:
 
@@ -1056,7 +1057,7 @@ Sources:
 
 ### Test reassurance badges under the add-to-cart button
 
-Returns, guarantee, warranty and shipping badges. One speaker reports about 16 percent more conversions and revenue per visitor on a client store, another about 25 percent more conversions on another page test, and another 30 percent in a store test. Also applies to SaaS and sign-up.
+Returns, guarantee, warranty and shipping badges. One speaker reports about 16 percent more conversions and revenue per visitor on a client store, and 30 percent more conversions in a store test. The same speaker reports about 25 percent from a bundle of trust changes, including reviews, a testimonial, a guarantee and FAQs. Also applies to SaaS and sign-up.
 
 Sources:
 
@@ -1077,20 +1078,12 @@ Sources:
 
 ### Swap dense description text for scannable benefit icons
 
-One speaker reports a 25 percent conversion lift and 16 percent more revenue per visitor on a client page, and another about 33 percent more conversions.
+One speaker reports a 25 percent conversion lift and 16 percent more revenue per visitor on a client page, and in another video about 33 percent more conversions.
 
 Sources:
 
 - ThrillX, "How to Design Ecommerce Product Pages That Actually Convert": [07:08](https://youtu.be/UUlV-DKNfHw?t=428)
 - ThrillX, "The Best CRO Splitests for Ecommerce": [32:44](https://youtu.be/UVLjtOtS8G8?t=1964)
-
-### Test how prices and savings are presented
-
-Add a saving to the single pack and widen the gaps between packs. With the price unchanged, this brought about 11.74 percent more conversions, one speaker reports.
-
-Sources:
-
-- ThrillX, "How to Design Ecommerce Product Pages That Actually Convert": [11:17](https://youtu.be/UUlV-DKNfHw?t=677)
 
 ### Test a long, section-rich product page against a bare one
 
@@ -1114,7 +1107,7 @@ Sources:
 
 ### Test a dedicated page against a quiz funnel when spam leads are a problem
 
-One speaker reports a dedicated page produced no spam leads while the quiz had 19 to 25 percent spam in a typical week, with a somewhat higher cost per result but better close rates per the client.
+One speaker reports that in its first few weeks a dedicated page produced no spam leads while the quiz had 19 to 25 percent spam in a typical week, with a somewhat higher cost per result but better close rates, per the client.
 
 Sources:
 

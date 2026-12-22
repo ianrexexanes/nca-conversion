@@ -40,7 +40,7 @@ Sources:
 
 ### Send paid ad traffic to a dedicated landing page
 
-Ad traffic does better on a focused page than on the general site, and you can tie the spend back to returns. Build the page for that ad's angle, not for the default homepage. One speaker reports that ad results are better this way, and another says a single-offer page usually converts better than a general page.
+Point ad traffic at a focused page rather than the general site, so you can tie the spend back to returns. Build the page for that ad's angle, not for the default homepage. One speaker reports that ad results are better this way, and another says a single-offer page usually converts better than a general page.
 
 Sources:
 
@@ -53,7 +53,7 @@ Sources:
 
 ### Build a separate page for each traffic source, audience and ad
 
-Cold visitors from a social feed are not looking for you, while search and content followers already know the problem. One page for all of them serves none well. Give each major source, segment and ad creative its own page so the ad speaks directly to its viewer.
+Cold visitors from a social feed are not looking for you, while search and content followers already know the problem. Give each major source, segment and ad creative its own page so the ad speaks directly to its viewer.
 
 Sources:
 
@@ -93,7 +93,7 @@ Sources:
 
 ### Spend most early effort on the first screen
 
-Every visitor sees the first screen, and one speaker says about 60 percent never scroll past it. Several speakers suggest putting 80 to 90 percent of early design and testing effort there, and one reports gains above 130 percent from testing that section alone.
+Every visitor sees the first screen, and one speaker says about 60 percent never scroll past it. Several videos suggest putting 80 to 90 percent of early design and testing effort there, and one speaker reports gains above 130 percent from testing that section alone.
 
 Sources:
 
@@ -135,7 +135,7 @@ Sources:
 
 ### Build the first screen from headline, subhead, image, proof and one button
 
-The benefit headline states the outcome, the subhead says how, and the image shows the result. Add proof and a single button worded as a benefit. One speaker reports that combining all of these parts lifted qualified leads by 132 percent for one client, and a speaker warns that skipping several of the principles weakens the combined effect.
+The benefit headline states the outcome, the subhead says how, and the image shows the result. Add proof and a single button worded as a benefit. One speaker reports that combining all of these parts lifted qualified leads by 132 percent for one client.
 
 Sources:
 
@@ -163,7 +163,7 @@ Sources:
 
 ### Treat the basic first-screen setup as the minimum
 
-The standard first-screen parts produce an average page. The source says clearly above-average results need further tactics lower on the page.
+The standard first-screen parts produce an average page. The source says clearly above-average results need further tactics beyond these basics.
 
 Sources:
 
@@ -180,7 +180,7 @@ Sources:
 
 ### Keep one clear call to action in the first screen
 
-Competing choices in the first screen leave visitors unsure what to do. Use one large, prominent button, and remove or play down anything that pulls away from it. Avoid a page that offers several competing actions such as contact, book and email.
+Competing choices in the first screen leave visitors unsure what to do. Use one large, prominent button, and remove or play down anything that pulls away from it.
 
 Sources:
 
@@ -202,7 +202,7 @@ Sources:
 
 ### Repeat the call-to-action button in every section
 
-Repeating the same button lets a visitor act at whatever point the page convinces them. One speaker reports recordings, heatmaps and click-map data showing clicks on mid-page and lower buttons, and another reports a page converting at 7 percent with such buttons. One source recommends a very long page with no button until far down.
+Repeating the same button lets a visitor act at whatever point the page convinces them. Several videos report recordings, heatmaps or click-map data showing clicks on mid-page and lower buttons, and one reports a page converting at 7 percent with such buttons.
 
 Sources:
 
@@ -254,7 +254,7 @@ Sources:
 
 ### Merge first and last name into one full-name field
 
-Each field you remove makes a form easier to start. One speaker expects the merge to lift submissions, and another suggests dropping the company name when the email address already shows it. Keep friction only where it filters lead quality.
+One speaker expects the merge to lift submissions, and another video suggests dropping the company name when the email address already shows it. Keep friction only where it filters lead quality.
 
 Sources:
 
@@ -272,16 +272,6 @@ Side-by-side fields break the reading flow. One speaker reports that single-colu
 Sources:
 
 - ThrillX, "32 Landing Page Tricks To Get More Leads INSTANTLY": [16:18](https://youtu.be/y2BWcqdH7bA?t=978)
-
-### Start the form with one field and reveal the rest after it
-
-Ask for an email first and show the other fields once the visitor starts. It looks easy and keeps people in the flow without sending them to another page. One speaker says people who have begun are more likely to finish.
-
-Sources:
-
-- ThrillX, "The Only Landing Page Guide You'll Ever Need": [48:13](https://youtu.be/1AAcCET2Hiw?t=2893)
-- ThrillX, "The ONE Element That Skyrockets Website Conversions by 80%+": [18:30](https://youtu.be/MHSwAkXyCTg?t=1110)
-- ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [25:45](https://youtu.be/q7CNSVLaKBY?t=1545)
 
 ### Plan the page as sections, columns and elements
 
@@ -309,7 +299,7 @@ Sources:
 
 ### Follow a proven section order and adapt it to the audience
 
-Start from a proven framework rather than designing each block from nothing, but treat it as a plan, not a template to copy. The recurring order is hero, pain point, proof, value sections, differentiators, how it works, more proof, FAQ and a closing recap. One speaker describes it as promise, picture, proof, push, and others report building hundreds of pages in dozens of niches on it.
+Start from a proven framework rather than designing each block from nothing, but treat it as a plan, not a template to copy. The recurring order is hero, pain point, proof, value sections, differentiators, how it works, more proof, FAQ and a closing recap. One speaker builds on four parts in a fixed order: promise, picture, proof, push. Another reports building hundreds of pages in dozens of niches on a reference layout.
 
 Sources:
 
@@ -334,7 +324,7 @@ Sources:
 
 ### Choose the visitor's end result first and carry it through the page
 
-Put the desired end result at the top and make every later section support that one result, including in headlines and imagery. A page that ticks off sections without this focus can open with generic praise instead of proof about the promised result.
+Put the desired end result at the top and make every later section support that one result, including in headlines and imagery. In one example, a hair-loss clinic led with a testimonial that only praised in general and proved nothing about the promised result.
 
 Sources:
 
@@ -343,7 +333,7 @@ Sources:
 
 ### Settle the message before designing the layout
 
-A good-looking layout cannot carry words that do not say what the offer does. Write the messaging first, and use the list of offer parts as the content outline for the whole page.
+A good-looking layout cannot carry words that do not say what the offer does. Write the messaging first, then list the parts that make up your offer and use that list to outline the content of the whole page.
 
 Sources:
 
@@ -382,7 +372,7 @@ Sources:
 
 ### Do not shorten a page just because it is long
 
-The problem is poor structure rather than length. A long page works when each section adds value and moves the visitor closer to acting, and visitors split into non-scrollers, skimmers and full readers, and a long page serves them all. Speakers report that their best-converting pages run to many sections, and that fast-growing companies use several long sections on ad pages.
+The problem is poor structure rather than length. A long page works when each section adds value and moves the visitor closer to acting, and visitors split into non-scrollers, skimmers and full readers, and a long page serves them all. Several videos report that the best-converting pages run to many sections, and one observes that fast-growing companies use several long sections on ad pages.
 
 Sources:
 
@@ -411,7 +401,7 @@ Sources:
 
 ### Set page length by traffic source, awareness and risk
 
-Decide length from the offer, how much trust is needed and how costly the choice is, not from a fixed rule. Searchers who already want the service get a short page, while complex offers need room to explain benefits and pain points. One speaker reports that tests on 400-plus pages show length does not drive results when copy and structure are sound.
+Decide length from the offer, how much trust is needed and how costly the choice is, not from a fixed rule. Searchers who already want the service get a short page. Complex offers need room to explain benefits and pain points. One speaker reports that tests on 400-plus pages show length does not drive results when copy and structure are sound.
 
 Sources:
 
@@ -421,7 +411,7 @@ Sources:
 
 ### Make value sections the body of the page
 
-Plan four to eight value propositions: about half get their own section, and the rest are smaller points spread through the page. Each section has its own headline, supporting text and image or video, and the biggest worries get their own block. Speakers describe this as the second most important part after the first screen, and note that top pages have at least four or five such sections.
+Plan four to eight value propositions: about half get their own section, and the rest are smaller points spread through the page. Each section has its own headline, supporting text and image or video, and the biggest worries get their own block. One video calls this the second most important part after the first screen, and another notes that the leading pages carry four or five of them at minimum.
 
 Sources:
 
@@ -445,7 +435,7 @@ Sources:
 
 ### Add a differentiator section
 
-Either use six short headline-plus-text points, or a comparison table against competitors and the status quo with ticks and crosses. List every differentiator, as long as each section adds something distinct.
+Either use six short headline-plus-text points, or a comparison table against competitors and the status quo.
 
 Sources:
 
@@ -530,7 +520,7 @@ Sources:
 
 ### Finish with an FAQ built from real objections
 
-Use the questions that come up on sales calls, in support tickets and in interviews, including a question about price that also filters out people who cannot afford it. Visitors at the bottom are in decision mode, so use plain drop-downs and put a guarantee or warranty badge beside the answers. For stores, cover both product questions and store-wide ones.
+Use the questions that come up on sales calls, in support tickets and in interviews, including a question about price that also filters out people who cannot afford it. Visitors at the bottom are in decision mode. Use plain drop-downs and add a guarantee or warranty badge. For stores, cover both product questions and store-wide ones.
 
 Sources:
 
@@ -608,7 +598,7 @@ Sources:
 
 ### Rebuild a weak page around benefits and a conversion structure
 
-A trendy page with weak messaging, design and structure can be rebuilt as a conversion-led one. Speakers report lifts after such rebuilds: 187 percent in qualified leads for one client, 80 percent in conversion for an e-commerce client, 146 percent for a lead-gen client, 132 percent in qualified leads for an education client and 108 percent for a thrill-experience client.
+A trendy page with weak messaging, design and structure can be rebuilt as a conversion-led one. Several videos report lifts after a page or its first screen was rebuilt: 187 percent in qualified leads for one client, 80 percent in conversion for an e-commerce client, 146 percent in qualified leads and conversions for a lead-gen client, 132 percent in qualified leads for an education client and 108 percent for a virtual therapy client.
 
 Sources:
 
@@ -616,6 +606,7 @@ Sources:
 - ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [03:07](https://youtu.be/Rl-Tx58lDu0?t=187)
 - ThrillX, "I Studied 1000 Landing Pages, Here's What Works in 2026": [04:25](https://youtu.be/PcwuZJNJny4?t=265)
 - ThrillX, "If I Wanted to Create a Landing Page in 2025, I’d Do This": [05:52](https://youtu.be/-dqF9P2qf_8?t=352)
+- ThrillX, "aesthetic landing page blueprint [for leads + conversions]": [14:11](https://youtu.be/usNJksomiYk?t=851)
 
 ### Work in four areas in order of payoff
 
@@ -627,7 +618,7 @@ Sources:
 
 ### Write the headline as the benefit the visitor gets, not who you are
 
-A headline that names the company, the category or a slogan wastes the most-read line on the page. Lead with the one outcome the visitor wants, so it answers "why should I care". One speaker reports that headline tests alone lifted conversions by 60 to 80 percent, and that single-page rewrites gave 80 and 157 percent lifts.
+A headline that names the company, the category or a slogan wastes the most-read line on the page. Lead with the one outcome the visitor wants, so it answers "why should I care". One speaker reports that headline tests alone lifted conversions by 60 to 80 percent, and that two fully rebuilt pages with benefit headlines gave 80 and 157 percent lifts.
 
 Sources:
 
@@ -685,7 +676,7 @@ Sources:
 
 ### Put a number and a time frame on the result in the headline
 
-A quantified promise is easier to believe and picture than a vague one. One speaker says most of their agency's headline tests were won this way, and another reports big gains from quantifying the headline value. Use only figures you can honestly back.
+A quantified promise is easier to believe and picture than a vague one. One speaker says most of their agency's headline tests were won this way, and another video reports big gains from quantifying the headline value. Use only figures you can honestly back.
 
 Sources:
 
@@ -729,7 +720,7 @@ Sources:
 
 ### Use the subheadline to explain how you deliver the headline promise
 
-The headline hooks and the subheadline answers "how", naming the method, the unique mechanism or the working parts of the offer. Do not restate the headline in other words. Several sources add who you are and what sets you apart here, while one says that matters less than the method.
+The headline hooks and the subheadline answers "how", naming the method, the unique mechanism or the working parts of the offer. Do not restate the headline in other words. Several videos add who you are and what sets you apart here, while another says that saying who you are matters less.
 
 Sources:
 
@@ -752,7 +743,7 @@ Sources:
 
 ### Open the subheadline with the pain, then the solution
 
-Name the frustration the visitor wants to escape, then list how your approach delivers the headline result in a short run of points. A subheadline that only repeats the service name wastes the slot. One speaker says to lead with the pain only when it is strong.
+Name the frustration the visitor wants to escape, then list how your approach delivers the headline result in a short run of points. A subheadline that only repeats the service name wastes the slot.
 
 Sources:
 
@@ -896,17 +887,6 @@ Sources:
 - ThrillX, "The World's Shortest Landing Page Guide You Will Ever Need": [00:31](https://youtu.be/D4Bl1erYxgo?t=31)
 - ThrillX, "Give Me 18 Minutes, I’ll Save You Millions in Landing Page Mistakes": [12:36](https://youtu.be/K_7_9Ym91ns?t=756)
 
-### Name what the visitor already tried and why it failed
-
-Many buyers come from a failed alternative, so explain why the earlier solutions did not work before presenting yours. One speaker reports research showing 85 percent of buyers had bought another course first. Walking through how the service works behind the scenes can also build conviction.
-
-Sources:
-
-- ThrillX, "The Only CRO Video You Will Ever Need": [37:55](https://youtu.be/Fev1MgT8ndM?t=2275)
-- ThrillX, "Watch Me Fix This Business Owner's Landing Page in 19 Minutes": [14:08](https://youtu.be/nl9tqxzNk7E?t=848)
-- ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [01:04](https://youtu.be/Rl-Tx58lDu0?t=64)
-- ThrillX, "The Psychology of $100M Websites": [15:49](https://youtu.be/bqe-Dl2iPaI?t=949)
-
 ### Acknowledge the pain before you pitch
 
 Structure the page like a sales call: show that you understand the visitor's situation and build trust, then present the solution. People care about how you work only once they believe you can fix the problem. This suits problem-aware traffic from social ads that is not searching.
@@ -921,7 +901,7 @@ Sources:
 
 ### Match the length of the pain section to the offer
 
-For a complex offer, write the pain section as a long but scannable sales letter with one or two sentences per paragraph. For a simpler or less visual offer, use a shorter version with icons or images. A lower-priced item needs lighter persuasion than a high-value service. One speaker reports that long storyline sections arrived with better informed visitors who closed after a single call.
+For a complex offer, write the pain section as a long but scannable sales letter with one or two sentences per paragraph. For a simpler offer, use a shorter version, with icons or images if the offer is more visual. A lower-priced item needs lighter persuasion than a B2B service. One speaker reports that with a long storyline section, visitors from ads came in better informed and those clients closed after a single call.
 
 Sources:
 
@@ -954,7 +934,7 @@ Sources:
 
 ### Word the main button as the benefit and say what happens next
 
-A bland label such as submit or free quote makes the click feel like work. Name the result or the gain, keep the button large and easy to spot, and make the next step clear. Softer, low-pressure wording such as seeing how it works beats a blunt buy now, and the button must be understood at a glance.
+Avoid a bland label such as submit or free quote. Name the result or the gain, keep the button large and easy to spot, and make the next step clear. Prefer softer, low-pressure wording such as seeing how it works over a blunt buy now, and make the button easy to understand at a glance.
 
 Sources:
 
@@ -978,7 +958,7 @@ Sources:
 
 ### Mine customer language for the headline
 
-The phrases your audience already uses are the strongest headline material. Take them from forums, reviews, surveys and discovery calls, find the feeling the customer stresses most, and put it in the headline with active verbs. One speaker reports that forum wording cut cost per lead by 29 percent, another that wording mined from reviews lifted webinar sign-ups from 6.3 to 7.11 percent, and another that a survey-based hero rewrite raised conversion by about 64 percent.
+Build the headline from phrases your audience already uses. Take them from forums, reviews, surveys and discovery calls, find the feeling the customer stresses most, and put it in the headline with active verbs. One speaker reports three results: forum wording cut cost per lead by 29 percent, wording mined from reviews lifted webinar sign-ups from 6.3 to 7.11 percent, and a survey-based hero rewrite raised conversion by about 64 percent.
 
 Sources:
 
@@ -1003,7 +983,7 @@ Sources:
 
 ### Choose the headline pattern by how aware the audience is
 
-For a cold audience that does not know the category, state the wanted outcome with a unique claim. For pain-aware readers, comparison shoppers and search-driven visitors, open with the problem you remove.
+For a cold audience that does not know the category, state the wanted outcome with a unique claim. For pain-aware readers and for comparison shoppers who arrive through search, open with the problem you remove.
 
 Sources:
 
@@ -1025,7 +1005,7 @@ Sources:
 
 ### State the promise as a confident fact, not a question
 
-A question the reader answers with yes carries no believability. Show results as observed facts from real clients, with scale and range, and keep the tone certain. One speaker reports an average lift of about 64 percent across hundreds of pages as an example of a fact-based claim.
+In one speaker's view, a question the reader answers with yes carries no believability. Show results as observed facts from real clients, with scale and range, and keep the tone certain. One speaker reports an average lift of about 64 percent across hundreds of pages as an example of a fact-based claim.
 
 Sources:
 
@@ -1185,6 +1165,16 @@ Sources:
 
 - ThrillX, "The Only CRO Video You Will Ever Need": [51:52](https://youtu.be/Fev1MgT8ndM?t=3112)
 
+### Phrase the benefit in the buyer's own terms
+
+Business buyers weigh time or money saved, so state it that way. On a consumer shop page, describe how the product helps day-to-day life, emotionally or functionally.
+
+Sources:
+
+- ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [16:21](https://youtu.be/q7CNSVLaKBY?t=981)
+- ThrillX, "Use Beauty and Brains for Better Website Conversions | Agents of Change Podcast | ThrillX": [02:54](https://youtu.be/qQonDnD5xqs?t=174)
+- ThrillX, "Everything We Knew About CRO Was Wrong | Secrets to Scaling Your eCommerce Brand | ThrillX": [16:06](https://youtu.be/gPX8hzTp1kI?t=966)
+
 ## B2B services and lead-gen
 
 ### Put the lead form in the first screen for visitors who already want the service
@@ -1206,7 +1196,7 @@ Sources:
 
 ### Ask for simple details in a short form before a calendar booking
 
-For paid traffic, booking adds friction before trust exists. A short form is easier, and a dedicated landing page beats a quiz for cold traffic where lead quality matters, because visitors know what they are opting into. Also applies to Bookings and enrolments.
+For paid traffic, booking adds friction before trust exists. A short form is easier. For cold traffic where lead quality matters, one video prefers a dedicated page over a quiz or a brief lead form, because people then understand what they are signing up for and are better qualified. Also applies to Bookings and enrolments.
 
 Sources:
 
@@ -1233,7 +1223,7 @@ Sources:
 
 ### Ask only for the minimum needed to qualify a lead
 
-Keep a field only if it helps qualify the lead. Each extra field is friction that must earn its place.
+Keep a field only if it helps qualify the lead.
 
 Sources:
 
@@ -1241,7 +1231,7 @@ Sources:
 
 ### Keep a slim top bar with a sticky button and a phone number
 
-Reduce the bar to a logo, one button and a clickable phone number, all kept visible while scrolling. Some visitors prefer calling to booking online, and the phone number matters most for service businesses. One speaker says both sticky items worked in nearly every niche. Also applies to Bookings and enrolments.
+Reduce the bar to a logo, one button and a phone number. Make all three clickable and keep them in view while the visitor scrolls. Some visitors prefer calling to booking online, and the phone number matters most for service businesses. One speaker says both sticky items worked in nearly every niche. Also applies to Bookings and enrolments.
 
 Sources:
 
@@ -1296,7 +1286,7 @@ Sources:
 
 ### Use a very long copy-led page when lead quality matters more than volume
 
-One speaker reports that a roughly 3,000-word page with no button until far down made people read first and filtered for serious buyers. The page produced leads at about 66 dollars, converted near 6 percent and returned about six times ad spend in month one, beating shorter pages and a video sales funnel. This runs against the advice to repeat the button in every section.
+One speaker reports that a roughly 3,000-word page with no button until far down made people read first and filtered for serious buyers. The speaker reports that the page produced leads at about 66 dollars, converted near 6 percent and returned about six times ad spend in month one, beating shorter pages and a video sales funnel.
 
 Sources:
 
@@ -1304,7 +1294,7 @@ Sources:
 
 ### Test a different page format as a full-page variant
 
-Try an advertorial story page for a niche, or a short transactional page, as complete variants instead of tweaking one layout.
+Try an advertorial story page for a niche, or a short transactional page, as complete page variants.
 
 Sources:
 
@@ -1317,6 +1307,16 @@ A paid consultation offer is one way to hand over a prepared lead. Also applies 
 Sources:
 
 - Errol Tiozon, "How to effectively collect leads using landing pages": [09:44](https://youtu.be/W-Ml9kfyePM?t=584)
+
+### Start the form with one field and reveal the rest after it
+
+Ask for an email first and show the other fields once the visitor starts. It looks easy and keeps people in the flow without sending them to another page. One speaker says people who have begun are more likely to finish. Also applies to SaaS and sign-up.
+
+Sources:
+
+- ThrillX, "The Only Landing Page Guide You'll Ever Need": [48:13](https://youtu.be/1AAcCET2Hiw?t=2893)
+- ThrillX, "The ONE Element That Skyrockets Website Conversions by 80%+": [18:30](https://youtu.be/MHSwAkXyCTg?t=1110)
+- ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [25:45](https://youtu.be/q7CNSVLaKBY?t=1545)
 
 ### Give the contact block a benefit heading and a reason to submit
 
@@ -1371,7 +1371,7 @@ Sources:
 
 ### Show savings in the form the buyer can judge
 
-One speaker says a dollar figure that feels small to some people is better shown as a percentage, because a figure users cannot place in context weakens the headline. Another speaker reports the opposite for a drinks offer: showing the exact saving in currency instead of a percentage lifted conversions by 25 percent. Test both. Also applies to D2C e-commerce.
+One speaker says a dollar figure that feels small to some people is better shown as a percentage, because a figure users cannot place in context weakens the headline. Another video reports that on a drinks offer, showing the exact saving in currency instead of a percentage lifted conversions by 25 percent. Also applies to D2C e-commerce.
 
 Sources:
 
@@ -1388,22 +1388,23 @@ Sources:
 
 ### Explain the process and the work you take off the buyer
 
-Walk through how the service works behind the scenes, and give each distinct process point its own value block, such as how you hire and how you match. One speaker reports 18 percent conversion on paid search traffic with visitors who were already convinced.
+Walk through how the service works behind the scenes, and give each distinct process point its own value block, such as how you hire and how you match. One speaker reports that a client's paid search traffic converted at 18 percent and that people arrived already sold. Also applies to Bookings and enrolments.
 
 Sources:
 
 - ThrillX, "The Psychology of $100M Websites": [15:49](https://youtu.be/bqe-Dl2iPaI?t=949)
 - ThrillX, "speedrunning a landing page from scratch (i show everything)": [19:28](https://youtu.be/ELhTIZXlgjo?t=1168)
 
-### Phrase the benefit in measurable terms for a business buyer
+### Name what the visitor already tried and why it failed
 
-Business buyers weigh time or money saved, so state it that way. A consumer shop page does better describing how the product helps day-to-day life, emotionally or functionally. A short run of selling points from real client data, such as the traffic of past clients, backs the claim.
+Many buyers come from a failed alternative, so explain why the earlier solutions did not work before presenting yours. One speaker reports research on one client's low-ticket course: 85 percent of its buyers had bought another course first. Walking through how the service works behind the scenes can also build conviction. Also applies to Bookings and enrolments.
 
 Sources:
 
-- ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [16:21](https://youtu.be/q7CNSVLaKBY?t=981)
-- ThrillX, "Use Beauty and Brains for Better Website Conversions | Agents of Change Podcast | ThrillX": [02:54](https://youtu.be/qQonDnD5xqs?t=174)
-- ThrillX, "Everything We Knew About CRO Was Wrong | Secrets to Scaling Your eCommerce Brand | ThrillX": [16:06](https://youtu.be/gPX8hzTp1kI?t=966)
+- ThrillX, "The Only CRO Video You Will Ever Need": [37:55](https://youtu.be/Fev1MgT8ndM?t=2275)
+- ThrillX, "Watch Me Fix This Business Owner's Landing Page in 19 Minutes": [14:08](https://youtu.be/nl9tqxzNk7E?t=848)
+- ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [01:04](https://youtu.be/Rl-Tx58lDu0?t=64)
+- ThrillX, "The Psychology of $100M Websites": [15:49](https://youtu.be/bqe-Dl2iPaI?t=949)
 
 ## D2C e-commerce
 
@@ -1504,7 +1505,7 @@ Sources:
 
 ### Give clear details about returns, refunds and the guarantee
 
-Place them near the button, where a shopper decides.
+Put them in the area around the main button.
 
 Sources:
 
@@ -1665,7 +1666,7 @@ Sources:
 
 ### Open with the pain, then the remedy, for a product that fixes a problem
 
-A product that solves a problem sells better when the page names the problem first and follows with the fix, or leads with the feeling the product delivers. Keep the copy light for a store, since a low-priced item needs less persuasion than a service. One speaker reports a hero rewrite built on survey answers raised conversion by about 64 percent.
+For a product that solves a problem, name the problem first and follow with the fix, or lead with the feeling the product delivers. Keep the copy light for a store, since a low-priced item needs less persuasion than a B2B service. One speaker reports a hero rewrite built on survey answers raised conversion by about 64 percent.
 
 Sources:
 
@@ -1704,12 +1705,20 @@ Sources:
 
 ### Back the headline with a measurable promise in the body text
 
-Put a number on the offer where you honestly can, such as results within a fixed number of days after sign-up. Choose one main action for the button and word it as a benefit, such as naming the free allowance in a trial button.
+Put a number on the offer where you honestly can, such as results within a fixed number of days after sign-up.
 
 Sources:
 
 - ThrillX, "How to Create a High Converting Landing Page in 2025": [05:14](https://youtu.be/2bFkI0iTxzE?t=314)
 - ThrillX, "4 Proven Steps to Build a MILLION DOLLAR Landing Page": [05:30](https://youtu.be/KneaEGicMZ4?t=330)
+
+### Lead course pages with the career or income outcome
+
+On a course or certificate page, open with the transformation the buyer wants, such as a career or income result, rather than the format, duration and hours. Also applies to Bookings and enrolments.
+
+Sources:
+
+- ThrillX, "I Studied 1,000 Landing Pages, This Stops Them Making Money": [17:01](https://youtu.be/K_5tY7QJXvE?t=1021)
 
 ## Bookings and enrolments
 
@@ -1736,14 +1745,6 @@ This keeps the visitor from seeing more sections on the way to a form. It runs a
 Sources:
 
 - ThrillX, "speedrunning a landing page from scratch (i show everything)": [89:41](https://youtu.be/ELhTIZXlgjo?t=5381)
-
-### Lead course pages with the career or income outcome
-
-On a course or certificate page, open with the transformation the buyer wants, such as a career or income result, rather than the format, duration and hours. Also applies to SaaS and sign-up.
-
-Sources:
-
-- ThrillX, "I Studied 1,000 Landing Pages, This Stops Them Making Money": [17:01](https://youtu.be/K_5tY7QJXvE?t=1021)
 
 ### Avoid an aggressive promotion visitors cannot fully understand
 

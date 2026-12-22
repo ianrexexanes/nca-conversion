@@ -8,7 +8,7 @@ studied: "2026-12-16"
 
 # Checklist notes: paid-ad landing page
 
-Errol Tiozon's 304+ Comprehensive Shopify Optimization Checklist, paid-ad landing page items, in our own words. Errol Tiozon on YouTube: https://www.youtube.com/c/ErrolTiozon
+Errol Tiozon's [304+ Comprehensive Shopify Optimization Checklist](https://erroltiozon.notion.site/300-cro-checklist), paid-ad landing page items, in our own words. Errol Tiozon on YouTube: https://www.youtube.com/c/ErrolTiozon
 
 | Check (our words) | Section | Impact | Cost | Source |
 | --- | --- | --- | --- | --- |

@@ -10,7 +10,7 @@ Proof, visual design, buyer psychology and testing have their own files: [social
 
 ### Write headlines that carry the benefit on their own
 
-Many visitors read only the headlines, so a reader who sees nothing else should still get the offer and why it matters. Several speakers report that people read about a fifth of a page and scan the rest, and one says a headline-only reader should already be sold. Read the headlines in sequence as a test; if the value is not clear, rewrite them.
+Many visitors read only the headlines, so a reader who sees nothing else should still get the offer and why it matters. Several videos report that people read about a fifth of a page and scan the rest, and one says a headline-only reader should already be sold. Read the headlines in sequence as a test; if the value is not clear, rewrite them.
 
 Sources:
 
@@ -54,7 +54,7 @@ Sources:
 
 ### Lead with the benefit, not the feature
 
-Turn each feature into what it does for the visitor, and keep asking what is in it for them. One speaker suggests asking "so that what?" until you reach the business outcome, and reports that this change on a cold-email client's headline raised conversions and qualified leads by 134% in an A/B test. Example: wireless headphones sold as listening with no tangled cords.
+Turn each feature into what it does for the visitor, and keep asking what is in it for them. One speaker suggests asking "so that what?" until you reach the business outcome, and reports that a cold-email client's headline about booked meetings and closed deals, in place of one about inbox placement, raised conversions and qualified leads by 134% in an A/B test. Example: wireless headphones sold as listening with no tangled cords.
 
 Sources:
 
@@ -88,7 +88,7 @@ Sources:
 
 ### Write short sentences at a fifth to eighth grade reading level
 
-Simple sentences are easy to process. It also helps to avoid vague headlines and generic jargon. Write as if explaining to a friend who knows nothing of your field.
+Avoid vague headlines and generic jargon. Write as if explaining to a friend who knows nothing of your field.
 
 Sources:
 
@@ -118,7 +118,7 @@ Sources:
 
 ### Replace vague claims with concrete figures
 
-Specific numbers make a claim read as objective, and one speaker says they are trusted more. Vague headlines lower trust. Example: "over 50,000 customers" instead of "thousands", or name the exact gain for the visitor.
+One speaker says specific numbers read as objective and are trusted more. Vague headlines lower trust. Example: "over 50,000 customers" instead of "thousands", or name the exact gain for the visitor.
 
 Sources:
 
@@ -152,7 +152,7 @@ Sources:
 
 ### Write the copy and offer first, then design around them
 
-Starting from the words and an outline tends to give a higher-converting page than starting with a visual layout, which is how agencies often do it. Design then serves the message instead of the other way round.
+Starting from the words and an outline tends to give a higher-converting page than starting with a visual layout. Design then serves the message instead of the other way round.
 
 Sources:
 
@@ -180,7 +180,7 @@ Sources:
 
 ### Treat the first screen as the most important section
 
-Every visitor sees it and it sets the first impression. One speaker reports that around 60% of visitors never scroll beyond it, and another says most never get far below it, so put the offer, proof and key information high. Use scroll maps to see how many reach each section.
+Every visitor sees it and it sets the first impression. One speaker reports that around 60% of visitors never scroll beyond it and says in another video that most never get far below it, so put the offer, proof and key information high. Use scroll maps to see how many reach each section.
 
 Sources:
 
@@ -190,7 +190,7 @@ Sources:
 
 ### Move important sections up when few visitors reach them
 
-If a scroll map shows only a minority reach an important section, place it higher. This is a quick win.
+If only a minority of visitors reach an important section, place it higher. This is a quick win.
 
 Sources:
 
@@ -198,7 +198,7 @@ Sources:
 
 ### Plan the sections as a deliberate sequence
 
-Give each section a reason for its place and design instead of copying a competitor's list or dumping information. Give the four or five main items their own sections and weave the smaller ones into other sections or designs.
+Give each section a reason for its place and design instead of copying a competitor's list or dumping information. Give the four or five main value points their own sections and weave the smaller ones into other sections or designs.
 
 Sources:
 
@@ -239,7 +239,7 @@ Sources:
 
 ### Keep the navigation to seven items at most
 
-Aim for four or five pointing at the main pages and group extras into sub-categories. One speaker reports diminishing conversion returns after seven; another suggests removing entries that heatmaps show nobody clicks.
+Aim for four or five pointing at the main pages and group extras into sub-categories. One speaker reports diminishing conversion returns after seven, and another video suggests removing entries that heatmaps show nobody clicks.
 
 Sources:
 
@@ -265,7 +265,7 @@ Sources:
 
 ### Host on a quality WordPress host
 
-Cheap shared plans slow pages, and speed hurts conversion. A smaller plan is fine under 5,000 visitors a month, according to the speaker.
+Cheap shared plans slow pages, and slow speed hurts conversion. A smaller plan is fine under 5,000 visitors a month, according to the speaker.
 
 Sources:
 
@@ -399,7 +399,7 @@ Sources:
 
 ### Avoid early pop-ups and make the cookie notice quick to close
 
-Disruptive pop-ups that appear too early hurt the visit. Let visitors close or accept the cookie notice in under two seconds.
+Let visitors close or accept the cookie notice in under two seconds.
 
 Sources:
 
@@ -423,7 +423,7 @@ Sources:
 
 ### Make returns, privacy and terms reachable in one click from any page
 
-Keep them out of the main menu and in the footer.
+A visitor on any page should need only one click to open each of the three.
 
 Sources:
 
@@ -448,7 +448,7 @@ Sources:
 
 ### Carry benefit-led and emotional headlines through every page
 
-Keep them beyond the homepage. Example: a sleep-supplement brand with benefit headlines and a nightly ritual line.
+Do not stop at the homepage: the other pages need headlines that sell the benefit and the feeling too. Example: a sleep-supplement brand with benefit headlines and a nightly ritual line.
 
 Sources:
 
@@ -456,7 +456,7 @@ Sources:
 
 ### Do not install apps on the strength of a promised uplift
 
-One app claimed a 30% lift, but that number came from another brand in another category. Check fit and test it.
+One speaker reports that an app claiming a 30% lift had taken that number from another brand in another category. Check fit and test it.
 
 Sources:
 

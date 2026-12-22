@@ -79,7 +79,7 @@ Sources:
 
 ### Give a coupon for the next order or one to share with friends
 
-It gives the customer a reason to come back or to bring someone else.
+Make the coupon good for a later order of their own, or one they can hand to friends.
 
 Sources:
 

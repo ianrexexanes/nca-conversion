@@ -10,7 +10,7 @@ Proof, visual design, buyer psychology and testing have their own files: [social
 
 ### Place guarantees and objection answers beside the main button
 
-The moment of action is when doubt peaks, so put the guarantee, return terms, free trial or warranty right under or next to the button. State the other worries buyers have there too: whether a card is needed, shipping cost, privacy compliance. A benefit-led button in the first screen works best with that reassurance beside it.
+Put the guarantee, return terms, free trial or warranty right under or next to the button, to ease doubt at the moment of action. State the other worries buyers have there too: whether a card is needed, shipping cost, privacy compliance. In the first screen, make the button benefit-led and put that reassurance beside it.
 
 Sources:
 
@@ -75,7 +75,7 @@ Sources:
 
 ### Word the main button as a low-pressure step
 
-Visitors spot hard sales prompts, so wording such as seeing how it works or getting instant access can beat a blunt buy now. A button that says what happens on click also works, such as "proceed to secure checkout".
+Visitors spot hard sales prompts, so prefer wording such as seeing how it works or getting instant access over a blunt buy now. You can also word the button so it says what happens on click, such as "proceed to secure checkout".
 
 Sources:
 
@@ -94,7 +94,7 @@ Sources:
 
 ### Phrase the benefit in the buyer's own terms
 
-For a business buyer, use something measurable such as time or money saved. For a consumer, say how the product helps daily life, emotionally or functionally. Lower-priced shop items need lighter persuasion than a B2B service. Also applies to D2C e-commerce.
+For a business buyer, use something measurable such as time or money saved. For a consumer, say how the product helps daily life, emotionally or functionally. Also applies to D2C e-commerce.
 
 Sources:
 
@@ -113,7 +113,7 @@ Sources:
 
 ### State the exact saving in each bundle label
 
-Do the maths for the buyer: put the amount saved in the option headline, not only a falling unit price or a hidden percentage. One speaker reports repeated A/B tests favouring this. Speakers report a 25 percent conversion lift and about 28 to 29 percent more revenue per visitor after one drinks brand moved savings into the headline, and a quarter more conversions in another telling. In one speaker's test, showing the saving in currency instead of a percentage lifted conversions by 25%.
+Do the maths for the buyer: put the amount saved in the option headline, not only a falling unit price or a hidden percentage. One speaker reports repeated A/B tests favouring this, among them a 25 percent conversion lift and about 28 to 29 percent more revenue per visitor after one drinks brand moved savings into the headline and showed them in currency instead of a percentage.
 
 Sources:
 
@@ -129,7 +129,7 @@ Sources:
 
 ### Use a sliding cart drawer instead of reloading the page
 
-A full page reload after add to cart disrupts the shopper. A slide-out drawer confirms the add at once and gives room for upsells, cross-sells and a free-shipping goal, which can raise order value. One speaker thinks the reload hurts conversion and would trial a drawer.
+A full page reload after add to cart disrupts the shopper. A slide-out drawer confirms the add at once and gives room for upsells, cross-sells and a free-shipping goal, which can raise order value. One speaker thinks the reload hurts conversion.
 
 Sources:
 
@@ -143,7 +143,7 @@ Sources:
 
 ### Put guarantee badges and return terms under add to cart
 
-Money-back, returns, warranty and free shipping stated under the button reduce fear, uncertainty and doubt where shoppers tend to drop off. In one speaker's split test, a safety-product store with four badges below the button saw a 30% conversion lift, and another report cites 34% for a client store. Give clear details of the return, refund and guarantee terms too.
+Money-back, returns, warranty and free shipping stated under the button reduce fear, uncertainty and doubt where shoppers tend to drop off. In one speaker's split test, a safety-product store with four badges below the button saw a 30% conversion lift; another video gives 34% for that same store. Give clear details of the return, refund and guarantee terms too.
 
 Sources:
 
@@ -154,7 +154,7 @@ Sources:
 
 ### Replace text walls with short value points and icons
 
-Visitors mostly scan, and big paragraphs get skipped or cause exits. Turn them into a couple of lines plus icons that name each benefit, with plenty of imagery. One speaker reports a 33% conversion lift on a drinks brand and 23% on a product-page version with four icons, and a quarter more conversions on another drinks brand.
+Visitors mostly scan, and big paragraphs get skipped or cause exits. Turn them into a couple of lines plus icons that name each benefit, with plenty of imagery. One speaker reports a 33% conversion lift on a drinks brand and 23% on a product-page version with four icons, and a quarter more conversions for a drinks brand in another video.
 
 Sources:
 
@@ -167,7 +167,7 @@ Sources:
 
 ### Offer bundles and multi-packs and watch order value
 
-Bundles raise perceived value and order size, and a speaker says order value often moves revenue more than conversion rate. Offer them before the cart step, show relevant add-ons near the bundle and put clear quantity discounts near the main button, with badges such as recommended or best value. Track average order value next to conversion rate, since a higher order value makes paid ads profitable at the same traffic.
+Bundles raise perceived value and order size, and a speaker says order value often moves revenue more than conversion rate. Offer them before the cart step, show relevant add-ons near the bundle and put clear quantity discounts near the main button, with badges such as recommended or best value. Track average order value next to conversion rate and push both, as one store did to make its paid ads more profitable.
 
 Sources:
 
@@ -189,7 +189,7 @@ Sources:
 
 ### Make product selection one guided top-to-bottom flow
 
-Colours, variants and bundles should lead step by step toward add to cart. The buy box runs in order: price and savings, benefit icons, selectable options, bundle choices, add to cart, then reassurance right below. A speaker says many A/B tests sit behind this.
+Colours, variants and bundles should lead step by step toward add to cart. The buy box runs in order: price and savings, benefit icons, selectable options, bundle choices, add to cart, then reassurance right below. A speaker says many A/B tests sit behind the advice to make choosing a product a guided flow.
 
 Sources:
 
@@ -339,7 +339,7 @@ Sources:
 
 ### Move the price lower and stack trust above it when price is the objection
 
-When a price objection shows up, put trust elements above the price. One speaker reports a 32 percent lift from moving price down and an 88 percent total lift after adding more trust elements one at a time. The price and button need not sit above the fold if a sticky button keeps the action reachable. One source places return and shipping reassurance before the price.
+When a price objection shows up, put trust elements above the price. One speaker reports a 32 percent lift from moving price down and an 88 percent total lift after adding more trust elements one at a time. The price and button need not sit above the fold if a sticky button keeps the action reachable.
 
 Sources:
 
@@ -483,7 +483,7 @@ Sources:
 
 ### Open with the pain and then the remedy
 
-For products that fix a problem, name the pain first and follow with the remedy, or lead with the feeling the product delivers. Use the same idea in lighter copy than a B2B service needs.
+For products that fix a problem, name the pain first and follow with the remedy, or lead with the feeling the product delivers. Keep the pain and remedy copy lighter than a B2B service needs.
 
 Sources:
 
@@ -509,7 +509,7 @@ Sources:
 
 ### Order the page from images to bundles and price
 
-One order that worked: thumbnails and description, a carousel of customer content, a video section, then bundles and price. For consumer offers, lead with a strong hook and product imagery, plenty of proof and value sections, and a smooth top-to-bottom guide.
+One suggested order is thumbnails and description, a carousel of customer content, a video section, then bundles and price. For consumer offers, lead with a strong hook and product imagery, plenty of proof and value sections, and a smooth top-to-bottom guide.
 
 Sources:
 
@@ -592,7 +592,7 @@ Sources:
 
 ### Test a quick add button on the collection page
 
-Run the path report backwards from the add-to-cart event. If many add-to-carts follow a collection-to-product step, test it.
+Run the path report backwards from the add-to-cart event. If many add-to-carts follow a collection-to-product step, test quick add on the collection page itself.
 
 Sources:
 
@@ -618,7 +618,7 @@ Sources:
 
 ### Improve the product interface along with the marketing site
 
-Bring the company social profile into the same pass so the message stays consistent.
+One software group had the same team improve its websites, the user experience of two products and its LinkedIn company page.
 
 Sources:
 

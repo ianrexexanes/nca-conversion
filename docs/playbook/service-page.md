@@ -20,7 +20,7 @@ Sources:
 
 ### Build the first screen from a fixed set of parts
 
-Use a benefit headline, a subheadline, a button worded as a benefit, reassurance under the button, an image or video that backs the headline, and proof. The same stack worked across very different service pages, such as nutrition counselling, remodelling and game coaching.
+Use a benefit headline, a subheadline, a button worded as a benefit, reassurance under the button, an image or video that backs the headline, and proof. The same stack was used on very different service pages, such as nutrition counselling, remodelling and game coaching.
 
 Sources:
 
@@ -28,7 +28,7 @@ Sources:
 
 ### Put one concrete benefit the visitor wants in the headline
 
-Name the result the visitor dreams of, not who you are or what you do. A company name, slogan or plain description gives them no reason to care, so move that to the subheadline. One speaker reports lifts of up to 80% from headline tests alone.
+Name the result the visitor dreams of, not who you are or what you do. A company name, slogan or plain description gives them no reason to care, so move who you are to the subheadline. One speaker reports lifts of up to 80% from headline tests alone.
 
 Sources:
 
@@ -49,7 +49,7 @@ Sources:
 
 ### Accept a long headline that packs in the benefits
 
-Most visitors read only the headline, so it should carry the benefits. One speaker reports that longer headlines beat short ones in their A/B tests.
+One speaker says most visitors read only the headline, so it should carry the benefits, and reports that longer headlines beat short ones in their A/B tests.
 
 Sources:
 
@@ -98,7 +98,7 @@ Sources:
 
 ### Lead with what the buyer gains, and keep that message down the page
 
-Time saved, money saved or an easier daily life persuade better than a list of features. A workflow tool is better described by hours saved than by its task automation features.
+Talk about time saved, money saved or an easier daily life instead of listing features. A workflow tool is better described by hours saved than by its task automation features.
 
 Sources:
 
@@ -106,7 +106,7 @@ Sources:
 
 ### Shorten the perceived time to result
 
-State in the copy how quickly the buyer can expect the result. Few pages do this properly, so it can set yours apart.
+State in the copy how quickly the buyer can expect the result. Few pages do this properly.
 
 Sources:
 
@@ -128,7 +128,7 @@ Sources:
 
 ### Plan several value sections, more for complex offers
 
-Plan at least three to five benefit sections, and up to eight to ten for complex offers, since this block is the second most important after the first screen. Break dense feature text into separate sections, each led by a benefit headline and backed by a matching image, because few people read dense paragraphs.
+Plan at least three to five benefit sections. For complex offers one video goes up to six to eight, another up to eight to ten. This block is the second most important after the first screen. Break dense feature text into separate sections, each led by a benefit headline and backed by a matching image, because few people read dense paragraphs.
 
 Sources:
 
@@ -168,7 +168,7 @@ Sources:
 
 ### Add a how it works section of three or four steps
 
-A few simple steps make success feel likely and effortless, and more steps raise the perceived effort. Give a believable time frame and make the last step the end benefit.
+Three or four simple steps, five at most, make success feel likely and effortless, and more steps raise the perceived effort. Give a believable time frame and make the last step the end benefit.
 
 Sources:
 
@@ -191,7 +191,7 @@ Sources:
 
 ### Keep the keyword in a small H1 and the benefit in the visible headline
 
-Search engines read the keyword while visitors read the benefit. The page then keeps a conversion-focused headline.
+Put the target search phrase in the H1 as a small line, and set the main benefit as the large visible headline. Search engines read the keyword while visitors read the benefit.
 
 Sources:
 
@@ -209,7 +209,7 @@ Sources:
 
 ### End with a proof section and an FAQ
 
-Build the FAQ from real objections raised on sales calls, in recordings and in support tickets, and show it in plain drop downs. Add warranty or guarantee badges to settle the last doubts, since visitors at the bottom are in decision mode.
+Build the FAQ from real objections raised on sales calls, in recordings and in support tickets, and show it in plain drop downs. Add warranty or guarantee badges to settle the last doubts.
 
 Sources:
 
@@ -233,6 +233,16 @@ Sources:
 
 - Errol Tiozon, "How to effectively collect leads using landing pages": [07:42](https://youtu.be/W-Ml9kfyePM?t=462)
 
+### Write the pain section as problem, agitate, solve
+
+Name the problem, press on it by listing what the visitor already tried and failed at, then offer your solution as the way out, with a reason to act now. One speaker reports this was part of changes that lifted a coaching client's leads by 282%. For long and complex offers, write it as a sales letter with one or two sentences per paragraph.
+
+Sources:
+
+- ThrillX, "I Studied 1000 Landing Pages, Here's What Works in 2026": [06:35](https://youtu.be/PcwuZJNJny4?t=395)
+- ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [01:04](https://youtu.be/Rl-Tx58lDu0?t=64)
+- ThrillX, "The NEW Way Of Landing Pages in 2026": [12:26](https://youtu.be/1gvPLQzrbmM?t=746)
+
 ## B2B services and lead-gen
 
 ### Give each service, location, course and industry its own page
@@ -255,7 +265,7 @@ Sources:
 
 ### Put the lead form in the first screen for search visitors
 
-Search and content visitors are high intent, so keep the core first screen elements but put the form there instead of an image or video. The rest of the page then covers credibility, benefits and easy next steps. A local web design agency page ranking in search is one fit.
+When a search-driven page draws high-intent visitors, the form takes the place of an image or video. For organic search and content traffic, keep the core first screen elements and add a form to them. The rest of the page then covers credibility, benefits and easy next steps. A local web design agency page ranking in search is one fit.
 
 Sources:
 
@@ -277,16 +287,6 @@ One speaker reports that landing page design gets more searches than funnel desi
 Sources:
 
 - Errol Tiozon, "Landing Page Design VS Funnel Design (Tagalog)": [06:07](https://youtu.be/WO98_2xM5Mg?t=367)
-
-### Write the pain section as problem, agitate, solve
-
-Name the problem, press on it by listing what the visitor already tried and failed at, then offer your solution as the way out, with a reason to act now. One speaker reports this was part of changes that lifted a coaching client's leads by 282%. For long and complex offers, write it as a sales letter with one or two sentences per paragraph.
-
-Sources:
-
-- ThrillX, "I Studied 1000 Landing Pages, Here's What Works in 2026": [06:35](https://youtu.be/PcwuZJNJny4?t=395)
-- ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [01:04](https://youtu.be/Rl-Tx58lDu0?t=64)
-- ThrillX, "The NEW Way Of Landing Pages in 2026": [12:26](https://youtu.be/1gvPLQzrbmM?t=746)
 
 ### State the pain and answer it straight after
 
@@ -316,7 +316,7 @@ Sources:
 
 ### Give the how it works section a benefit headline
 
-Head it with a benefit that makes success seem easy, and show numbered steps with benefit led titles. A headline promising the dream lawn in four steps beats a vague analysis first phrase. Also applies to Bookings and enrolments.
+Head it with a benefit that makes success seem easy, and show numbered steps with benefit led titles. One example headline promises the dream lawn in just four steps. Also applies to Bookings and enrolments.
 
 Sources:
 
@@ -325,7 +325,7 @@ Sources:
 
 ### Walk through how the service works behind the scenes
 
-Explain the work and why the visitor's own attempts fail. One speaker reports 18% conversion on paid search traffic with visitors who were already convinced.
+Explain the work and why the visitor's own attempts fail. One speaker reports that a client's paid search traffic converted at 18% and that people arrived already sold.
 
 Sources:
 
@@ -346,14 +346,6 @@ Put all your selling points on a board, write a benefit headline for each, and u
 Sources:
 
 - ThrillX, "The Only Landing Page Guide You'll Ever Need": [57:28](https://youtu.be/1AAcCET2Hiw?t=3448)
-
-### Show the breadth of services in a short plain list
-
-A visitor then sees the business as one place to get everything. An agency might list marketing, events and public relations under one roof.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [00:50](https://youtu.be/nuq024eA5xM?t=50)
 
 ### Spell out money and outcomes where competitors stay vague
 

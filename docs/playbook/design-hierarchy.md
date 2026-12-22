@@ -8,7 +8,7 @@ Rules are grouped by business model. Under each rule, Sources lists the videos i
 
 ### Rank every element by size, weight and colour
 
-Decide what matters most and make it larger, bolder or higher in contrast, then quiet everything else. The eye should travel headline, supporting text, button, and a page where all items look alike gives it no path. Speakers report lifts of 64 percent in conversion rate (and 52 to 72 percent in revenue per visitor) on client pages after fixing competing elements, and 80 and 187 percent for a store and B2B leads after redesigns of this kind.
+Decide what matters most and make it larger, bolder or higher in contrast, then quiet everything else. The eye should travel headline, supporting text, button, and a page where all items look alike gives it no path. Several videos report that one store's conversion rate rose 64 percent and its revenue per visitor 72 percent once the competing elements in its first screen were put in order, and that redesigns of this kind brought 80 percent more conversions for a store and 187 percent more qualified leads for a B2B client.
 
 Sources:
 
@@ -56,7 +56,7 @@ Sources:
 
 ### Set body text in a quieter colour than the headline
 
-A lighter grey under a dark headline separates the two levels. A speaker also suggests setting the headline in the most colourful position and muting the body text, and reports that this raised conversions on many client sites.
+A lighter grey under a dark headline separates the two levels.
 
 Sources:
 
@@ -80,7 +80,7 @@ Sources:
 
 ### Style secondary buttons quieter than the main one
 
-Give the dismiss option, the demo link or other buttons a softer look, so the visitor is guided to the step you want. Keep one clear main button and a quieter second one in the hero, not several that compete.
+Give other buttons and links a softer look than the main one, so the main action stays the obvious choice. Keep one clear main button and a quieter second one in the hero, not several that compete.
 
 Sources:
 
@@ -98,7 +98,7 @@ Sources:
 
 ### Point the eye toward the form or button
 
-Arrows, a person looking at the form, a logo-derived shape or an image angled toward the text all steer the visitor to the action. One speaker reports gains of roughly 40 to 60 percent from directional cues, and another that a founder photo pointing at the button lifted sales 24 percent.
+Arrows, a person looking at the form, a logo-derived shape or an image angled toward the text all steer the visitor to the action. One video reports gains of roughly 40 to 60 percent from directional cues, and another that a founder photo pointing at the button lifted sales 24 percent.
 
 Sources:
 
@@ -119,7 +119,7 @@ Sources:
 
 ### Spend most of your design effort on the first screen
 
-Every visitor sees it, and speakers estimate that about 60 percent never scroll past it, so it carries the page. One suggests putting 80 to 90 percent of design effort there.
+Every visitor sees it, and several videos say that about 60 percent never scroll past it, so it carries the page. One suggests putting 80 to 90 percent of design effort there.
 
 Sources:
 
@@ -182,7 +182,7 @@ Sources:
 
 ### Trim the navigation to what leads toward the main action
 
-Move items unrelated to the main action, such as a blog or contact page, to the footer, and drop a Home link since the logo does that. Fewer choices keep visitors moving.
+Move items unrelated to the main action, such as a blog or contact page, to the footer, and drop a Home link since the logo does that.
 
 Sources:
 
@@ -190,7 +190,7 @@ Sources:
 
 ### Prefer familiar layouts to clever ones
 
-People expect pages to work like others they know (Jacob's Law), so unusual layouts, scattered text, two headlines and oversized logos cost conversions, according to speakers. A plain image beside text is a safe default for value sections in almost any industry.
+People expect pages to work like others they know (Jacob's Law), so unusual layouts, scattered text, two headlines and oversized logos cost conversions, according to several videos. A plain image beside text is a safe default for value sections in almost any industry.
 
 Sources:
 
@@ -201,7 +201,7 @@ Sources:
 
 ### Skip heavy animation, parallax and busy backgrounds
 
-They pull attention from the offer, add confusion and break patterns visitors already know. Use motion only to clarify the message, focus attention, show the result or pull the reader onward. A speaker who tested animation-heavy and very sparse designs across hundreds of builds reports that they lowered buying.
+They pull attention from the offer and add confusion. Use motion only to clarify the message, focus attention, show the result or pull the reader onward.
 
 Sources:
 
@@ -224,7 +224,7 @@ Sources:
 
 ### Make the design look professional and credible
 
-Speakers cite a survey that 38 percent of people disengage from an unattractive layout and a study that 46.1 percent judge credibility from design alone. A strong offer can be spoiled by weak visuals, while good design cannot rescue a poor offer, so fix the offer first.
+One speaker cites a survey that 38 percent of people disengage from an unattractive layout and a study that 46.1 percent judge credibility from design alone. A strong offer can be spoiled by weak visuals, while good design cannot rescue a poor offer, so fix the offer first.
 
 Sources:
 
@@ -266,7 +266,7 @@ Sources:
 
 ### Do not trade design away for small gains in page speed
 
-Treat load speed as a requirement, especially on mobile. Even so, two speakers say only clearly slow pages (around ten seconds) are a real problem, and that a fast page cannot repair a poor experience or content that falls flat.
+Treat load speed as a requirement, especially on mobile. Even so, two videos say only clearly slow pages (around ten seconds) are a real problem, and that a fast page cannot repair a poor experience or content that falls flat.
 
 Sources:
 
@@ -295,7 +295,7 @@ Sources:
 
 ### Space things in steps of eight and keep related items close
 
-Use 8, 16, 24 and 32 as spacing steps, keep a heading near its text, and set the button further away. Keep layouts symmetrical and aligned unless breaking symmetry is deliberate.
+Use 8, 16, 24 and 32 as spacing steps, keep a heading near its text, and set the button further away.
 
 Sources:
 
@@ -363,7 +363,7 @@ Sources:
 
 ### Use images or icons in navigation menus when they fit the brand
 
-Visuals are processed faster than words, so picture-led menu entries help visitors choose. Keep the header call to action sticky so people can act at any scroll position.
+Visuals are processed faster than words, so put images or icons in the menu. Keep the header call to action sticky so people can act at any scroll position.
 
 Sources:
 
@@ -372,7 +372,7 @@ Sources:
 
 ### Show custom graphics that explain the product
 
-Graphics laid over photos, such as a call screen or chat message, and custom illustrations make a stock photo feel unique and the brand more elevated. Produce the graphics and images the page needs yourself, at least at a basic level, since clients expect them.
+Graphics laid over photos, such as a call screen or chat message, picture the service at work and make a stock photo feel unique. Produce the graphics and images the page needs yourself, at least at a basic level, since clients expect them.
 
 Sources:
 
@@ -441,7 +441,7 @@ Sources:
 
 ### Make anything that looks clickable work, and keep widgets off the main button
 
-Elements that collect clicks but are not links frustrate visitors, so make them real links or show the information they expect. A popup landing in the first seconds or a chat widget covering the submit button blocks visitors too. As a rule of thumb, one speaker treats a rage click rate under one to two percent as healthy.
+Turn elements that collect clicks without being links into real links, or show the information visitors expect there. A popup landing in the first seconds or a chat widget covering the submit button blocks visitors too. As a rule of thumb, one speaker treats a rage click rate under one to two percent as healthy.
 
 Sources:
 
@@ -477,11 +477,22 @@ Sources:
 - ThrillX, "How to create a killer landing page (to explode your business)": [06:57](https://youtu.be/Fe32Q1It8X8?t=417)
 - ThrillX, "Watch me build a $1M landing page in 20 minutes": [17:58](https://youtu.be/Yx75GnB86PI?t=1078)
 
+### Trim the mobile hero stack
+
+Keep a short headline on one line, since every wasted line pushes content below the fold. Show as much useful information as you can on phones without overwhelming the reader. One speaker reports a 108 percent lift for a virtual therapy client stuck near 1 percent after its phone page was reworked this way. Show search openly rather than behind an icon.
+
+Sources:
+
+- ThrillX, "Watch Me Double This Pet Brand's Conversion Rate on Shopify": [03:21](https://youtu.be/8tENDVU-5co?t=201)
+- ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [03:22](https://youtu.be/Rl-Tx58lDu0?t=202)
+- ThrillX, "GymShark's Landing Page Sucks... Here's How I'd Fix It": [01:55](https://youtu.be/U_Jr8dQ3y6M?t=115)
+- ThrillX, "aesthetic landing page blueprint [for leads + conversions]": [14:11](https://youtu.be/usNJksomiYk?t=851)
+
 ## B2B services and lead-gen
 
 ### Show your own work or the real product as the hero visual
 
-A platform screenshot, a short animation of the product at work or a carousel of what you produced shows what you sell at a glance, which stock photos of people pointing at text do not. Speakers report conversion lifts of 78 percent and 115 percent after clients swapped a generic image for a grid of their own content, and one test winner on paid traffic. Also applies to SaaS and sign-up.
+A platform screenshot, a short animation of the product at work or a carousel of what you produced shows what you sell at a glance, which stock photos of people pointing at text do not. Several videos report that one influencer-marketing agency's page won an A/B test once it showed its own creator content, with the conversion lift given as 78 percent in two of them and 115 percent in another. Also applies to SaaS and sign-up.
 
 Sources:
 
@@ -542,7 +553,7 @@ Sources:
 
 ### Show the value proposition as a visual breakdown with added context
 
-A table of effort against income, or a comparison with ticks and crosses, makes a scalable or complex offer concrete. Add a short line beside each tick or cross, and use a real image for each step where possible. Also applies to Bookings and enrolments.
+A table of effort against income makes scalability or earning potential concrete. In a comparison of ticks and crosses for a complex offer, add a short line beside each mark, and use a real image for each step where possible. Also applies to Bookings and enrolments.
 
 Sources:
 
@@ -552,7 +563,7 @@ Sources:
 
 ### Make the layout carry comfort and speed cues
 
-Where buyers want comfort, build the headline and image around physical ease. Where they want speed, button wording that names the quick outcome signals it too. Comfort wording also applies to Bookings and enrolments.
+Where buyers want comfort, build the headline and image around physical ease. Where they want speed, button wording that names the quick outcome signals it too. Comfort wording also applies to Bookings and enrolments. Also applies to Bookings and enrolments.
 
 Sources:
 
@@ -567,11 +578,19 @@ Sources:
 
 - ThrillX, "speedrunning a landing page from scratch (i show everything)": [52:55](https://youtu.be/ELhTIZXlgjo?t=3175)
 
+### Mix people photos and finished work in a carousel above the fold
+
+Proof of quality and the emotional pull then sit together. One example is a bathroom and kitchen remodeller whose carousel alternates clients and finished rooms. Also applies to Bookings and enrolments.
+
+Sources:
+
+- ThrillX, "8 Psychological Tricks That Make Any Website Feel Premium": [05:13](https://youtu.be/kBsS5313BmY?t=313)
+
 ## D2C e-commerce
 
 ### Add images or icons next to navigation items
 
-Pictures are faster to process than text and let shoppers picture the product before clicking. Speakers report that menu images lifted conversion by 15 to about 61.7 percent and revenue per visitor by 92 percent in client tests. Carry the thumbnails over to the mobile menu, and use product photos in dropdowns grouped by category.
+Pictures are faster to process than text and let shoppers picture the product before clicking. Several videos report one store's test of a rebuilt menu with product images: about 61 percent more conversions and 92 percent more revenue per visitor. The same speaker reports 15 percent more conversions on a pet store. Carry the thumbnails over to the mobile menu, and use product photos in dropdowns grouped by category.
 
 Sources:
 
@@ -614,7 +633,7 @@ Sources:
 
 ### Make every product image sell the value proposition
 
-Treat each image as if the buyer saw only the pictures. Replace plain angle shots with benefit graphics, usage shots, a short video, a how-to in steps and lifestyle photos. Speakers report conversion lifts of about a third for one drinks brand and 70 to 90 percent across several clients.
+Treat each image as if the buyer saw only the pictures. Replace plain angle shots with benefit graphics, usage shots, a short video, a how-to in steps and lifestyle photos. Several videos report conversion lifts of about a third for one drinks brand and 70 to 90 percent across several clients.
 
 Sources:
 
@@ -677,16 +696,6 @@ Sources:
 - ThrillX, "Shopify CRO Audit | Watch Me Increase Conversions For This Hemp Protein Brand": [01:11](https://youtu.be/KxnBLujnpUE?t=71)
 - ThrillX, "GymShark's Landing Page Sucks... Here's How I'd Fix It": [01:28](https://youtu.be/U_Jr8dQ3y6M?t=88), [04:11](https://youtu.be/U_Jr8dQ3y6M?t=251)
 
-### Trim the mobile hero stack
-
-Keep a short headline on one line, since every wasted line pushes content below the fold, and cut bullets. Show as much useful information as you can on phones without overwhelming the reader. One speaker reports a 108 percent lift for a store stuck near 1 percent. Show search openly rather than behind an icon.
-
-Sources:
-
-- ThrillX, "Watch Me Double This Pet Brand's Conversion Rate on Shopify": [03:21](https://youtu.be/8tENDVU-5co?t=201)
-- ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [03:22](https://youtu.be/Rl-Tx58lDu0?t=202)
-- ThrillX, "GymShark's Landing Page Sucks... Here's How I'd Fix It": [01:55](https://youtu.be/U_Jr8dQ3y6M?t=115)
-
 ### Choose hero and product imagery that carries emotion
 
 Use images that convey the feeling of the benefit, such as happy owners with a pet, a real person smiling with the product, or the target group looking good. Tailor the hero graphic to the buyer's style so it also identifies the product immediately.
@@ -711,7 +720,7 @@ Sources:
 
 ### Make collection cards easier to read and use
 
-Show image thumbnails or extra angles on collection cards for visual goods, and turn a tiny quick-add icon into a labelled button. One speaker reports lifts from about 20 percent up to 60 percent or more. Enlarge titles that pull clicks and remove controls almost nobody uses.
+Show image thumbnails or extra angles on collection cards for visual goods, and turn a tiny quick-add icon into a labelled button. One speaker reports lifts from about 20 percent up to 60 percent or more across stores from the thumbnails and extra angles. Enlarge titles that pull clicks and remove controls almost nobody uses.
 
 Sources:
 
@@ -766,6 +775,32 @@ Sources:
 
 - ThrillX, "The Power of Data-Driven Design | Customers Who Click Podcast - EP 188 | Arsh Sanwarwala, ThrillX": [05:19](https://youtu.be/vQKgPIKgfpU?t=319)
 
+### Show visible progress steps when a search or calculation runs
+
+A speaker describes a study where the slower site that displayed a status bar was rated more trustworthy at the same prices. Also applies to SaaS and sign-up.
+
+Sources:
+
+- ThrillX, "If You Don't Understand Psychology, You Don't Understand Landing Pages": [06:46](https://youtu.be/s_wGr2TYeHU?t=406)
+
+### Create custom graphics that show off the product in a distinctive way
+
+They are hard to copy, and that uniqueness builds trust. Also applies to SaaS and sign-up.
+
+Sources:
+
+- ThrillX, "I studied 1000 landing pages and learned this": [05:14](https://youtu.be/_xo8LLa2JUY?t=314)
+
+### Fill the page with photos of people having the experience
+
+For parents and families, show kids enjoying it so the buyer can picture their own child there. For emotional offers put real people above the fold, since images carry emotion. According to one speaker, a set of changes that included this one took a children's education page from 2.5 to 5 percent conversion on social ads. Also applies to Bookings and enrolments.
+
+Sources:
+
+- ThrillX, "I studied 1000 landing pages and learned this": [04:47](https://youtu.be/_xo8LLa2JUY?t=287)
+- ThrillX, "speedrunning a landing page from scratch (i show everything)": [36:38](https://youtu.be/ELhTIZXlgjo?t=2198)
+- ThrillX, "I Studied 1000 Landing Pages, Here's What Works in 2026": [05:36](https://youtu.be/PcwuZJNJny4?t=336)
+
 ## SaaS and sign-up
 
 ### Make price blocks and plan cards clickable
@@ -792,42 +827,16 @@ Sources:
 
 - ThrillX, "I designed 400 landing pages and here's what I discovered": [16:01](https://youtu.be/GVLnxb6tUsE?t=961)
 
-### Show visible progress steps when a search or calculation runs
-
-A speaker describes a study where the slower site that displayed a status bar was rated more trustworthy at the same prices. Also applies to D2C e-commerce.
-
-Sources:
-
-- ThrillX, "If You Don't Understand Psychology, You Don't Understand Landing Pages": [06:46](https://youtu.be/s_wGr2TYeHU?t=406)
-
-### Create custom graphics that show off the product in a distinctive way
-
-They are hard to copy, and that uniqueness builds trust. Also applies to D2C e-commerce.
-
-Sources:
-
-- ThrillX, "I studied 1000 landing pages and learned this": [05:14](https://youtu.be/_xo8LLa2JUY?t=314)
-
-## Bookings and enrolments
-
-### Fill the page with photos of people having the experience
-
-For parents and families, show kids enjoying it so the buyer can picture their own child there. For emotional offers put real people above the fold, since images carry emotion. According to one speaker, a set of changes that included this one took a children's education page from 2.5 to 5 percent conversion on social ads.
-
-Sources:
-
-- ThrillX, "I studied 1000 landing pages and learned this": [04:47](https://youtu.be/_xo8LLa2JUY?t=287)
-- ThrillX, "speedrunning a landing page from scratch (i show everything)": [36:38](https://youtu.be/ELhTIZXlgjo?t=2198)
-- ThrillX, "I Studied 1000 Landing Pages, Here's What Works in 2026": [05:36](https://youtu.be/PcwuZJNJny4?t=336)
-
 ### Pick a layout metaphor that helps visitors picture their future
 
-A profile-style card for an education offer or a layout that frames concrete numbers such as jobs needed, margins and yearly income makes the promise tangible, more than a vague line with a stock picture.
+A profile-style card can help visitors picture their future with an education offer. Where numbers such as jobs needed, margins and yearly income matter, let the layout frame them rather than use a vague line with a stock picture. Also applies to Bookings and enrolments.
 
 Sources:
 
 - ThrillX, "The NEW Way Of Landing Pages in 2026": [16:57](https://youtu.be/1gvPLQzrbmM?t=1017)
 - ThrillX, "The Psychology of $100M Websites": [06:31](https://youtu.be/bqe-Dl2iPaI?t=391)
+
+## Bookings and enrolments
 
 ### Pair a status headline with proof of the company
 
@@ -836,11 +845,3 @@ For buyers who want to win or belong, pair a headline about joining top people w
 Sources:
 
 - ThrillX, "If You Don't Understand Psychology, You Don't Understand Landing Pages": [03:34](https://youtu.be/s_wGr2TYeHU?t=214)
-
-### Mix people photos and finished work in a carousel above the fold
-
-Proof of quality and the emotional pull then sit together. This applies where the work is visible, such as a remodeller.
-
-Sources:
-
-- ThrillX, "8 Psychological Tricks That Make Any Website Feel Premium": [05:13](https://youtu.be/kBsS5313BmY?t=313)

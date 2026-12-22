@@ -10,7 +10,7 @@ Proof, visual design, buyer psychology and testing have their own files: [social
 
 ### Put proof next to the promise
 
-Place testimonials, logos of partners or places featured, case studies and stats near the claim they back up. Visitors can then tell the offer works. They also keep asking how legitimate the business is, so collect testimonials and face-to-face results.
+Place testimonials, logos of partners or places featured, case studies and stats near the claim they back up. Visitors can then tell the offer works. They also ask how legitimate the business is, so collect testimonials and face-to-face results.
 
 Sources:
 
@@ -19,7 +19,7 @@ Sources:
 
 ### Show the result itself beside the words
 
-Use installed units, before-and-after pictures, or video of people describing the change, in a form that fits the offer. Pair a review, name and source with a picture of the outcome so the visitor can picture it. Across dozens of niches, one speaker saw conversions move by 60 to 80 percent when written results were paired with a picture, and another reports gains of 80 to 100 percent or more from testing visual proof. Add a short readable headline above each video review so people get context without playing it.
+Use installed units, before-and-after pictures, or video of people describing the change, in a form that fits the offer. Pair a review, name and source with a picture of the outcome so the visitor can picture it. Across dozens of niches, one speaker saw conversions move by 60 to 80 percent when written results were paired with a picture, and another video reports gains of 80 to 100 percent or more from testing visual proof. Add a short readable headline above each video review so people get context without playing it.
 
 Sources:
 
@@ -56,54 +56,21 @@ Sources:
 
 - ThrillX, "If I Wanted to Create a Landing Page in 2025, I’d Do This": [02:21](https://youtu.be/-dqF9P2qf_8?t=141)
 
-### Show named client testimonials with measured outcomes
+### Show where a client started and where they ended up
 
-Name the brands and give the measured results, and say plainly where no metrics exist. One speaker reports a 20 to 30 percent conversion gain and about 30 percent more traffic from SEO across five brands, shared by a founder on camera who admitted there were no numbers for the product UX work.
+A before-and-after case study helps prove your method to people who are attached to their own taste.
 
 Sources:
 
-- ThrillX, "ThrillX Reviews - Vendisys Client Success Story": [01:44](https://youtu.be/17IuwsYFPDw?t=104)
+- ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [37:41](https://youtu.be/q7CNSVLaKBY?t=2261)
 
-### Back a results claim with a concrete before-and-after figure
+### Show what you do and how well you do it
 
-Specifics persuade more than praise. Show where a client started and where they ended up, which also suits people who are attached to their own taste. By their own account, one speaker grew from one athlete to about 28 clients after the site went live.
+The founder of a sports agency says that being able to show this on the site has helped the firm win clients, and reports growing from one athlete to about 28.
 
 Sources:
 
 - ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [01:58](https://youtu.be/nuq024eA5xM?t=118)
-- ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [37:41](https://youtu.be/q7CNSVLaKBY?t=2261)
-
-### Use the site as a showcase of past work
-
-Let prospects judge quality themselves from work you have done. One speaker credits this showcase for bringing in new clients.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [02:15](https://youtu.be/nuq024eA5xM?t=135)
-
-### Show a spoken testimonial with name, role and company on screen
-
-In one speaker's view, a named face builds more trust than anonymous text. Place it near the top of the page or in a case study.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [00:18](https://youtu.be/nuq024eA5xM?t=18)
-
-### Let the testimonial speak to your credentials and track record
-
-A quote that names your time in the industry and the results seen answers the question of whether you can be trusted.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [00:06](https://youtu.be/nuq024eA5xM?t=6)
-
-### Mention how fast you handle change requests
-
-Reply quickly to edit requests and lay out the pros and cons of each change, then mention that responsiveness in the page's proof.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [02:31](https://youtu.be/nuq024eA5xM?t=151)
 
 ## Bookings and enrolments
 

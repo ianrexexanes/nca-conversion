@@ -10,7 +10,7 @@ Proof, visual design, buyer psychology and testing have their own files: [social
 
 ### Build the core pages every site needs
 
-A basic site needs a homepage, a page for each offering, an about page and a contact or booking page. A store adds collection, product and support pages. For a lead-gen site, one source adds a page per service, location or course and a page for the conversion action, each designed for desktop and mobile.
+A basic site needs a homepage, a page for each offering, an about page and a contact or booking page. A store needs a homepage, collection, product, about and support pages. For a lead-gen site, one source adds a page per service, location or course and a page for the conversion action, each designed for desktop and mobile.
 
 Sources:
 
@@ -36,7 +36,7 @@ Sources:
 
 ### Lead the about page with a founder or origin story
 
-A relatable story from someone who faced the same problem, or a worse one, and fixed it makes the result feel possible. One source says the about page is among a service site's five most visited pages and often decides higher-ticket purchases, so it should be personal, with mission, proof, founder story, value points and team. A short company story keeps the site clear while reading as a narrative, not a transaction.
+A relatable story from someone who faced the same problem, or a worse one, and fixed it makes the result feel possible. One source says the about page is among a service site's five most visited pages and often decides higher-ticket purchases, so it should be personal, with mission, proof, founder story, value points and team. Tell the company's own story, briefly and plainly, so the site reads as a narrative, not a transaction.
 
 Sources:
 
@@ -54,7 +54,7 @@ Sources:
 
 ### Use a wall of proof where trust is the barrier
 
-When doubt about trust is what stops people, flood the page with images, videos and text from many customers. Volume and variety carry the message.
+When doubt about trust is what stops people, flood the page with images, videos and text from many customers.
 
 Sources:
 
@@ -94,9 +94,9 @@ Sources:
 - ThrillX, "Brutally Honest Advice About Landing Pages in 15 Minutes": [08:14](https://youtu.be/A0WEJao8MoA?t=494)
 - ThrillX, "I studied 1000 landing pages and learned this": [04:30](https://youtu.be/_xo8LLa2JUY?t=270)
 
-### Tell a newcomer who you are, what you offer and why you beat the alternatives
+### Tell a newcomer who you are, what you offer and how you differ
 
-A young company with no track record is judged first on how its site looks and reads. The site has to do the introducing.
+The founder of one sports-marketing startup says a good site was a must for this, so that people could see how the firm stood out from its rivals.
 
 Sources:
 
@@ -129,30 +129,6 @@ Sources:
 
 - ThrillX, "The EXACT System to Turn Website Visitors In To Buyers": [07:36](https://youtu.be/UJ_F0J2a7aI?t=456)
 
-### Show a named spoken testimonial near the top
-
-In one speaker's view, a client on screen with name, role and company builds more trust than anonymous text. Place it high on the page or in a case study.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [00:18](https://youtu.be/nuq024eA5xM?t=18)
-
-### Mention how quickly you handle change requests
-
-Reply fast to edit requests and set out the pros and cons of each change. Then say so in the page's proof, so prospects see how responsive you are.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [02:31](https://youtu.be/nuq024eA5xM?t=151)
-
-### Bring a clear recommended direction when the owner is not a designer
-
-Owners with little design experience need a lead on what the site should do. A laid-out vision gives them something to choose, which just taking their orders does not.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Influence Hunter Client Success Story": [01:09](https://youtu.be/FT8fPLMS05o?t=69)
-
 ## D2C e-commerce
 
 ### Add advisors, endorsements and statistics early
@@ -162,16 +138,6 @@ One speaker's view is that faces and credentials of advisors, expert or celebrit
 Sources:
 
 - ThrillX, "The Psychology of High Converting Landing Pages": [05:24](https://youtu.be/qGJG7nLPd8w?t=324)
-
-## SaaS and sign-up
-
-### Improve the product interface and company profile with the website
-
-The product interface and the company social profile should get the same attention as the marketing site, so the message stays consistent across all of them.
-
-Sources:
-
-- ThrillX, "ThrillX Reviews - Vendisys Client Success Story": [01:54](https://youtu.be/17IuwsYFPDw?t=114)
 
 ## Bookings and enrolments
 

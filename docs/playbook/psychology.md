@@ -27,7 +27,7 @@ Sources:
 
 ### Repeat short reassurances under every call to action on lead and sign-up pages
 
-Put the same few check marks or risk reducers under each button and beside the form, even if it looks repetitive: free trial, quick setup, easy cancel, quick reply time, a guarantee, a success figure. In one speaker's earlier A/B test, check marks beat a version without them. Speakers also report conversion lifts of 62 and 64 percent for clients from a single reassurance line.
+Put the same few check marks or risk reducers under each button and beside the form, even if it looks repetitive: free trial, quick setup, easy cancel, quick reply time, a guarantee, a success figure. In one speaker's earlier A/B test, check marks beat a version without them. Other videos report a conversion lift of 62 percent, or 64 in one of them, for one client from reassurance placed right under its button.
 
 Sources:
 
@@ -82,7 +82,7 @@ Sources:
 
 ### Fix conversion before buying more traffic
 
-Sending visitors to a leaky page only buys lost customers faster. Speakers argue that a page converting more of its existing traffic is worth as much as more traffic, and that it lets you outbid rivals as ad prices rise. In one speaker's account, lifting conversion alone more than doubled a client's revenue and let them spend more on ads.
+Sending visitors to a leaky page only buys lost customers faster. Several videos argue that a page converting more of its existing traffic is worth as much as more traffic, and that it lets you outbid rivals as ad prices rise. In one speaker's account, lifting conversion alone more than doubled a client's revenue and let them spend more on ads.
 
 Sources:
 
@@ -93,7 +93,7 @@ Sources:
 
 ### Keep mental effort low on every page
 
-A confusing layout, too much information or too many choices overload people, and they leave. Speakers argue that the easier a page is to process, the more the brain trusts it, so every layout, copy and functionality choice should make the next step obvious. Hard-to-read pages lose trust even when the claims are true.
+A confusing layout, too much information or too many choices overload people, and they leave. Several videos argue that the easier a page is to process, the more the brain trusts it, so every layout, copy and functionality choice should make the next step obvious. Hard-to-read pages lose trust even when the claims are true.
 
 Sources:
 
@@ -393,7 +393,7 @@ Sources:
 
 ### Weigh lead quality against form length
 
-Judge a form by revenue, not conversion rate. One speaker guesses that stripping a form to one email field raises sign-ups but lowers income, and another says a thin quote form can make an offer look less credible. A little friction filters for people who really want help. Also applies to bookings and enrolments.
+Judge a form by revenue, not conversion rate. One speaker guesses that stripping a form to one email field raises sign-ups but lowers income, and another video says a thin quote form can make an offer look less credible. A little friction filters for people who really want help. Also applies to Bookings and enrolments.
 
 Sources:
 
@@ -417,17 +417,17 @@ Sources:
 
 - ThrillX, "4 Proven Steps to Build a MILLION DOLLAR Landing Page": [08:38](https://youtu.be/KneaEGicMZ4?t=518)
 
-### Use the site as a showcase of past work
+### Show what you do and how well you do it
 
-Let prospects judge quality themselves from examples of what you have done. One agency credits its own showcase site for bringing in new clients.
+The founder of a sports agency says that being able to show this on the site has helped the firm win clients, and reports growing from one athlete to about 28.
 
 Sources:
 
-- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [02:15](https://youtu.be/nuq024eA5xM?t=135)
+- ThrillX, "ThrillX Reviews - Optimal Sports Management - Client Success Story": [01:58](https://youtu.be/nuq024eA5xM?t=118)
 
 ### Treat a higher-converting site as what unlocks inbound growth
 
-A company that relies only on outbound is capped. After conversion work, one speaker reports, an agency gained inbound options and became more profitable.
+The owner of one agency says that relying on outbound alone limited the firm, and reports that conversion work opened up inbound channels and made it more profitable.
 
 Sources:
 
@@ -490,7 +490,7 @@ Sources:
 
 ### Cut the number of choices on the product page
 
-Too many options cause decision paralysis, so merge bundles and remove surplus elements. Session recordings show whether visitors pick the cheapest option or leave when they reach a long list. One speaker reports that cutting a drink brand's bundles from five to three raised conversion by 53 percent and order value by 13.5 percent, and another reports 56 percent and 13.5 percent for what looks like the same case.
+Too many options cause decision paralysis, so merge bundles and remove surplus elements. Session recordings show whether visitors pick the cheapest option or leave when they reach a long list. One speaker reports that cutting a drink brand's bundles from five to three raised conversion by 53 percent and order value by 13.5 percent, and another video reports 56 percent and 13.5 percent for what looks like the same case.
 
 Sources:
 
@@ -528,7 +528,7 @@ Sources:
 
 ### Steer buyers to the middle option by making each step up save the same amount
 
-This and the anchoring change together gave about 12 percent higher conversion and about 5 percent higher order value and revenue per visitor, one speaker reports.
+One speaker says people drift toward the middle of three options because it feels safe and balanced. In that speaker's test the crossed-out prices went up at the same time while the real prices stayed the same, so the result does not show what true savings would do.
 
 Sources:
 
@@ -585,7 +585,7 @@ Sources:
 
 ### Tie a consumer product to status or emotion, then lower risk, time and effort
 
-A premium table can be sold on how guests will react, with delivery and assembly handled for the buyer. B2B buyers need less of this translation.
+A premium table can be sold on how guests will react, with delivery and assembly handled for the buyer. B2B buyers need less of this translation into status or emotion.
 
 Sources:
 
@@ -627,7 +627,7 @@ Sources:
 
 ### Show everything included in one place so the price looks small
 
-List what the buyer gets, such as hours of content, videos and a certificate, so the total value dwarfs the single payment. Also applies to bookings and enrolments.
+List what the buyer gets, such as hours of content, videos and a certificate, so the total value dwarfs the single payment. Also applies to Bookings and enrolments.
 
 Sources:
 
@@ -635,7 +635,7 @@ Sources:
 
 ### Stack bonuses and show each one's value as free with the purchase
 
-Show each bonus with its dollar value crossed out and marked free. Also applies to bookings and enrolments.
+Show each bonus with its dollar value crossed out and marked free. Also applies to Bookings and enrolments.
 
 Sources:
 

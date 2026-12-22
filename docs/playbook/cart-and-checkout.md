@@ -10,7 +10,7 @@ Proof, visual design, buyer psychology and testing have their own files: [social
 
 ### Aim for the least friction in the decision, not the fewest clicks
 
-A step that adds no value to the buying decision is the one to remove. A shorter path does not help if it leaves the buyer less sure.
+A step that adds no value to the buying decision is the one to remove.
 
 Sources:
 
@@ -28,7 +28,7 @@ Sources:
 
 ### Confirm each item added with a slide-in cart drawer, not a page reload
 
-A drawer that slides in confirms the add at once and leaves the shopper where they were. It also gives room for upsells, cross-sells and a shipping threshold. Several speakers say a full reload or a tiny corner pop-up wastes that moment, and one believes the reload hurts conversion. Trialling the drawer against a plain pop-up is one speaker's advice.
+A drawer that slides in confirms the add at once and leaves the shopper where they were. It also gives room for upsells, cross-sells and a shipping threshold. Several videos advise against the full reload, and one speaker believes it hurts conversion. One video says a tiny corner pop-up wastes that moment. Trialling the drawer against a plain pop-up is one speaker's advice.
 
 Sources:
 
@@ -61,7 +61,7 @@ Sources:
 
 ### Show the savings on the whole order near the main button
 
-Seeing the total saved right where the shopper commits supports the decision to pay.
+Show how much is saved on the order as a whole, close to the main button.
 
 Sources:
 
@@ -77,7 +77,7 @@ Sources:
 
 ### Let shoppers change quantities and remove items with ease
 
-Totals should update automatically when a quantity changes. Offering to save an item for later is gentler than deleting it.
+Totals should update automatically when a quantity changes. Also let shoppers keep an item, or the whole cart, for a later visit.
 
 Sources:
 
@@ -85,7 +85,7 @@ Sources:
 
 ### Keep the cart design clear and free of clutter
 
-Each added element competes with the checkout button. Clear spacing and few extras keep the next step obvious.
+Look over the whole cart design and remove clutter.
 
 Sources:
 
@@ -93,7 +93,7 @@ Sources:
 
 ### Include a secondary continue shopping button on the cart page
 
-It gives shoppers who are not ready to pay a way back, and it stays secondary to the checkout button.
+Keep the continue shopping button less prominent than the checkout button.
 
 Sources:
 
@@ -110,7 +110,7 @@ Sources:
 
 ### Show a progress bar toward free shipping or the next discount
 
-Tell shoppers how much more they need to spend, and set the free-shipping level from your average order value. A bar at the top of the cart makes the next step obvious. One speaker says such a bar lifts order value and cites a range of 18 to 30 percent, depending on the gift. Once the threshold is met, highlight it clearly, for instance in bold green.
+Tell shoppers how much more they need to spend, and set the free-shipping level from your average order value. A bar at the top of the cart makes the next step obvious. One speaker says such a bar lifts order value. The same speaker reports 18 to 30 percent with free-gift tiers above the shipping level, depending on the gift. Once the threshold is met, highlight it clearly, for instance in bold green.
 
 Sources:
 
@@ -120,7 +120,7 @@ Sources:
 
 ### Add a free-gift tier above the free-shipping threshold
 
-A second goal higher up pushes the basket size further. In one speaker's view this is about order size more than conversion rate, and gift tiers are worth testing.
+A second goal higher up pushes the basket size further. In one speaker's view this is about order size more than conversion rate.
 
 Sources:
 
@@ -138,7 +138,7 @@ Sources:
 
 ### Offer bundles before the cart step
 
-One speaker expects, without figures, that bundles and cart features lift conversions and average order value. An example is a store showing bundles ahead of the cart.
+One speaker expects bundles and cart features to lift conversions and average order value. An example is a store showing bundles ahead of the cart.
 
 Sources:
 
@@ -146,7 +146,7 @@ Sources:
 
 ### Track average order value next to conversion rate
 
-A higher order value makes paid ads profitable at the same traffic, according to one speaker. Push both numbers, not only conversion.
+Push both numbers, not only conversion. One store did so to make its paid ads more profitable.
 
 Sources:
 
@@ -154,7 +154,7 @@ Sources:
 
 ### Show alternative payment buttons beneath the main checkout button
 
-Buttons such as PayPal, Amazon Pay or Google Pay let shoppers who prefer them skip the form.
+Examples of such buttons are PayPal, Amazon Pay and Google Pay.
 
 Sources:
 
@@ -170,7 +170,7 @@ Sources:
 
 ### Show estimated taxes and the expected delivery date in the cart
 
-Surprises at the end of checkout put shoppers off, so give them the cost and the date up front.
+Give the tax estimate and the delivery date where shoppers review their items.
 
 Sources:
 
@@ -187,7 +187,7 @@ Sources:
 
 ### Make help easy to reach from the cart and checkout
 
-Live chat, email or a phone number gives a shopper with a question a way to ask it before leaving.
+Offer live chat, email or a phone number.
 
 Sources:
 
@@ -237,7 +237,7 @@ Sources:
 
 ### Give every page and section one job that moves the visitor on
 
-Homepage to product, product to cart and cart to checkout: judge each step by that micro-conversion. The picture one speaker uses is stepping stones across a river.
+Homepage to product, product to cart and cart to checkout: judge each step by that micro-conversion.
 
 Sources:
 
@@ -253,15 +253,15 @@ Sources:
 
 ### Customise the checkout where the platform allows it
 
-One speaker cites Shopify Plus and criticises large brands that leave the default checkout untouched.
+One speaker cites Shopify Plus as a plan that allows this. A simple change is to add trust badges under the final pay button.
 
 Sources:
 
-- ThrillX, "GymShark's Landing Page Sucks... Here's How I'd Fix It": [17:26](https://youtu.be/U_Jr8dQ3y6M?t=1046)
+- ThrillX, "GymShark's Landing Page Sucks... Here's How I'd Fix It": [17:26](https://youtu.be/U_Jr8dQ3y6M?t=1046), [17:37](https://youtu.be/U_Jr8dQ3y6M?t=1057)
 
 ### Suspect surprise costs when shoppers leave at the last step
 
-A standard Shopify checkout leaves little to redesign, and shoppers already know how it works. A weak purchase step is mostly down to unexpected shipping or other extra costs, one speaker argues.
+A standard Shopify checkout leaves little to redesign. A weak purchase step is mostly down to unexpected shipping or other extra costs, one speaker argues.
 
 Sources:
 
@@ -318,7 +318,7 @@ Sources:
 
 ### Keep the form layout simple, ideally one column
 
-A single column is easier to scan and complete.
+Strip the form back as far as it will go, with one column where you can.
 
 Sources:
 
@@ -334,7 +334,7 @@ Sources:
 
 ### Show a clear order summary right before the shopper commits
 
-A last look at what they are buying and paying prevents second thoughts.
+Make the order summary easy to read and place it just before the buy button.
 
 Sources:
 
@@ -366,7 +366,7 @@ Sources:
 
 ### Make required fields easy to tell from optional ones and keep labels visible
 
-Floating labels keep the field name in view while the shopper types, and example text such as a sample email address lowers the mental effort. A one-click clear icon (an X on the right) helps when a field needs redoing.
+Floating labels keep the field name in view while the shopper types, and example text such as a sample email address lowers the mental effort. Give each input a clear icon, an X on its right side, that empties it in one click.
 
 Sources:
 
@@ -398,7 +398,7 @@ Sources:
 
 ### Say beside the phone field that it is only used for delivery updates
 
-A stated purpose makes shoppers more willing to share a number.
+Put the delivery note right next to the phone number field.
 
 Sources:
 

@@ -15,6 +15,7 @@ Read the page's row in the brief's `## Business model and buying path`. When the
 with a layout file below, take the sections and their order from that file's entry for the page type:
 
 - `B2B services and lead-gen`: [page-types-b2b-services.md](page-types-b2b-services.md)
+- `D2C e-commerce`: [page-types-ecommerce.md](page-types-ecommerce.md)
 
 A page with no row, a `pending` model, a model with no file here or a page type its file has no entry for uses
 the entries below.
@@ -121,11 +122,9 @@ two of them, chosen by the visitor's awareness (see `page-architecture.md`, Skel
 - **Lead-generation page, form hero.** For warm, solution-aware visitors. The form sits in the hero
   beside the promise. Proof comes before pain, and the page runs the long-form order, every repeat of
   the button leading back to that form.
-- **The e-commerce homepage.** Described, not scored. It sends shoppers to the categories and the best
-  sellers they came for, carries the promise and the proof of delivery and returns, and routes each
-  shopper on to a product page.
-- **The e-commerce product page.** Described, not scored. It shows one product with its images, benefits,
-  price, reviews, delivery and returns, and asks for one action: add it to the basket.
-
-"Not scored" means no rule or check in this plugin scores a page against the two e-commerce
-descriptions. They are here so a build can start from a stated shape.
+- **The e-commerce homepage.** It sends shoppers to the categories and the best sellers they came for, carries
+  the promise and the proof of delivery and returns, and routes each shopper on to a product page. Its sections
+  are in [page-types-ecommerce.md](page-types-ecommerce.md).
+- **The e-commerce product page.** It shows one product with its images, benefits, price, reviews, delivery and
+  returns, and asks for one action: add it to the basket. Its sections are in
+  [page-types-ecommerce.md](page-types-ecommerce.md).

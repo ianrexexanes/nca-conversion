@@ -1224,7 +1224,7 @@ class PageRulesTests(unittest.TestCase):
     def test_four_skeletons_in_words(self):
         s = flat(page_types("The four skeletons"))
         for part in ("image or video hero", "form hero", "e-commerce homepage", "e-commerce product page",
-                     "not scored"):
+                     "page-types-ecommerce.md"):
             self.assertIn(part, s)
 
     def test_design_handoff_says_the_repeat_is_not_an_exit(self):
@@ -3141,6 +3141,40 @@ class B2BLayoutTests(unittest.TestCase):
     def test_skills_do_not_load_the_playbook(self):
         for path in sorted((ROOT / "skills").glob("*/SKILL.md")):
             self.assertNotIn("docs/playbook", path.read_text(encoding="utf-8"), path.parent.name)
+
+
+class EcommerceLayoutTests(unittest.TestCase):
+    """The e-commerce layout file and the two skeletons that route to it; B2BLayoutTests guards what every layout shares."""
+
+    LAYOUT = BUILD_REFERENCES / "page-types-ecommerce.md"
+
+    def entry(self, name):
+        return flat(md_section(self.LAYOUT, "## " + name))
+
+    def test_entries_have_every_part(self):
+        assert_layout_entries(self, self.LAYOUT, (
+            "Store homepage", "Collection page", "Product page", "Cart", "Checkout", "Thank-you and post-purchase",
+            "About", "Contact", "Ad-to-landing-page match"))
+
+    def test_the_match_entry_covers_the_paid_ad_landing_page(self):
+        self.assertIn("paid-ad landing page", self.entry("Ad-to-landing-page match"))
+
+    def test_checkout_says_where_the_platform_locks_the_page(self):
+        self.assertIn("platform locks", self.entry("Checkout"))
+
+    def test_deck_pages_have_a_role(self):
+        s = flat(self.LAYOUT.read_text(encoding="utf-8"))
+        self.assertIn("`page.role` is `homepage` for the store homepage, `landing` for the paid-ad landing page, "
+                      "`service` for the product page, About and Contact", s)
+
+    def test_both_skeletons_link_the_layout(self):
+        bullets = page_types("The four skeletons").split("\n- ")
+        for name in ("**The e-commerce homepage.**", "**The e-commerce product page.**"):
+            bullet = next(b for b in bullets if name in b)
+            self.assertIn("](page-types-ecommerce.md)", bullet)
+
+    def test_index_calls_no_shape_not_scored(self):
+        self.assertNotIn("not scored", flat(PAGE_TYPES.read_text(encoding="utf-8")).lower())
 
 
 if __name__ == "__main__":

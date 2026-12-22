@@ -1,15 +1,19 @@
 """Fail when published text shares a run of 8 or more words with a private source.
 
-The maintainer keeps video transcripts, saved answers and a paid checklist in a private
-folder. Text in this repository has to be in our own words, so this check compares each
-published file with those sources and reports every place where 8 or more consecutive
-words (case and punctuation ignored) are the same.
+The maintainer keeps video transcripts, saved answers and a checklist in a private folder.
+Text in this repository has to be in our own words, so this check compares each published
+file with those sources and reports every place where 8 or more consecutive words (case and
+punctuation ignored) are the same.
 
     python3 scripts/check_overlap.py --sources <dir> [--sources <dir> ...] --checklist <dir> <files or dirs...>
 
 Named terms listed in overlap_terms.txt (next to this script) are not counted: a shared run that
 lies wholly inside one occurrence of a listed term is skipped. A run that reaches past the term is
 still a hit.
+
+Video titles are not counted where they are quoted as titles: in a note's front matter, in a table
+column headed Title, and in a source line (the channel, the title in quotes, a timestamp link) when
+docs/playbook/sources.md lists that exact title.
 
 Exit 0 when clean, 1 when there are hits, 2 on a usage error (a missing folder, nothing to read).
 """
@@ -22,6 +26,7 @@ from pathlib import Path
 
 RUN = 8
 TERMS_FILE = Path(__file__).resolve().parent / "overlap_terms.txt"
+TITLES_FILE = Path(__file__).resolve().parent.parent / "docs" / "playbook" / "sources.md"
 SOURCE_SUFFIXES = {".vtt", ".txt", ".md"}
 CHECKLIST_SUFFIXES = {".md", ".csv"}
 PUBLISHED_SUFFIXES = {".md", ".yml", ".json", ".cff", ".html"}
@@ -32,6 +37,7 @@ URL = re.compile(r"(?:https?://|www\.)\S+", re.IGNORECASE)
 CUE_TAG = re.compile(r"<[^>]*>")
 UNESCAPED_PIPE = re.compile(r"(?<!\\)\|")
 SEPARATOR_CELL = re.compile(r"\s*:?-+:?\s*")
+CITED_TITLE = re.compile(r'- [^"]*, "(?P<title>.+)": \[\d+:\d\d\]\(')
 
 
 class UsageError(Exception):
@@ -149,8 +155,8 @@ def _blank_front_matter(lines: list[str]) -> None:
                 return
 
 
-def _blank_title_cells(lines: list[str]) -> None:
-    """Empty the cells under a table column headed Title, where video titles are quoted as titles."""
+def _title_cells(lines: list[str]):
+    """(line index, cells, column) of each table row under a header with a column named Title."""
     title_column = None
     for i, line in enumerate(lines):
         cells = _row_cells(line)
@@ -161,16 +167,39 @@ def _blank_title_cells(lines: list[str]) -> None:
         if following is not None and _is_separator(following) and not _is_separator(cells):
             names = [re.sub(r"[*_`\s]", "", cell).lower() for cell in cells]
             title_column = names.index("title") if "title" in names else None
-        elif title_column is not None and title_column < len(cells):
-            cells[title_column] = ""
-            lines[i] = "|" + "|".join(cells) + "|"
+        elif title_column is not None and title_column < len(cells) and not _is_separator(cells):
+            yield i, cells, title_column
 
 
-def _published_text(path: Path) -> str:
+def _blank_title_cells(lines: list[str]) -> None:
+    """Empty the cells under a table column headed Title, where video titles are quoted as titles."""
+    for i, cells, column in _title_cells(lines):
+        cells[column] = ""
+        lines[i] = "|" + "|".join(cells) + "|"
+
+
+def load_titles(path: Path) -> set[str]:
+    """Every video title in the Title column of the list of sources; none when the file is missing."""
+    if not path.is_file():
+        return set()
+    lines = path.read_text(encoding="utf-8").splitlines()
+    return {cells[column].strip().replace("\\|", "|") for _, cells, column in _title_cells(lines)}
+
+
+def _blank_cited_titles(lines: list[str], titles) -> None:
+    """Empty the quoted title in a source line, when `titles` holds that exact title."""
+    for i, line in enumerate(lines):
+        cited = CITED_TITLE.match(line)
+        if cited and cited.group("title") in titles:
+            lines[i] = line[:cited.start("title")] + line[cited.end("title"):]
+
+
+def _published_text(path: Path, titles=frozenset()) -> str:
     lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
     if path.suffix.lower() == ".md":
         _blank_front_matter(lines)
         _blank_title_cells(lines)
+        _blank_cited_titles(lines, titles)
     return "\n".join(lines)
 
 
@@ -248,13 +277,14 @@ def main(argv: list[str]) -> int:
     index: dict[str, Path] = {}
     try:
         terms = load_terms(TERMS_FILE)
+        titles = load_titles(TITLES_FILE)
         _index(args.sources, SOURCE_SUFFIXES, "sources", index)
         _index([args.checklist], CHECKLIST_SUFFIXES, "checklist", index)
         published = _published_files(args.targets)
         hits = []
         for path in published:
             try:
-                tokens = _tokens(_published_text(path))
+                tokens = _tokens(_published_text(path, titles))
             except OSError as error:
                 raise UsageError(f"cannot read {path}: {error}") from error
             words = [word for word, _ in tokens]

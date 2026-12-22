@@ -5,6 +5,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_overlap  # noqa: E402
@@ -177,6 +178,40 @@ class ListedTermTests(OverlapTestCase):
         self.assertGreaterEqual(len(terms), 1)
         for term in terms:
             self.assertGreaterEqual(len(term), check_overlap.RUN)
+
+
+class CitedTitleTests(OverlapTestCase):
+    """A playbook source line quotes the video's title in front of its timestamp link."""
+
+    LINK = ": [01:02](https://youtu.be/abcdefghijk?t=62)"
+
+    def cited(self, line, *titles):
+        """Exit code for one source line, with `titles` in the Title column of the list of sources."""
+        rows = "".join(f"| Channel | abcdefghijk | {title} | studied |\n" for title in titles)
+        listed = self.write("sources.md", "# Sources\n\n| Channel | Video id | Title | Status |\n"
+                                          "| --- | --- | --- | --- |\n" + rows)
+        with mock.patch.object(check_overlap, "TITLES_FILE", listed, create=True):
+            return self.gate("Sources:\n\n" + line + "\n", RUN8)[0]
+
+    def test_overlap_skips_a_listed_title_in_a_source_line(self):
+        self.assertEqual(self.cited(f'- Channel, "{RUN8}"' + self.LINK, RUN8), 0)
+
+    def test_overlap_skips_a_listed_title_that_holds_a_pipe(self):
+        title = f"{RUN7} | {WORDS[7]}"
+        self.assertEqual(self.cited(f'- Channel, "{title}"' + self.LINK, title.replace("|", "\\|")), 0)
+
+    def test_overlap_flags_a_title_that_is_not_listed(self):
+        self.assertEqual(self.cited(f'- Channel, "{RUN8}"' + self.LINK, OTHER8), 1)
+
+    def test_overlap_flags_a_listed_title_without_its_timestamp_link(self):
+        self.assertEqual(self.cited(f'- Channel, "{RUN8}" is worth a look', RUN8), 1)
+
+    def test_overlap_reads_the_rest_of_a_source_line(self):
+        self.assertEqual(self.cited(f'- {RUN8}, "{OTHER8}"' + self.LINK, OTHER8), 1)
+
+    def test_a_missing_list_of_sources_exempts_no_title(self):
+        with mock.patch.object(check_overlap, "TITLES_FILE", self.dir / "none.md", create=True):
+            self.assertEqual(self.gate(f'- Channel, "{RUN8}"' + self.LINK + "\n", RUN8)[0], 1)
 
 
 class FolderTests(OverlapTestCase):

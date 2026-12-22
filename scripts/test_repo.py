@@ -1097,6 +1097,10 @@ PLAYBOOKS = BUILD_REFERENCES / "section-playbooks.md"
 PROOF_LIBRARY = BUILD_REFERENCES / "proof-library.md"
 ARCHITECTURE = BUILD_REFERENCES / "page-architecture.md"
 PAGE_TYPES = BUILD_REFERENCES / "page-types.md"
+# the size of page-architecture.md at 0.4.1, frozen: the cap for every page-types-*.md and checks-*.md
+PAGE_ARCHITECTURE_BYTES = 19442
+READER_LINE = "The Sources links are for readers; do not open them during a run."
+LAYOUT_PARTS = ("**Walks in:**", "**Has to walk out:**", "### Sections", "### Buying-path variants", "### Sources")
 SECTION_TO_COMPONENT = ROOT / "skills" / "design-handoff" / "references" / "section-to-component.md"
 ORDER_HEADERS = ("Order", "Deck section", "What the section does", "Playbooks that write it")
 
@@ -3033,6 +3037,94 @@ class OpenSourceFilesTests(unittest.TestCase):
         text = self.text("CODE_OF_CONDUCT.md")
         self.assertIn("[CONTACT: set by the maintainer before release]", text)
         self.assertIn("Contributor Covenant", text)
+
+
+def assert_layout_entries(case, path, names):
+    """Each `## <name>` entry of a per-model layout file holds LAYOUT_PARTS in order, numbered section lines and a source link."""
+    for name in names:
+        entry = md_section(path, "## " + name)
+        with case.subTest(entry=name):
+            case.assertTrue(entry, "no entry")
+            positions = [entry.find(part) for part in LAYOUT_PARTS]
+            case.assertNotIn(-1, positions, "a part is missing")
+            case.assertEqual(positions, sorted(positions), "parts out of order")
+            case.assertRegex(section(entry, "Sections"), r"(?m)^1\. \*\*")
+            case.assertRegex(section(entry, "Sources"), r"\]\([^)]*docs/playbook/")
+
+
+def github_slug(heading):
+    heading = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", heading.strip().lower())
+    return re.sub(r"[^\w\- ]", "", heading).replace(" ", "-")
+
+
+class B2BLayoutTests(unittest.TestCase):
+    """The B2B services layout file, the index that routes to it, and the guards every layout and check file shares."""
+
+    LAYOUT = BUILD_REFERENCES / "page-types-b2b-services.md"
+
+    def test_entries_have_every_part(self):
+        assert_layout_entries(self, self.LAYOUT, ("Homepage", "Service page", "About", "Pricing or packages", "Case study", "Contact"))
+
+    def test_homepage_has_no_guarantee_or_value_stack(self):
+        lines = re.findall(r"(?m)^\d+\. .*$", section(md_section(self.LAYOUT, "## Homepage"), "Sections"))
+        self.assertTrue(lines)
+        for line in lines:
+            head = line.split("). ")[0].lower()
+            self.assertNotIn("guarantee", head)
+            self.assertNotIn("value stack", head)
+
+    def test_layout_file_is_within_the_size_cap(self):
+        self.assertLessEqual(self.LAYOUT.stat().st_size, PAGE_ARCHITECTURE_BYTES)
+
+    def test_index_links_the_layout(self):
+        self.assertIn("](page-types-b2b-services.md)", PAGE_TYPES.read_text(encoding="utf-8"))
+
+    def test_cro_page_step_2_takes_the_model_layout(self):
+        step = next(l for l in read("skills", "cro", "references", "page.md").splitlines() if l.startswith("2. "))
+        self.assertIn("names a business model other than `pending`", step)
+        self.assertIn("For every other page", step)
+        self.assertIn("conversion-page-build/references/page-types-<model>.md", step)
+        self.assertIn('take the order from "The long-form order" in page-architecture.md', step)
+
+    def test_layout_and_check_files_open_with_the_reader_line(self):
+        layouts = sorted((ROOT / "skills").glob("*/references/page-types-*.md"))
+        self.assertTrue(layouts)
+        for path in layouts + sorted((ROOT / "skills").glob("*/references/checks-*.md")):
+            with self.subTest(file=path.name):
+                body = [l for l in path.read_text(encoding="utf-8").splitlines()[1:] if l.strip()]
+                if body[0].startswith("**Beta (0.5.0).**"):
+                    body = body[1:]
+                self.assertEqual(body[0], READER_LINE)
+                self.assertLessEqual(path.stat().st_size, PAGE_ARCHITECTURE_BYTES)
+
+    def test_playbook_links_resolve(self):
+        for path in sorted((ROOT / "skills").rglob("*.md")):
+            for target in re.findall(r"\]\(([^)\s]*docs/playbook/[^)\s]*)\)", path.read_text(encoding="utf-8")):
+                with self.subTest(file=path.name, link=target):
+                    name, _, anchor = target.partition("#")
+                    topic = (path.parent / name).resolve()
+                    self.assertTrue(topic.is_file())
+                    if anchor:
+                        headings = re.findall(r"(?m)^### (.+)$", topic.read_text(encoding="utf-8"))
+                        self.assertIn(anchor, [github_slug(h) for h in headings])
+
+    def test_skills_do_not_link_per_source_notes(self):
+        for path in sorted((ROOT / "skills").rglob("*.md")):
+            for target in re.findall(r"\]\(([^)]*)\)", path.read_text(encoding="utf-8")):
+                self.assertNotIn("docs/playbook/sources/", target, path.name)
+
+    def test_skills_do_not_name_sources(self):
+        names = ("Thrill" + "X", "Thrill" + " X", "Ar" + "sh Sanwar" + "wala", "ar" + "sh-sanwar" + "wala",
+                 "Tio" + "zon", r"\bEr" + r"rol\b")
+        pattern = re.compile("|".join(names), re.I)
+        for path in sorted((ROOT / "skills").rglob("*")):
+            if path.is_file() and "__pycache__" not in path.parts:
+                found = pattern.search(path.read_text(encoding="utf-8", errors="ignore"))
+                self.assertIsNone(found, str(path.relative_to(ROOT)))
+
+    def test_skills_do_not_load_the_playbook(self):
+        for path in sorted((ROOT / "skills").glob("*/SKILL.md")):
+            self.assertNotIn("docs/playbook", path.read_text(encoding="utf-8"), path.parent.name)
 
 
 if __name__ == "__main__":

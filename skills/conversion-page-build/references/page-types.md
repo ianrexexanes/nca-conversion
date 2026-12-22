@@ -9,6 +9,16 @@ The question to ask before applying any of these: **how much conviction does a r
 when they land here, and how much does this specific page have to add?** A page meeting a cold reader
 has to run more of the eleven than a page meeting someone who arrived already halfway convinced.
 
+## Pick the layout by business model
+
+Read the page's row in the brief's `## Business model and buying path`. When the row names a business model
+with a layout file below, take the sections and their order from that file's entry for the page type:
+
+- `B2B services and lead-gen`: [page-types-b2b-services.md](page-types-b2b-services.md)
+
+A page with no row, a `pending` model, a model with no file here or a page type its file has no entry for uses
+the entries below.
+
 ## Sales page (long-form)
 
 **Walks in:** anywhere from cold to warm. **Has to walk out:** convinced enough to act, on this page
@@ -100,6 +110,8 @@ one; name what's actually different about it and adjust the section set from fir
 
 ## The four skeletons
 
+Where the page's row names a business model that has a layout file, `page-types-<model>.md` comes first
+(see "Pick the layout by business model" above).
 Four starting shapes, described in words and never linked to a live page. A lead-generation page has
 two of them, chosen by the visitor's awareness (see `page-architecture.md`, Skeleton by awareness).
 

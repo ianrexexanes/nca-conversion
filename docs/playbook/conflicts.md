@@ -206,7 +206,7 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: One checklist wants related offers, alternative items and comparisons shown on the product page. ([Product page: Offer relevant cross-sells and comparisons](product-page.md#offer-relevant-cross-sells-and-comparisons))
 - The plugin: The page asks for one action and counts any other link as an exit. ([section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "Repeating the action"; [page-types.md](../../skills/conversion-page-build/references/page-types.md), section "The four skeletons")
-- Default: One action stands. This rests on a single checklist with no measured result, and no check scores the shape of a product page. Neither the buying path nor the register bears on it.
+- Default: One action stands. This rests on a single checklist with no measured result, and the e-commerce check set lists a product page without cross-sells as not a problem. Neither the buying path nor the register bears on it.
 - Still open: no
 
 ### Plain low-grade wording against specialist terms

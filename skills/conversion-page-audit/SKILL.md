@@ -54,7 +54,7 @@ When the brief has no row for the page, or a row whose business model and buying
 Otherwise the row adds two things. Neither changes the ten factors, the three page roles or any key of `score.json`.
 
 - **ASK-PATH MISMATCH**, whenever the row's buying path is not `pending`, whatever the business model. When the page's primary ask contradicts the row's buying path, such as a "Book a demo" hero on a `Tender or committee` row, file it under "Fix now", naming the page's primary ask, the row's buying path and, as what to ask for instead, the page goal the brief template's defaults table sets for that path (for `Tender or committee`: a low-commitment item the buyer can take to the committee), never the row's Page goal cell. A tender row that keeps a form-lead goal under its HIGH RISK label is still judged against the path: a call or demo ask is filed, and the finding may cite that label. Temperature sizes the first ask. A cold page that first asks for a smaller step toward the path's goal is not a mismatch; the finding is for an ask the path rules out. It is a finding only and changes no factor score.
-- **Model checks.** Model checks run only when the row names a business model other than `pending`. Load `references/checks-<model>.md`, with `<model>` set to `b2b-services`, `ecommerce`, `saas` or `bookings` for the row's model; until that file exists the audit runs no model checks, with no error and no invented checks. Each result is a finding in one of the four report sections with its Impact/Cost priority. It adjusts no factor score, and a check that bears on a factor is cited in that factor's evidence. A page type outside the three roles is audited as the nearest of the three, and the report names the role used.
+- **Model checks.** Model checks run only when the row names a business model other than `pending`. Load `references/checks-<model>.md`, with `<model>` set to `b2b-services`, `ecommerce`, `saas` or `bookings` for the row's model; until that file exists the audit runs no model checks, with no error and no invented checks. Each result is a finding in one of the four report sections with its Impact/Cost priority. It adjusts no factor score, and a check that bears on a factor is cited in that factor's evidence. A page type outside the three roles is audited as the nearest of the three, and the report names the role used: `landing` for a shop's product page, and `service` for a B2B page that keeps its menu (About, Pricing or packages, Case study, Contact).
 
 ## What each reference file is for
 
@@ -68,6 +68,9 @@ Otherwise the row adds two things. Neither changes the ten factors, the three pa
   page's traffic, before you recommend running it.
 - `references/report-template.md` — the four-section output shape and the rule that keeps it
   honest.
+- `references/checks-b2b-services.md` and `references/checks-ecommerce.md` — the check sets for one
+  business model. Read the first only when the page's row names `B2B services and lead-gen`, the
+  second only when it names `D2C e-commerce`; the other models have no file yet.
 
 ## Where the report goes
 

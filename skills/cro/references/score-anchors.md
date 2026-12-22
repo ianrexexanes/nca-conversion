@@ -30,6 +30,7 @@ What the low, middle and high anchor look like for each of the ten Conversion Sc
 - A role line says what good looks like for that page role (homepage, service page or landing page). It adjusts the standard for the role and never takes points for something the role does not need.
 - Changed in 0.3.0: factors 3, 4 and 6. Compare a 0.2.x score with a later one by reading, not by subtraction.
 - Factor 10 needs `speed_check.py` data, run on the audited page, with its date. Without it factor 10 is `not_checked`: never guess it from how the page looks. When the measures fall in different bands, the lowest band sets the score, and the evidence names the source label and the date.
+- When the page's row in the brief names a business model other than `pending`, read the Homepage lines with that model's layout: a store's categories and best sellers are its main services, and its routes to product pages and a visible contact route stand in for a form. When the row names `D2C e-commerce`, a product page audited as `landing` is not marked down for the store's own menu, search and cart under the Landing page line of "What do I do next?"; a page built as a paid-ad landing page still is. A page with no such row is scored by the lines as they stand.
 
 ## 1. What's in it for me?
 

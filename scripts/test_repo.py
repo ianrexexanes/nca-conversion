@@ -3211,5 +3211,111 @@ class EcommerceLayoutTests(unittest.TestCase):
         self.assertNotIn("not scored", flat(PAGE_TYPES.read_text(encoding="utf-8")).lower())
 
 
+class ModelCheckTests(unittest.TestCase):
+    """The per-model audit check sets, and the procedures that read them only when the page's row names a model."""
+
+    REFS = ROOT / "skills/conversion-page-audit/references"
+    MODELS = {"checks-b2b-services.md": "B2B services and lead-gen", "checks-ecommerce.md": "D2C e-commerce"}
+    HEADER = "| Check | Page type | Priority (Impact/Cost) | Report section | Source |"
+    REPORT_SECTIONS = ("Fix now", "Test, don't guess", "Not a problem", "Could not check")
+
+    def text(self, name):
+        return (self.REFS / name).read_text(encoding="utf-8")
+
+    def rows(self, name):
+        lines = self.text(name).splitlines()
+        rows = []
+        for line in lines[lines.index(self.HEADER) + 2:]:
+            if not line.startswith("|"):
+                break
+            rows.append(split_cells(line))
+        self.assertTrue(rows, name)
+        return rows
+
+    def test_check_sets_have_the_row_shape(self):
+        for name, model in self.MODELS.items():
+            with self.subTest(file=name):
+                lines = self.text(name).splitlines()
+                self.assertEqual(lines[0], "# Checks: " + model)
+                self.assertEqual(lines.count(self.HEADER), 1)
+                for row in self.rows(name):
+                    self.assertEqual(len(row), 5, row)
+                    check, _, priority, _, source = row
+                    self.assertTrue(check.endswith("."), check)
+                    self.assertRegex(priority, r"^[123]/[123]\*?$", check)
+                    self.assertRegex(source, r"^\[[^\]]+\]\(\.\./\.\./\.\./docs/playbook/[a-z-]+\.md#[^)]+\)$", check)
+
+    def test_check_sets_use_the_four_report_sections(self):
+        for name in self.MODELS:
+            for row in self.rows(name):
+                with self.subTest(file=name, check=row[0]):
+                    self.assertIn(row[3], self.REPORT_SECTIONS)
+
+    def test_ecommerce_checks_cover_every_checklist_page(self):
+        types = {row[1] for row in self.rows("checks-ecommerce.md")}
+        self.assertEqual(types, {"General", "Store homepage", "Collection", "Product", "Cart", "Checkout", "Thank-you",
+                                 "Ad-to-landing alignment", "Paid-ad landing page"})
+        top = flat(self.text("checks-ecommerce.md").split(self.HEADER)[0])
+        self.assertIn("Read the General rows and the rows for the page's type", top)
+
+    def test_audit_loads_check_sets_only_with_a_model(self):
+        listed = flat(section(cpa_skill(), "What each reference file is for"))
+        for name, model in self.MODELS.items():
+            with self.subTest(file=name):
+                self.assertTrue((self.REFS / name).is_file())
+                self.assertIn("`references/%s`" % name, listed)
+                self.assertIn("names `%s`" % model, listed)
+        self.assertIn("Model checks run only when the row names a business model other than `pending`", flat(cpa_skill()))
+        self.assertIn("A row that names a business model other than `pending` also loads that model's check set", audit_step(1))
+        self.assertIn("With no check set loaded, no output says anything about model checks", audit_step(8))
+
+    def test_model_checks_are_findings_not_scores(self):
+        bullet = next(l for l in cpa_skill().splitlines() if l.startswith("- **Model checks.**"))
+        for where, s in (("SKILL.md", bullet), ("audit.md", audit_step(8))):
+            with self.subTest(file=where):
+                for part in ("is a finding", "Impact/Cost priority", "adjusts no factor score",
+                             "cited in that factor's evidence"):
+                    self.assertIn(part, s)
+        for name in self.MODELS:
+            with self.subTest(file=name):
+                top = flat(self.text(name).split(self.HEADER)[0])
+                self.assertIn("becomes one finding", top)
+                self.assertIn("changes no factor score", top)
+
+    def test_hero_and_page_read_the_model_layout(self):
+        hero_step = step_of(read("skills", "cro", "references", "hero.md"), 2)
+        for part in ("`## Business model and buying path`", "names a business model other than `pending`",
+                     "conversion-page-build/references/page-types-<model>.md",
+                     "When the model is `pending`, the page has no row", "conversion-page-build/references/page-types.md`"):
+            self.assertIn(part, hero_step)
+        page_text = read("skills", "cro", "references", "page.md")
+        page_step = step_of(page_text, 2)
+        for part in ("names a business model other than `pending`", "page-types-<model>.md", "For every other page",
+                     "as page-types.md says"):
+            self.assertIn(part, page_step)
+        self.assertIn("a homepage's links to its segments or categories go to their own pages", step_of(page_text, 5))
+
+    def test_audit_without_model_matches_0_4_1(self):
+        golden = ROOT / "evals/0.5.0/golden"
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "facts.json"
+            subprocess.run([sys.executable, "-I", "skills/conversion-page-audit/scripts/page_facts.py",
+                            "evals/manual/fixtures/planted.html", "--out", str(out)],
+                           cwd=ROOT, check=True, capture_output=True)
+            self.assertEqual(out.read_bytes(), (golden / "planted.page_facts.json").read_bytes())
+        for name in ("audit-after", "audit-before", "audit-old-a", "audit-old-b", "audit-search"):
+            with self.subTest(sheet=name):
+                run = subprocess.run([sys.executable, "-I", "skills/cro/scripts/score.py",
+                                      "skills/cro/scripts/fixtures/%s/score.json" % name, "--json"],
+                                     cwd=ROOT, check=True, capture_output=True)
+                self.assertEqual(run.stdout, (golden / ("score-%s.json" % name)).read_bytes())
+
+    def test_score_anchors_keep_every_0_4_1_line(self):
+        now = set(read("skills", "cro", "references", "score-anchors.md").splitlines())
+        for line in read("evals/0.5.0/golden/score-anchors-0.4.1.md").splitlines():
+            if line.strip():
+                self.assertIn(line, now)
+
+
 if __name__ == "__main__":
     unittest.main()

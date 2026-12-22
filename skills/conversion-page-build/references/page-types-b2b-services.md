@@ -16,7 +16,8 @@ The order suits warm visitors; for cold ones swap proof and pain ("Skeleton by a
 On every page here:
 
 - **Button.** One main button, in the same words at every repeat, with the doubt reducers beside it. It leads to
-  the page's form, or to the contact page where there is none. Every other route is a text link.
+  where the ask is done: the checkout, sign-up or calendar page, else the page's form, else the contact page.
+  Every other route is a text link.
 - **Header.** The logo, the menu, the button and, where the business takes calls, a phone number to tap that stays
   on screen on a phone. In the deck, `page.role` is `homepage` for the homepage and `service` for every other page,
   because each keeps its menu.
@@ -108,7 +109,7 @@ term buyers search for. Another service gets its own page.
 
 - **`Through a salesperson`**: the hero form asks only what the first call needs. A qualifying question stays only when sales cannot reply without it.
 - **`Tender or committee`**: Proof adds a reference list and certificates, and Scope reads as a sample scope of work. A data sheet or specification downloads without a form; a form is only for something made for this buyer, and asks what is needed to send it.
-- **`Book a date`**: the button and every repeat open the calendar for the audit or visit. On a page fed by paid ads the short form comes first, as the table says.
+- **`Book a date`**: the button and every repeat open the calendar for the audit or visit. On a page fed by paid ads a short form in the hero comes first, as the table says.
 - **`On the spot`**: the fixed package and its price stand beside the button from the hero on; Scope lists what is in it.
 
 ### Sources
@@ -185,7 +186,7 @@ One client per page, with only the names and figures the brief clears. Say so wh
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). As described above.
-2. **Hero** (deck `hero`; playbook Hero; register medium). The client and the result in the headline, with the time it took and a picture of the outcome, with the button.
+2. **Hero** (deck `hero`; playbook Hero; register medium). The client, the result and the time it took in the headline, a picture of the outcome and the button.
 3. **Proof** (deck `proof`; playbook Proof; register high). The client's own words with name, role and firm, and where the figures can be checked.
 4. **Where they started** (deck `pain`; playbook Problem; register low). The situation, the numbers then and what had been tried.
 5. **What was done** (deck `value`, the first blocks; playbook Solution; register low). The work in order, what the client had to do and how long each part took.
@@ -213,7 +214,7 @@ No second offer competes with the form.
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). As described above.
-2. **Hero with the form** (deck `hero`; playbooks Hero and CTA; register high). A heading that says what the reader gains, not "Contact us". One column, visible labels, four fields at most: name, email and the question about their case, phone only where sales needs it. Beside the form, three or four short points on what happens after sending: who reads it, when they reply, what the first talk covers.
+2. **Hero with the form** (deck `hero`; playbooks Hero and CTA; register high). A heading that says what the reader gains, not "Contact us". One column, visible labels, four fields at most: name, email and the question about their case, phone only where sales needs it. Beside the form, as benefit lines, three or four short points on what happens after sending: who reads it, when they reply, what the first talk covers.
 3. **Proof** (deck `proof`; playbook Proof; register high). One client quote or result beside the form.
 4. **How it works** (deck `how`; playbook Mechanism; register medium). The steps after that first reply, up to the start of the work.
 5. **Who answers** (deck `team`; playbook Team; register medium). A named person with a photo, a role and their phone line.

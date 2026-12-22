@@ -3098,6 +3098,7 @@ class B2BLayoutTests(unittest.TestCase):
         self.assertIn("take the sections and their order from the page's entry there", step)
         self.assertIn("proof and pain still ordered by awareness", step)
         self.assertIn("`## Business model and buying path`", step)
+        self.assertIn("name the row you followed: its business model, its buying path and the layout file", step)
         self.assertIn("the variant for the row's buying path", step)
         self.assertIn('take the order from "The long-form order" in page-architecture.md', step)
 

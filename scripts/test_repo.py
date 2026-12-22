@@ -3049,6 +3049,8 @@ def assert_layout_entries(case, path, names):
             case.assertNotIn(-1, positions, "a part is missing")
             case.assertEqual(positions, sorted(positions), "parts out of order")
             case.assertRegex(section(entry, "Sections"), r"(?m)^1\. \*\*")
+            for line in re.findall(r"(?m)^\d+\. .*$", section(entry, "Sections")):
+                case.assertRegex(line, r"register (low|medium|high)\b")
             case.assertRegex(section(entry, "Sources"), r"\]\([^)]*docs/playbook/")
 
 
@@ -3073,6 +3075,15 @@ class B2BLayoutTests(unittest.TestCase):
             self.assertNotIn("guarantee", head)
             self.assertNotIn("value stack", head)
 
+    def test_deck_pages_have_a_role(self):
+        s = flat(self.LAYOUT.read_text(encoding="utf-8"))
+        self.assertIn("`page.role` is `homepage` for the homepage and `service` for every other page", s)
+
+    def test_homepage_sets_no_count_of_value_blocks(self):
+        home = flat(md_section(self.LAYOUT, "## Homepage"))
+        self.assertTrue(home)
+        self.assertNotRegex(home, r"(?i)\b(four|eight|[48])\b[^.]*\bblocks\b")
+
     def test_layout_file_is_within_the_size_cap(self):
         self.assertLessEqual(self.LAYOUT.stat().st_size, PAGE_ARCHITECTURE_BYTES)
 
@@ -3084,6 +3095,10 @@ class B2BLayoutTests(unittest.TestCase):
         self.assertIn("names a business model other than `pending`", step)
         self.assertIn("For every other page", step)
         self.assertIn("conversion-page-build/references/page-types-<model>.md", step)
+        self.assertIn("take the sections and their order from the page's entry there", step)
+        self.assertIn("proof and pain still ordered by awareness", step)
+        self.assertIn("`## Business model and buying path`", step)
+        self.assertIn("the variant for the row's buying path", step)
         self.assertIn('take the order from "The long-form order" in page-architecture.md', step)
 
     def test_layout_and_check_files_open_with_the_reader_line(self):
@@ -3091,10 +3106,11 @@ class B2BLayoutTests(unittest.TestCase):
         self.assertTrue(layouts)
         for path in layouts + sorted((ROOT / "skills").glob("*/references/checks-*.md")):
             with self.subTest(file=path.name):
-                body = [l for l in path.read_text(encoding="utf-8").splitlines()[1:] if l.strip()]
-                if body[0].startswith("**Beta (0.5.0).**"):
-                    body = body[1:]
-                self.assertEqual(body[0], READER_LINE)
+                rest = path.read_text(encoding="utf-8").partition("\n")[2]
+                paragraphs = [flat(p) for p in re.split(r"\n\s*\n", rest) if p.strip()]
+                if paragraphs[0].startswith("**Beta (0.5.0).**"):
+                    paragraphs = paragraphs[1:]
+                self.assertEqual(paragraphs[0], READER_LINE)
                 self.assertLessEqual(path.stat().st_size, PAGE_ARCHITECTURE_BYTES)
 
     def test_playbook_links_resolve(self):
@@ -3114,7 +3130,7 @@ class B2BLayoutTests(unittest.TestCase):
                 self.assertNotIn("docs/playbook/sources/", target, path.name)
 
     def test_skills_do_not_name_sources(self):
-        names = ("Thrill" + "X", "Thrill" + " X", "Ar" + "sh Sanwar" + "wala", "ar" + "sh-sanwar" + "wala",
+        names = ("Thrill" + "X", "Thrill" + " X", r"\bAr" + r"sh\b", "Sanwar" + "wala",
                  "Tio" + "zon", r"\bEr" + r"rol\b")
         pattern = re.compile("|".join(names), re.I)
         for path in sorted((ROOT / "skills").rglob("*")):

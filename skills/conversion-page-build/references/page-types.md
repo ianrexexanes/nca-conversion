@@ -110,7 +110,7 @@ one; name what's actually different about it and adjust the section set from fir
 
 ## The four skeletons
 
-Where the page's row names a business model that has a layout file, `page-types-<model>.md` comes first
+Where the page's row names a business model that has a layout file, the page's entry in `page-types-<model>.md` is used in place of these shapes
 (see "Pick the layout by business model" above).
 Four starting shapes, described in words and never linked to a live page. A lead-generation page has
 two of them, chosen by the visitor's awareness (see `page-architecture.md`, Skeleton by awareness).

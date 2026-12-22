@@ -101,7 +101,7 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: A homepage, above all a shop's, may carry one or two prominent buttons on the first screen, one for each main group of visitors. ([Homepage: Place one or two main calls to action above the fold](homepage.md#place-one-or-two-main-calls-to-action-above-the-fold))
 - The plugin: The page procedure asks for one action with a single destination for every button, while the description of a home page gives each audience segment its own button to its own page. ([page.md](../../skills/cro/references/page.md), section "The /cro page procedure"; [page-types.md](../../skills/conversion-page-build/references/page-types.md), section "Home page")
-- Default: Until this is settled, a homepage has one main button, or two when it serves two distinct groups, each leading to its own page. Every other page keeps one button and one destination. Neither the buying path nor the register says whether two audience buttons count as one action.
+- Default: Until this is settled, a homepage has one main button, or two when it serves two distinct groups, each leading to its own page. Every other page keeps one button and one destination. Neither the buying path nor the register says whether two audience buttons count as one action. The copy deck holds one button, so a page built from it keeps one, and each group's block links to that group's page.
 - Still open: yes
 
 ### No button near the top of a long copy page

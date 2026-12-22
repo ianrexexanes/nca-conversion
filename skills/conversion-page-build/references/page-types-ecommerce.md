@@ -3,26 +3,25 @@
 The Sources links are for readers; do not open them during a run.
 
 Use this file when the page's row in the brief names `D2C e-commerce`. Run the page's entry in order, then apply
-the variant for the row's buying path. Each entry is written for `On the spot`. A page with no entry here uses
-`page-types.md`.
+the variant for the row's buying path. Each entry is written for `On the spot`; a path its variants leave out
+changes only what the button asks for. A page with no entry here uses `page-types.md`.
 
-A section line gives the deck section, the playbook in `section-playbooks.md` and register sensitivity. Lines
-with no deck section are platform templates: plan their content, write no copy deck. The default register is
-`Consumer / lifestyle`; the brief's own register wins. The orders suit warm visitors: where a page has pain and
-proof, cold visitors get pain first.
+A section line gives the deck section, the playbook in `section-playbooks.md` where one fits, and register
+sensitivity. Lines with no deck section are platform templates: plan their content, write no copy deck. The
+default register is `Consumer / lifestyle`; the brief's own register wins.
 
 On every page here:
 
-- **Button.** One main button, the same words at every repeat, with the price beside it where it buys. It
+- **Button.** One main button, the same words at every repeat, with the price beside it on a page that sells. It
   leads to the cart, checkout, booking, sign-up or enquiry page where the ask is done; on the homepage and
   About, to the products. Every other route, express payments aside, is a text link. Badges and review marks
   look like buttons only if they lead somewhere.
 - **Page role.** In the deck, `page.role` is `homepage` for the store homepage, `landing` for the paid-ad
   landing page, `service` for the product page, About and Contact, because those keep their menu.
-- **Closer.** Three to five short bullets, one proof and the button; no new argument.
+- **Closer.** What its line names, three to five short bullets, one proof and the button; no new argument.
 - **Truth.** Stock counts, countdowns and crossed-out prices only when true.
-- **Block count.** The deck check warns outside four to eight value blocks. No page here aims for that
-  range; report the warning, and never pad or drop a block for it.
+- **Block count.** The deck check warns outside four to eight value blocks. The product page and the
+  paid-ad landing page aim for that range; elsewhere report the warning, and never pad or drop a block for it.
 - **Gaps.** What the brief cannot supply is written `[NEEDED: <what>]`, never made up.
 
 ## What the page asks for, by buying path
@@ -44,7 +43,7 @@ On every page here:
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). Logo, cart, an open search field on a large catalogue, a short menu of plainly named categories, and the store-wide offer such as free shipping.
-2. **Hero** (deck `hero`; playbook Hero; register medium). What the store sells and why it is worth it, a real product photo, a rating or customer count, delivery and returns in a few words beside the button. Never a second button: each group gets its route in the category tiles.
+2. **Hero** (deck `hero`; playbook Hero; register medium). What the store sells and why it is worth it, a real product photo, a rating or customer count, delivery and returns in a few words beside the button. Never a second button: groups of shoppers get their own tiles below.
 3. **Customer proof** (deck `proof`; playbook Proof; register high). A compact strip so products stay close: rating with count and platform, customer photos, press with a quote.
 4. **Category routes** (deck `value`, the first blocks; playbook Solution; register low). Picture tiles for the main categories, each tile wholly clickable, most clicked first.
 5. **Best sellers** (deck `value`, the next blocks; playbook Solution; register low). A few products with photo, name, price and rating, each linked to its page. Show returning visitors what they viewed.
@@ -58,13 +57,12 @@ Leave out Problem, Mechanism and Value stack.
 
 ### Buying-path variants
 
-- **`Sign up alone`**, **`Book a date`**, **`Through a salesperson`**, **`Tender or committee`**: the button still leads to products; a section for the waiting list, booking, bulk enquiry or committee item links to its page.
+- **`Sign up alone`**, **`Book a date`**, **`Through a salesperson`**, **`Tender or committee`**: the button still leads to products; one `value` block links to the page for the waiting list, booking, bulk enquiry or committee item.
 
 ### Sources
 
 [on to product pages](../../../docs/playbook/homepage.md#aim-the-homepage-at-getting-visitors-onto-product-pages) ·
-[best sellers high up](../../../docs/playbook/homepage.md#show-best-sellers-and-key-products-under-the-first-screen) ·
-[more than products and reviews](../../../docs/playbook/social-proof.md#add-selling-sections-beyond-a-hero-a-product-row-and-reviews)
+[best sellers high up](../../../docs/playbook/homepage.md#show-best-sellers-and-key-products-under-the-first-screen)
 
 ## Collection page
 
@@ -75,9 +73,9 @@ Products show in the first screen: no large banner.
 
 ### Sections
 
-1. **Header** (playbook Header; register low). Menu with the current category marked, search, cart total and free-shipping gap.
+1. **Header** (playbook Header; register low). Menu with the current category marked, search, cart total and any free-shipping gap.
 2. **Title and controls** (register low). A plain category name and the product count. Sort in the open, best sellers first; on phones, separate from filter. Only filters that fit, combinable, with applied ones removable and no page reload.
-3. **Product grid** (playbook Proof; register high). Uniform cards: photo, name, price with any real old price, rating with count, variants, a true badge. The whole card is a link. Best sellers in the top rows. Sold-out items keep a back-in-stock alert.
+3. **Product grid** (playbook Proof; register high). Uniform cards: photo, name, price with any real old price, rating with count, variants, a true badge. The whole card is a link and shows the page's button, which leads to the product. Best sellers in the top rows. Sold-out items keep a back-in-stock alert.
 4. **Quick add** (playbook CTA; register high). Add to cart from the card where no choice is needed; test it first.
 5. **Category text and questions** (register low). Below the grid or collapsed, never above it.
 
@@ -98,12 +96,13 @@ A return from a product page reopens at the same scroll position.
 **Walks in:** shoppers from a collection, search or advert, often new to the brand.
 **Has to walk out:** this product, in the chosen variant, in the cart.
 
-The buy area is the hero; on a phone its essentials fit the first screen.
+The buy area is the hero; on a phone its essentials fit the first screen. The deck holds its
+words; gallery, options, price and stock come from the store template.
 
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). Menu, search, cart and breadcrumbs (none in a one-product store).
-2. **Buy area** (deck `hero`; playbooks Hero and CTA; register medium). Gallery with zoom, swipe, variant and in-use photos and a short video; a descriptive title, the benefit in a line, rating linking to the reviews; price beside the button with any saving in money, instalments for expensive products only; options that change photo and price at once, a size guide, about three bundles at most; stock and delivery date; returns line under the button; add to cart stays on screen. Adding opens a cart drawer.
+2. **Buy area** (deck `hero`; playbooks Hero and CTA; register medium). Gallery with zoom, swipe, variant and in-use photos and a short video; a descriptive title, the benefit in a line, rating linking to the reviews; beside the button the price with any saving in money, delivery cost and date, any extra charge and stock; instalments for expensive products only; options that change photo and price at once, a size guide, about three bundles at most; returns line and express payments under the button, which stays on screen. Adding opens a cart drawer.
 3. **Reviews and customer photos** (deck `proof`; playbook Proof; register high). Laid open, not in a carousel: name, date, verified tag, photos, mixed ratings left in.
 4. **Benefits** (deck `value`; playbooks Solution and Value stack; register low). Short points with icons, each feature with what it does for the buyer; what is in the box.
 5. **Comparison** (deck `compare`; playbook Compare; register high). Against the usual alternative, on facts a shopper can check.
@@ -116,7 +115,7 @@ Leave out cross-sells and related products; extras are offered in the cart.
 
 ### Buying-path variants
 
-- **`Sign up alone`**: sold out or unreleased, the button is the waiting list; a subscription states price, interval and how to cancel.
+- **`Sign up alone`**: a subscription states price, interval and how to cancel. On any path, a sold-out or unreleased product's button is the waiting list.
 - **`Book a date`**: the button books the fitting; price stays.
 - **`Through a salesperson`** and **`Tender or committee`**: the button is the enquiry or committee item; add bulk terms and data sheet.
 
@@ -125,8 +124,6 @@ If the brief records a price objection, a split test may put price lower, under 
 ### Sources
 
 [reassurance under the button](../../../docs/playbook/product-page.md#put-guarantee-badges-and-return-terms-under-add-to-cart) ·
-[cart drawer](../../../docs/playbook/product-page.md#use-a-sliding-cart-drawer-instead-of-reloading-the-page) ·
-[below the buy area](../../../docs/playbook/product-page.md#keep-persuading-below-the-buy-section) ·
 [open reviews](../../../docs/playbook/social-proof.md#lay-reviews-out-in-the-open-not-in-a-carousel)
 
 ## Cart
@@ -139,7 +136,7 @@ These lines cover the drawer and the cart page.
 ### Sections
 
 1. **Items** (register low). Variant photo, name, options, quantity and price; easy to change or remove. The cart survives a return visit.
-2. **Shipping progress** (register low). How much more earns free shipping.
+2. **Shipping progress** (register low). How much more earns free shipping, where the store offers it.
 3. **Totals** (register low). Subtotal, saving, shipping, estimated tax and delivery date; the monthly instalment and its term where the store offers it; any code field collapsed.
 4. **Checkout button** (playbook CTA; register high). The most prominent element, saying what happens next, with express payments beneath. Continue shopping is a quiet link.
 5. **Reassurance and help** (playbook Guarantee; register high). Returns and guarantee, opened without leaving, trust seals and a way to ask.
@@ -153,15 +150,14 @@ These lines cover the drawer and the cart page.
 ### Sources
 
 [cart drawer](../../../docs/playbook/cart-and-checkout.md#confirm-each-item-added-with-a-slide-in-cart-drawer-not-a-page-reload) ·
-[checkout button](../../../docs/playbook/cart-and-checkout.md#make-the-main-checkout-button-the-most-prominent-thing-in-the-cart) ·
-[shipping progress](../../../docs/playbook/cart-and-checkout.md#show-a-progress-bar-toward-free-shipping-or-the-next-discount)
+[checkout button](../../../docs/playbook/cart-and-checkout.md#make-the-main-checkout-button-the-most-prominent-thing-in-the-cart)
 
 ## Checkout
 
 **Walks in:** buyers who decided to pay.
 **Has to walk out:** order placed.
 
-The platform locks much of a hosted checkout: check what can change first. On Shopify,
+The platform locks much of a hosted checkout: check what can change, set that and leave the rest. On Shopify,
 Basic and higher plans can set logo, colours, font and a one-page or three-page checkout. Apps changing the
 information, shipping and payment pages need Shopify Plus; apps on the thank-you and order status pages work
 from Basic. What checkout cannot hold goes in the cart or on the thank-you page. No menu, no linked logo, no
@@ -172,7 +168,7 @@ links out except privacy, returns and terms, opened without leaving the checkout
 1. **Order summary** (register low). Items, shipping and every charge, readable before the pay button.
 2. **Contact and delivery** (register low). Guest checkout with optional log-in; email first; only needed fields, visible labels, autofill, right phone keyboard, errors that say how to fix and keep what was typed; why the phone is asked.
 3. **Payment** (playbook CTA; register high). Familiar and express methods; billing same as shipping ticked by default. The pay button places the order.
-4. **Trust and help** (playbook Guarantee; register high). Seals and a return line under the pay button, a way to get help.
+4. **Trust and help** (playbook Guarantee; register high). Where the plan allows it, seals and a return line under the pay button; a way to get help.
 
 ### Buying-path variants
 
@@ -195,7 +191,7 @@ links out except privacy, returns and terms, opened without leaving the checkout
 1. **Confirmation** (register low). Thanks, the order went through, and what was bought.
 2. **Delivery** (register low). Expected date, carrier, how to track.
 3. **Help** (register low). Chat, email or phone.
-4. **One further offer** (playbook CTA; register high). An extra unit or matching item at a better price, saying it joins this order.
+4. **One further offer** (playbook CTA; register high). An extra unit or matching item at a better price, saying whether it joins this order.
 5. **Short question** (register low). What made them buy and what nearly stopped them.
 6. **Confirmation email** (register low). The same recap and delivery facts, with a coupon for next time or a friend.
 
@@ -240,7 +236,7 @@ links out except privacy, returns and terms, opened without leaving the checkout
 
 ### Sections
 
-1. **Header** (deck `header`; playbook Header; register low). As on About.
+1. **Header** (deck `header`; playbook Header; register low). The standard store header.
 2. **Ways to reach the store** (deck `hero`; playbook Hero; register medium). A headline on the help they get, chat, email or phone with real reply times, and a short single-column form: name, email, order number if any, message.
 3. **Proof** (deck `proof`; playbook Proof; register high). A review about service, beside the form.
 4. **FAQ** (deck `faq`; playbook FAQ; register medium). Order tracking, returns, delivery, answered here.
@@ -249,7 +245,7 @@ links out except privacy, returns and terms, opened without leaving the checkout
 ### Buying-path variants
 
 - **`On the spot`**: the button sends the message.
-- **`Through a salesperson`**, **`Tender or committee`**, **`Book a date`**: a second page or form option carries the trade or booking enquiry, naming who answers.
+- **`Through a salesperson`**, **`Tender or committee`**, **`Book a date`**: a separate page or a choice in the form takes the trade or booking enquiry and names who answers.
 
 ### Sources
 
@@ -262,13 +258,14 @@ links out except privacy, returns and terms, opened without leaving the checkout
 **Has to walk out:** in checkout with that offer.
 
 Match first: the ad's product, promise, price, picture and words; one ad, one page; the same terms through cart
-and checkout. Then plan the paid-ad landing page below, a deck with no site menu. This order is for cold
-visitors; warm ones see the proof before the problem.
+and checkout. Then plan a page built for the ad: the paid-ad landing page below, a deck with no site menu. An
+ad that must land on the store's own product page uses the Product page entry plus this match. The order below
+is for cold visitors; warm ones see the proof before the problem.
 
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). Unlinked logo and the same button.
-2. **The ad's offer** (deck `hero`; playbooks Hero and CTA; register medium). Headline repeating the ad's promise, its picture, the offer on identical terms, price beside a button echoing the ad, variants, returns line, proof; on phones the button shows without scrolling. It goes to checkout.
+2. **The ad's offer** (deck `hero`; playbooks Hero and CTA; register medium). Headline repeating the ad's promise, its picture, the offer on identical terms, price beside a button echoing the ad, variants, delivery cost and time, any extra charge, returns line, express payments, proof; on phones the button shows without scrolling. It goes to checkout.
 3. **Problem** (deck `pain`; playbook Problem; register low). For a product that fixes one: the problem in buyers' words, briefly. Shorter for warm visitors.
 4. **Proof** (deck `proof`; playbook Proof; register high). Reviews and customer photos for this product; a review badge stays unlinked.
 5. **Benefits and what is included** (deck `value`; playbooks Solution and Value stack; register low). Benefit headline and picture per point.
@@ -286,6 +283,5 @@ visitors; warm ones see the proof before the problem.
 ### Sources
 
 [same offer at once](../../../docs/playbook/landing-page.md#show-the-ads-offer-in-the-first-screen-with-identical-terms) ·
-[headline from the ad](../../../docs/playbook/landing-page.md#make-the-page-headline-repeat-or-extend-the-ads-promise) ·
 [offer through checkout](../../../docs/playbook/landing-page.md#keep-the-ads-promise-and-offer-intact-through-cart-and-checkout) ·
 [no menu or exits](../../../docs/playbook/landing-page.md#remove-the-menu-and-every-other-exit-from-a-landing-page)

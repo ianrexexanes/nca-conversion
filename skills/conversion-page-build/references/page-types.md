@@ -123,8 +123,8 @@ two of them, chosen by the visitor's awareness (see `page-architecture.md`, Skel
   beside the promise. Proof comes before pain, and the page runs the long-form order, every repeat of
   the button leading back to that form.
 - **The e-commerce homepage.** It sends shoppers to the categories and the best sellers they came for, carries
-  the promise and the proof of delivery and returns, and routes each shopper on to a product page. Its sections
-  are in [page-types-ecommerce.md](page-types-ecommerce.md).
+  the promise and the proof of delivery and returns, and routes each shopper on to a product page. With a
+  `D2C e-commerce` row, its sections are in [page-types-ecommerce.md](page-types-ecommerce.md).
 - **The e-commerce product page.** It shows one product with its images, benefits, price, reviews, delivery and
-  returns, and asks for one action: add it to the basket. Its sections are in
-  [page-types-ecommerce.md](page-types-ecommerce.md).
+  returns, and asks for one action: add it to the basket. With a `D2C e-commerce` row, its
+  sections are in [page-types-ecommerce.md](page-types-ecommerce.md).

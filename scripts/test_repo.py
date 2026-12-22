@@ -3156,11 +3156,44 @@ class EcommerceLayoutTests(unittest.TestCase):
             "Store homepage", "Collection page", "Product page", "Cart", "Checkout", "Thank-you and post-purchase",
             "About", "Contact", "Ad-to-landing-page match"))
 
+    def section_line(self, entry, deck):
+        """The entry's section line for one deck section."""
+        return flat(next(l for l in md_section(self.LAYOUT, "## " + entry).splitlines() if f"(deck `{deck}`" in l))
+
     def test_the_match_entry_covers_the_paid_ad_landing_page(self):
-        self.assertIn("paid-ad landing page", self.entry("Ad-to-landing-page match"))
+        s = self.entry("Ad-to-landing-page match")
+        self.assertIn("the paid-ad landing page below, a deck with no site menu", s)
+        self.assertIn("An ad that must land on the store's own product page uses the Product page entry", s)
 
     def test_checkout_says_where_the_platform_locks_the_page(self):
-        self.assertIn("platform locks", self.entry("Checkout"))
+        s = self.entry("Checkout")
+        self.assertIn("platform locks", s)
+        self.assertIn("need Shopify Plus", s)
+        self.assertIn("Where the plan allows it, seals", s)
+
+    def test_the_buy_button_shows_delivery_cost_and_extra_charges(self):
+        for entry in ("Product page", "Ad-to-landing-page match"):
+            with self.subTest(entry=entry):
+                hero = self.section_line(entry, "hero")
+                self.assertIn("delivery cost", hero)
+                self.assertIn("any extra charge", hero)
+
+    def test_long_deck_pages_aim_for_the_block_range(self):
+        self.assertIn("The product page and the paid-ad landing page aim for that range",
+                      flat(self.LAYOUT.read_text(encoding="utf-8")))
+
+    def test_index_routes_the_model_to_the_layout(self):
+        self.assertIn("- `D2C e-commerce`: [page-types-ecommerce.md](page-types-ecommerce.md)",
+                      page_types("Pick the layout by business model"))
+
+    def test_the_skeletons_need_the_model_row(self):
+        for name in ("**The e-commerce homepage.**", "**The e-commerce product page.**"):
+            with self.subTest(skeleton=name):
+                bullet = next(b for b in page_types("The four skeletons").split("\n- ") if name in b)
+                self.assertIn("With a `D2C e-commerce` row, its sections are in", flat(bullet))
+        step = next(l for l in read("skills", "cro", "references", "page.md").splitlines() if l.startswith("2. "))
+        self.assertIn("with a `D2C e-commerce` row, the two e-commerce ones take their sections from "
+                      "`page-types-ecommerce.md`", step)
 
     def test_deck_pages_have_a_role(self):
         s = flat(self.LAYOUT.read_text(encoding="utf-8"))

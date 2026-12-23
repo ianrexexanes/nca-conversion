@@ -1,6 +1,6 @@
 # Architecture of nca-conversion
 
-This page describes how the plugin is built, as it stands on the 0.5.0 branch (unreleased; the plugin manifest still reads 0.4.1). For commands see [COMMANDS.md](COMMANDS.md). For install steps see [INSTALLATION.md](INSTALLATION.md).
+This page describes how the plugin is built in release 0.5.0. For commands see [COMMANDS.md](COMMANDS.md). For install steps see [INSTALLATION.md](INSTALLATION.md).
 
 ## The pieces
 

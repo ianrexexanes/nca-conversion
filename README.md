@@ -16,6 +16,8 @@ What changed in each version: [CHANGELOG.md](./CHANGELOG.md).
 /plugin install nca-conversion@nca-conversion
 ```
 
+The second command installs the plugin for every folder on your machine. To keep it to one repository, see [docs/INSTALLATION.md](docs/INSTALLATION.md).
+
 ## Version 2: the front door
 
 Version 2 adds an eighth skill, `cro`, in front of the seven. Type `/nca-conversion:cro` and it either starts a project kickoff or sends you to the right skill. It starts no subagents. A bare `/cro` can run the `cro` of another plugin, so every command in this README is written in full.

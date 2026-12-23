@@ -6,3 +6,5 @@ EMAIL @clinic.example
 EMAIL @host.example
 EMAIL @127.0.0.1
 HOME_PATH /home/u/
+# The public contact in CODE_OF_CONDUCT.md.
+EMAIL ian@nocodealchemist.com

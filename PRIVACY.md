@@ -1,6 +1,6 @@
 # Privacy
 
-This page says what the plugin sends over the network, what it reads from your machine, and what it keeps. The plugin is Markdown skills plus Python scripts that use only the standard library, so you can check each statement below in the code. Line numbers are for release 0.4.1 and the 0.5.0 branch; search for the name if a line has moved.
+This page says what the plugin sends over the network, what it reads from your machine, and what it keeps. The plugin is Markdown skills plus Python scripts that use only the standard library, so you can check each statement below in the code. Line numbers are for release 0.5.0; search for the name if a line has moved.
 
 ## What the plugin does not do
 

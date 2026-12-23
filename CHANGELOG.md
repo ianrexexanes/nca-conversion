@@ -2,7 +2,7 @@
 
 All notable changes to nca-conversion are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Release dates are the dates of the git tags `nca-conversion--v<version>`.
 
-## [0.5.0] - Unreleased
+## [0.5.0] - 2026-12-23
 
 ### Added
 
@@ -18,6 +18,7 @@ All notable changes to nca-conversion are listed here, newest first. The format 
 - Page layouts for four business models: B2B services and lead-gen, D2C e-commerce, SaaS and sign-up, and Bookings and enrolments. The SaaS and bookings layouts are a beta.
 - Audit check sets for the same four models. The SaaS and bookings checks are a beta.
 - A playbook in `docs/playbook/`: rules in our own words from two creators' videos, one checklist and five other public sources, each linked to its source. The skills do not open it during a run.
+- `docs/playbook/conflicts.md`: the 39 places where those sources disagree with each other or with the plugin, each with the default the plugin follows. None is still open.
 - `scripts/check_overlap.py`, which fails on eight words in a row copied from a source. It needs the maintainer's private copies of the sources.
 - A routine for refreshing the playbook once a quarter.
 

@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import check_frontmatter  # noqa: E402
 import check_privacy  # noqa: E402
 
-VERSION = "0.4.1"
+VERSION = "0.5.0"
 
 
 def skill_version(path: Path) -> str:
@@ -2981,10 +2981,10 @@ class OpenSourceFilesTests(unittest.TestCase):
         self.assertRegex(self.text("CITATION.cff"), r"(?m)^title:\s*[\"']?nca-conversion[\"']?\s*$")
         self.assertRegex(self.text("CITATION.cff"), r"(?m)^license:\s*MIT\s*$")
 
-    def test_citation_carries_no_release_fields_yet(self):
-        keys = self.top_keys("CITATION.cff")
-        self.assertNotIn("version", keys)
-        self.assertNotIn("date-released", keys)
+    def test_citation_version_matches(self):
+        text = self.text("CITATION.cff")
+        self.assertRegex(text, r'(?m)^version: "%s"$' % re.escape(VERSION))
+        self.assertRegex(text, r'(?m)^date-released: "\d{4}-\d{2}-\d{2}"$')
 
     @unittest.skipUnless(yaml, "PyYAML not installed")
     def test_citation_parses_as_yaml(self):
@@ -2992,8 +2992,8 @@ class OpenSourceFilesTests(unittest.TestCase):
         self.assertEqual(data["title"], "nca-conversion")
         self.assertEqual(data["license"], "MIT")
         self.assertTrue(data["authors"])
-        self.assertNotIn("version", data)
-        self.assertNotIn("date-released", data)
+        self.assertEqual(data["version"], VERSION)
+        self.assertRegex(str(data["date-released"]), r"^\d{4}-\d{2}-\d{2}$")
 
     def test_issue_forms_carry_name_description_body_by_line_scan(self):
         for form in self.FORMS:
@@ -3022,9 +3022,40 @@ class OpenSourceFilesTests(unittest.TestCase):
 
     def test_changelog_has_a_heading_for_every_version(self):
         text = self.text("CHANGELOG.md")
-        self.assertRegex(text, r"(?m)^## \[?0\.5\.0\]?.*Unreleased")
-        for version in ("0.4.1", "0.4.0", "0.3.0", "0.2.1", "0.2.0", "0.1.0"):
-            self.assertRegex(text, r"(?m)^## \[?%s\]?" % re.escape(version))
+        for version in (VERSION, "0.4.1", "0.4.0", "0.3.0", "0.2.1", "0.2.0", "0.1.0"):
+            self.assertRegex(text, r"(?m)^## \[%s\] - \d{4}-\d{2}-\d{2}$" % re.escape(version))
+
+    def test_the_release_date_is_the_same_in_the_changelog_and_the_citation(self):
+        dated = re.search(r"(?m)^## \[%s\] - (\S+)$" % re.escape(VERSION), self.text("CHANGELOG.md"))
+        self.assertIsNotNone(dated)
+        self.assertIn('date-released: "%s"' % dated.group(1), self.text("CITATION.cff"))
+
+    def test_changelog_labels_saas_and_bookings_beta(self):
+        entry = section_between(self.text("CHANGELOG.md"), "## [0.5.0]", "## [0.4.1]")
+        self.assertIn("The SaaS and bookings layouts are a beta.", entry)
+        self.assertIn("The SaaS and bookings checks are a beta.", entry)
+
+    def test_the_docs_describe_a_released_version(self):
+        for name in ("PRIVACY.md", "docs/ARCHITECTURE.md", "docs/INSTALLATION.md", "docs/MIGRATION-0.4-to-0.5.md"):
+            text = self.text(name)
+            for stale in ("unreleased", "still reads", "0.5.0 branch", "until 0.5.0 is released", "release 0.4.1"):
+                with self.subTest(file=name, stale=stale):
+                    self.assertNotIn(stale, text)
+
+    def test_the_bug_form_shows_the_current_version(self):
+        self.assertIn('placeholder: "%s"' % VERSION, self.text(".github/ISSUE_TEMPLATE/bug_report.yml"))
+
+    def test_installation_says_the_typed_command_asks_nothing(self):
+        text = self.text("docs/INSTALLATION.md")
+        self.assertIn("installs at user scope without asking", text)
+        self.assertIn("`/plugin install nca-conversion`", text)
+        self.assertNotIn("Claude Code asks for an install scope", text)
+
+    def test_sources_manifest_has_no_queued_row(self):
+        rows = [split_cells(line) for line in self.text("docs/playbook/sources.md").splitlines() if line.startswith("| ")]
+        statuses = [row[5] for row in rows if len(row) == 7]
+        self.assertGreater(statuses.count("studied"), 50)
+        self.assertNotIn("queued", statuses)
 
     def test_contributing_names_the_privacy_check_issues_and_the_test_command(self):
         text = self.text("CONTRIBUTING.md")
@@ -3046,9 +3077,10 @@ class OpenSourceFilesTests(unittest.TestCase):
         self.assertIn("Microsoft Clarity", text)
         self.assertIn("~/.config/nca-conversion/pagespeed.key", text)
 
-    def test_code_of_conduct_carries_the_contact_placeholder(self):
+    def test_code_of_conduct_has_no_placeholder(self):
         text = self.text("CODE_OF_CONDUCT.md")
-        self.assertIn("[CONTACT: set by the maintainer before release]", text)
+        self.assertNotRegex(text, r"\[(CONTACT|NOTE)\b")
+        self.assertRegex(text, r"To report a possible violation, email \S+@\S+\.\w+\.")
         self.assertIn("Contributor Covenant", text)
 
 

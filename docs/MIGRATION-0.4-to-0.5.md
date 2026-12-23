@@ -1,6 +1,6 @@
 # Migrating from 0.4 to 0.5.0
 
-Nothing breaks. Your 0.4.x briefs, copy decks, audits and score sheets keep working under 0.5.0, and you do not have to edit any of them. 0.5.0 is unreleased; the plugin manifest still reads 0.4.1. This page says what is new, what happens to an old brief and what happens to an audit of a page with no buying path on record. For the commands see [COMMANDS.md](COMMANDS.md); for setup see [INSTALLATION.md](INSTALLATION.md).
+Nothing breaks. Your 0.4.x briefs, copy decks, audits and score sheets keep working under 0.5.0, and you do not have to edit any of them. This page says what is new, what happens to an old brief and what happens to an audit of a page with no buying path on record. For the commands see [COMMANDS.md](COMMANDS.md); for setup see [INSTALLATION.md](INSTALLATION.md).
 
 ## What is new
 
@@ -41,7 +41,7 @@ Scores stay comparable. An audit of a page with no model still produces the same
 
 ## Score sheets and compare
 
-Score sheets keep their format. A 0.4.1 sheet still passes `score.py` and still goes to `/nca-conversion:cro compare`, which compares two audits only within one mode, one method and one set of anchors, as before. The plugin version recorded in a new sheet comes from the manifest's `version`, which is still 0.4.1 until 0.5.0 is released.
+Score sheets keep their format. A 0.4.1 sheet still passes `score.py` and still goes to `/nca-conversion:cro compare`, which compares two audits only within one mode, one method and one set of anchors, as before. The plugin version recorded in a new sheet comes from the manifest's `version`, so it now reads 0.5.0.
 
 One pair needs care: a homepage whose row names a business model, or a D2C product page audited as `landing`, with a before from 0.4.x and an after from 0.5.0. 0.5.0 scores some lines of such a page with its model's layout in mind, so set the two side by side and do not read the difference in score as a change.
 

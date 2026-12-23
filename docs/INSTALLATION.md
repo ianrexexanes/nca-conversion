@@ -1,6 +1,6 @@
 # Installation
 
-nca-conversion installs through Claude Code's plugin marketplace. This page follows the official guide, [Discover and install plugins](https://code.claude.com/docs/en/discover-plugins), and was checked against it for release 0.4.1.
+nca-conversion installs through Claude Code's plugin marketplace. This page follows the official guide, [Discover and install plugins](https://code.claude.com/docs/en/discover-plugins), and was checked against it for release 0.5.0.
 
 ## What you need
 
@@ -18,7 +18,7 @@ In a Claude Code session, add the marketplace and install the plugin:
 /plugin install nca-conversion@nca-conversion
 ```
 
-Claude Code asks for an install scope. User scope loads the plugin in every folder on the machine, project scope shares it with everyone who works in a repository, and local scope loads it for you in one repository only. Pick the narrowest one that does the job.
+Typed with the marketplace name, the second command installs at user scope without asking, and user scope loads the plugin in every folder on the machine. To choose a scope, run `/plugin install nca-conversion` instead, without picking a suggestion from the list, and select one in the details that open. Project scope shares the plugin with everyone who works in a repository. Local scope loads it for you in one repository only. Pick the narrowest one that does the job.
 
 You can also run the same steps from a shell, with the scope as a flag:
 

@@ -3778,6 +3778,16 @@ class ReadmeCreditsTests(unittest.TestCase):
             for link in links:
                 self.assertIn("(%s)" % link, row[0])
 
+    def test_attribution_credits_the_first_screen_questions(self):
+        text, lesson = read("ATTRIBUTION.md"), '"3 Questions to Ask When Designing a Sales Page"'
+        sources = section_between(text, "## 1. Sources", "## 2. Statement of changes")
+        row = [r for r in sources.splitlines() if "| %s |" % ("Er" + "rol " + "Tio" + "zon") in r]
+        self.assertEqual(len(row), 1)
+        self.assertIn("four first-screen questions in `/cro audit` follow his lesson " + lesson, row[0])
+        audit = [r for r in text.splitlines() if r.startswith("| `skills/cro/references/audit.md` |")]
+        self.assertEqual(len(audit), 1)
+        self.assertIn(lesson, audit[0])
+
     def test_every_model_file_has_a_derivation_row(self):
         derivation = read("ATTRIBUTION.md").split("## 3. Derivation map", 1)[1]
         files = sorted(f for pattern in ("page-types-*.md", "checks-*.md") for f in (ROOT / "skills").rglob(pattern))

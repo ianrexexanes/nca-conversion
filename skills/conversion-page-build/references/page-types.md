@@ -16,8 +16,10 @@ with a layout file below, take the sections and their order from that file's ent
 
 - `B2B services and lead-gen`: [page-types-b2b-services.md](page-types-b2b-services.md)
 - `D2C e-commerce`: [page-types-ecommerce.md](page-types-ecommerce.md)
+- `SaaS and sign-up`: [page-types-saas.md](page-types-saas.md) (beta)
+- `Bookings and enrolments`: [page-types-bookings.md](page-types-bookings.md) (beta)
 
-A page with no row, a `pending` model, a model with no file here or a page type its file has no entry for uses
+A page with no row, a `pending` model or a page type its file has no entry for uses
 the entries below.
 
 ## Sales page (long-form)

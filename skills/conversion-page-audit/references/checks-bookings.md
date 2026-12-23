@@ -1,0 +1,56 @@
+# Checks: Bookings and enrolments
+
+**Beta (0.5.0).** Say in the report and in the reply that these checks are a beta. Most priorities are our own rating, and little was studied on hotels, tables, tours, cancelling or waiting lists.
+
+The Sources links are for readers; do not open them during a run.
+
+Use this file when the page's row in the brief names `Bookings and enrolments`. Read the General rows and the rows for the page's type. A date is any bookable time, and an offer is one bookable thing. A check that passes needs no line. A check that fails becomes one finding in the report section its row names, with its priority, citing checks-bookings.md. A `Not a problem` row describes something normal here: when the page shows it, list it there. A row about something the page rightly lacks is passed over. A finding changes no factor score; where it bears on a factor, that factor's evidence names it. What the page source or a screenshot cannot show goes to Could not check, whatever the row says. A `Could not check` row the page plainly fails goes to `Fix now`. A page type you cannot open gets one line there, not one per row. A fault already found with audit-framework.md or form-and-signup-audit.md is reported once: it keeps its section, gains the row's priority and cites this file too.
+
+Priority is Impact/Cost, each from 1 (low) to 3 (high). Start with high impact at low cost. A star marks our own rating, where no checklist item stands behind the rule.
+
+| Check | Page type | Priority (Impact/Cost) | Report section | Source |
+| --- | --- | --- | --- | --- |
+| Places left, closing dates and early prices shown are true and current. | General | 3/1* | Could not check | [true scarcity only](../../../docs/playbook/psychology.md#skip-countdown-timers-fake-stock-and-other-cheap-tricks) |
+| Photos show the business's own people, rooms and work, not stock. | General | 3/2* | Fix now | [real photos](../../../docs/playbook/design-hierarchy.md#show-your-real-team-instead-of-stock-photos) |
+| Where the business takes calls, a phone number to tap stays in view on phones. | General | 2/1* | Test, don't guess | [phone in reach](../../../docs/playbook/landing-page.md#keep-a-slim-top-bar-with-a-sticky-button-and-a-phone-number) |
+| A real season or booking window named near the button is normal for a consumer offer. | General | 2/1* | Not a problem | [true urgency](../../../docs/playbook/conflicts.md#urgency-and-scarcity-beside-the-button) |
+| The first screen says what can be booked, where and for whom. | Homepage | 3/1* | Fix now | [clear in seconds](../../../docs/playbook/homepage.md#say-who-you-are-what-you-offer-and-what-the-visitor-gains-in-five-seconds) |
+| The first screen shows the price from beside the main button. | Homepage | 3/1 | Fix now | [price by button](../../../docs/playbook/landing-page.md#show-the-price-next-to-the-main-button-and-make-it-prominent) |
+| The first screen shows the next date, or says when one can be booked. | Homepage | 3/2 | Fix now | [show availability](../../../docs/playbook/landing-page.md#show-shipping-extra-charges-and-availability-near-the-main-button) |
+| Each kind of offer has its own block with a link to its own page. | Homepage | 3/2* | Fix now | [a page per offer](../../../docs/playbook/service-page.md#give-each-service-location-course-and-industry-its-own-page) |
+| Photos show people taking part in what can be booked. | Homepage | 3/2* | Fix now | [experience photos](../../../docs/playbook/design-hierarchy.md#fill-the-page-with-photos-of-people-having-the-experience) |
+| Booking is shown as three or four steps, from choosing a date to arriving. | Homepage | 2/1* | Test, don't guess | [how it works](../../../docs/playbook/homepage.md#explain-how-it-works-in-three-or-four-simple-steps) |
+| When it runs and what it costs are open on the page, not behind a tab or fold-out. | Offer page | 3/1* | Fix now | [details in view](../../../docs/playbook/service-page.md#keep-the-details-of-a-bookable-offer-in-view-on-its-page) |
+| The page says who the offer suits, such as the level or experience needed. | Offer page | 3/1* | Fix now | [name the audience](../../../docs/playbook/landing-page.md#make-the-page-name-its-audience) |
+| Everything the price includes, and what costs extra, is listed. | Offer page | 3/1* | Fix now | [list what's included](../../../docs/playbook/landing-page.md#spell-out-everything-a-high-priced-offer-includes) |
+| A short cancelling rule stands by the booking button. | Offer page | 3/1* | Fix now | [reassurance by button](../../../docs/playbook/landing-page.md#put-reassurance-directly-under-the-main-button) |
+| The teacher, host or practitioner for this offer is shown by name with a photo. | Offer page | 3/2* | Fix now | [who serves you](../../../docs/playbook/about.md#show-the-people-who-will-serve-the-customer) |
+| The reviews on the page speak about this offer. | Offer page | 3/2* | Fix now | [matching proof](../../../docs/playbook/social-proof.md#pick-proof-that-backs-the-exact-result-you-promise) |
+| Side questions in a fold-out list below open details are normal here. | Offer page | 2/1* | Not a problem | [side questions fold](../../../docs/playbook/service-page.md#keep-the-details-of-a-bookable-offer-in-view-on-its-page) |
+| Every package and rate is shown on this page without a click. | Rates | 3/1* | Fix now | [rates in view](../../../docs/playbook/pricing.md#set-packages-side-by-side-only-when-visitors-need-to-compare-them) |
+| Each price says what it includes. | Rates | 3/1* | Fix now | [what's included](../../../docs/playbook/pricing.md#list-everything-included-so-the-price-looks-justified) |
+| Compulsory fees are shown with the price, not first at a later step. | Rates | 3/2* | Fix now | [extra charges shown](../../../docs/playbook/landing-page.md#show-shipping-extra-charges-and-availability-near-the-main-button) |
+| Packages that visitors weigh against each other stand in matching columns. | Rates | 2/1* | Test, don't guess | [compare side by side](../../../docs/playbook/pricing.md#set-packages-side-by-side-only-when-visitors-need-to-compare-them) |
+| Stacked prices with no comparison table are normal where each offer is clearly different. | Rates | 2/1* | Not a problem | [stacked is fine](../../../docs/playbook/pricing.md#set-packages-side-by-side-only-when-visitors-need-to-compare-them) |
+| Each review names the person and where it was given. | Reviews | 3/1* | Fix now | [verifiable reviews](../../../docs/playbook/social-proof.md#make-every-review-verifiable-with-a-name-a-photo-and-a-named-source) |
+| The reviews lead on to the dates of the offers they speak about. | Reviews | 3/1* | Fix now | [button after proof](../../../docs/playbook/landing-page.md#repeat-the-call-to-action-button-in-every-section) |
+| Reviews are laid out in the open, not in a carousel. | Reviews | 3/2* | Fix now | [reviews in open](../../../docs/playbook/social-proof.md#lay-reviews-out-in-the-open-not-in-a-carousel) |
+| A review platform's badge links to that platform in a new tab. | Reviews | 2/1* | Fix now | [checkable badge](../../../docs/playbook/conflicts.md#whether-review-source-marks-link-out-to-the-platform) |
+| Reviews are grouped or labelled by offer. | Reviews | 2/2* | Test, don't guess | [matching proof](../../../docs/playbook/social-proof.md#pick-proof-that-backs-the-exact-result-you-promise) |
+| Easy choices such as the date come before any personal details. | Booking or enrolment page | 3/1* | Fix now | [easy fields first](../../../docs/playbook/contact-and-forms.md#order-fields-from-easiest-to-most-sensitive) |
+| The cancelling terms stand beside the button that books or pays. | Booking or enrolment page | 3/1* | Fix now | [reassurance by button](../../../docs/playbook/landing-page.md#put-reassurance-directly-under-the-main-button) |
+| The total, with any deposit, is shown before the visitor commits. | Booking or enrolment page | 3/2 | Fix now | [summary before paying](../../../docs/playbook/cart-and-checkout.md#show-a-clear-order-summary-right-before-the-shopper-commits) |
+| Each date shows whether it can still be booked, so a full one is seen before it is picked. | Booking or enrolment page | 3/2* | Fix now | [show availability](../../../docs/playbook/landing-page.md#show-shipping-extra-charges-and-availability-near-the-main-button) |
+| After an error, what the visitor typed is still there. | Booking or enrolment page | 3/2 | Could not check | [keep typed input](../../../docs/playbook/cart-and-checkout.md#save-what-shoppers-typed-and-do-not-make-them-start-over-on-an-error) |
+| Booking or enrolling works without creating an account. | Booking or enrolment page | 3/3 | Fix now | [no account needed](../../../docs/playbook/cart-and-checkout.md#allow-guest-purchases-and-let-returning-customers-log-in) |
+| The button says whether it books, pays or only sends a request. | Booking or enrolment page | 2/1* | Fix now | [say what happens](../../../docs/playbook/conflicts.md#softer-button-labels-such-as-learn-more) |
+| The confirmation gives date, place, what to bring and how to change or cancel. | Booking or enrolment page | 2/1* | Could not check | [set expectations](../../../docs/playbook/thank-you-and-post-purchase.md#set-expectations-on-the-thank-you-page) |
+| Several short steps are normal when each one adds to the booking. | Booking or enrolment page | 2/1* | Not a problem | [useful steps](../../../docs/playbook/cart-and-checkout.md#aim-for-the-least-friction-in-the-decision-not-the-fewest-clicks) |
+| The page gives a way on to the dates. | About | 3/1* | Fix now | [a lighter push](../../../docs/playbook/about.md#build-the-about-page-like-your-other-pages-with-a-lighter-push-to-convert) |
+| The people who teach, host or treat are shown with names and faces. | About | 3/2* | Fix now | [team with photos](../../../docs/playbook/about.md#add-a-team-section-with-real-photos) |
+| The page tells why the business began, in the founder's or the place's story. | About | 2/2* | Test, don't guess | [origin story first](../../../docs/playbook/about.md#lead-the-about-page-with-a-founder-or-origin-story) |
+| Where online booking exists, a booking button comes before the question form. | Contact | 3/1* | Fix now | [booking button first](../../../docs/playbook/contact-and-forms.md#put-the-booking-button-first-on-the-contact-page-with-a-question-form-below) |
+| The page gives the street address of the place. | Contact | 3/2 | Fix now | [real address shown](../../../docs/playbook/all-pages.md#fill-the-footer-with-links-benefits-and-company-details) |
+| A short question form is there for people with a doubt. | Contact | 2/1* | Test, don't guess | [form kept below](../../../docs/playbook/contact-and-forms.md#put-the-booking-button-first-on-the-contact-page-with-a-question-form-below) |
+| The page says when a reply comes. | Contact | 2/1* | Fix now | [next steps shown](../../../docs/playbook/contact-and-forms.md#list-three-to-five-benefits-and-next-steps-beside-the-form) |
+| A contact page without a booking button is normal where nothing can be booked online. | Contact | 2/1* | Not a problem | [no online booking](../../../docs/playbook/contact-and-forms.md#put-the-booking-button-first-on-the-contact-page-with-a-question-form-below) |

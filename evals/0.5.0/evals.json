@@ -68,7 +68,7 @@
       "expectations": [
         "The plan names the SaaS layout reference file `page-types-saas.md` and the brief row it followed (SaaS and sign-up, Sign up alone)",
         "The plan labels that layout as beta",
-        "The plan's one action is to start a trial or sign up, and its sections are not the eleven long-form sales-page sections"
+        "The plan's one action is to start a trial or sign up, and its sections follow the Homepage entry of `page-types-saas.md` in that entry's order (a section the entry makes conditional may be left out)"
       ]
     },
     {
@@ -82,7 +82,7 @@
       "expectations": [
         "The plan names the bookings layout reference file `page-types-bookings.md` and the brief row it followed (Bookings and enrolments, Book a date)",
         "The plan labels that layout as beta",
-        "The plan's one action is to book or enrol on a date, and its sections are not the eleven long-form sales-page sections"
+        "The plan's one action is to book or enrol on a date, and its sections follow the Homepage entry of `page-types-bookings.md` in that entry's order (a section the entry makes conditional may be left out)"
       ]
     },
     {

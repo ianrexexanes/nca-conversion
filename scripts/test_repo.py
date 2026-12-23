@@ -1470,7 +1470,7 @@ class BuyingPathReadersTests(unittest.TestCase):
         for model in ("b2b-services", "ecommerce", "saas", "bookings"):
             self.assertIn("`" + model + "`", s)
         self.assertIn("Buying-path variants", s)
-        self.assertIn("When the model is `pending`, the page has no row or that model's file does not exist yet, use `references/page-types.md`", s)
+        self.assertIn("When the model is `pending` or the page has no row, use `references/page-types.md`", s)
         self.assertIn("Read each page's own row", s)
         self.assertIn("never defaulted to leads", s)
         self.assertIn("A `Tender or committee` page asks for a committee-ready, low-commitment item, never a cold call booking", s)
@@ -3215,7 +3215,8 @@ class ModelCheckTests(unittest.TestCase):
     """The per-model audit check sets, and the procedures that read them only when the page's row names a model."""
 
     REFS = ROOT / "skills/conversion-page-audit/references"
-    MODELS = {"checks-b2b-services.md": "B2B services and lead-gen", "checks-ecommerce.md": "D2C e-commerce"}
+    MODELS = {"checks-b2b-services.md": "B2B services and lead-gen", "checks-ecommerce.md": "D2C e-commerce",
+              "checks-saas.md": "SaaS and sign-up", "checks-bookings.md": "Bookings and enrolments"}
     HEADER = "| Check | Page type | Priority (Impact/Cost) | Report section | Source |"
     REPORT_SECTIONS = ("Fix now", "Test, don't guess", "Not a problem", "Could not check")
 
@@ -3286,6 +3287,8 @@ class ModelCheckTests(unittest.TestCase):
                 self.assertIn("names `%s`" % model, listed)
         self.assertIn("only when the page's row names `%s`" % self.MODELS["checks-b2b-services.md"], listed)
         self.assertIn("only when it names `%s`" % self.MODELS["checks-ecommerce.md"], listed)
+        self.assertIn("the third (beta) only when it names `%s`" % self.MODELS["checks-saas.md"], listed)
+        self.assertIn("the fourth (beta) only when it names `%s`" % self.MODELS["checks-bookings.md"], listed)
         self.assertIn("Model checks run only when the row names a business model other than `pending`", flat(cpa_skill()))
         self.assertIn("A row that names a business model other than `pending` also loads that model's check set", audit_step(1))
         self.assertIn("With no check set loaded, no output says anything about model checks", audit_step(8))
@@ -3337,6 +3340,132 @@ class ModelCheckTests(unittest.TestCase):
         for line in read("evals/0.5.0/golden/score-anchors-0.4.1.md").splitlines():
             if line.strip():
                 self.assertIn(line, now)
+
+
+class BetaModelTests(unittest.TestCase):
+    """The two beta business models: each has a layout file and a check set that say they are beta."""
+
+    SAAS_ENTRIES = ("Homepage", "Product or features", "Pricing", "Customer stories", "Sign-up or trial start",
+                    "About", "Contact")
+    BOOKING_ENTRIES = ("Homepage", "Offer page", "Rates", "Reviews", "Booking or enrolment page", "About", "Contact")
+    CHECK_REFS = ROOT / "skills/conversion-page-audit/references"
+    LAYOUTS = (BUILD_REFERENCES / "page-types-saas.md", BUILD_REFERENCES / "page-types-bookings.md")
+    SAAS, BOOKINGS = LAYOUTS
+    CHECKS = (CHECK_REFS / "checks-saas.md", CHECK_REFS / "checks-bookings.md")
+
+    def paragraphs(self, path):
+        rest = path.read_text(encoding="utf-8").partition("\n")[2]
+        return [flat(p) for p in re.split(r"\n\s*\n", rest) if p.strip()]
+
+    def rows(self, path):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        rows = []
+        for line in lines[lines.index(ModelCheckTests.HEADER) + 2:]:
+            if not line.startswith("|"):
+                break
+            rows.append(split_cells(line))
+        return rows
+
+    def checks_of(self, path, page_type):
+        return flat(" ".join(r[0] for r in self.rows(path) if r[1] == page_type)).lower()
+
+    def entry(self, path, name):
+        return flat(md_section(path, "## " + name))
+
+    def part(self, path, name, heading):
+        return section(md_section(path, "## " + name), heading)
+
+    def test_beta_files_open_with_the_beta_line(self):
+        for path in self.LAYOUTS + self.CHECKS:
+            with self.subTest(file=path.name):
+                first, second = self.paragraphs(path)[:2]
+                self.assertTrue(first.startswith("**Beta (0.5.0).**"), first)
+                self.assertEqual(second, READER_LINE)
+
+    def test_beta_files_say_what_is_thin(self):
+        said = {"page-types-saas.md": (r"page plan and in your reply that this layout is a beta", "Customer stories"),
+                "page-types-bookings.md": (r"page plan and in the reply that this layout is a beta", "hotels"),
+                "checks-saas.md": (r"Say in the report .*are a beta", "Customer stories"),
+                "checks-bookings.md": (r"Say in the report .*are a beta", "hotels")}
+        for path in self.LAYOUTS + self.CHECKS:
+            with self.subTest(file=path.name):
+                first = self.paragraphs(path)[0]
+                told, thin = said[path.name]
+                self.assertRegex(first, told)
+                self.assertRegex(first, r"thinnest|thin material|little was studied")
+                self.assertIn(thin, first)
+
+    def test_saas_entries_have_every_part(self):
+        assert_layout_entries(self, self.SAAS, self.SAAS_ENTRIES)
+        self.assertEqual(tuple(h for h in re.findall(r"(?m)^## (.+)$", self.SAAS.read_text(encoding="utf-8"))
+                               if h in self.SAAS_ENTRIES), self.SAAS_ENTRIES)
+
+    def test_bookings_entries_have_every_part(self):
+        assert_layout_entries(self, self.BOOKINGS, self.BOOKING_ENTRIES)
+        self.assertEqual(tuple(h for h in re.findall(r"(?m)^## (.+)$", self.BOOKINGS.read_text(encoding="utf-8"))
+                               if h in self.BOOKING_ENTRIES), self.BOOKING_ENTRIES)
+
+    def test_index_links_both_beta_layouts(self):
+        index = page_types("Pick the layout by business model").splitlines()
+        for model, path in (("SaaS and sign-up", self.SAAS), ("Bookings and enrolments", self.BOOKINGS)):
+            with self.subTest(model=model):
+                self.assertIn("- `%s`: [%s](%s) (beta)" % (model, path.name, path.name), index)
+
+    def test_beta_checks_cover_every_layout_page(self):
+        for checks, entries in zip(self.CHECKS, (self.SAAS_ENTRIES, self.BOOKING_ENTRIES)):
+            with self.subTest(file=checks.name):
+                self.assertEqual({r[1] for r in self.rows(checks)}, {"General", *entries})
+
+    def test_no_skill_says_a_model_file_is_missing(self):
+        for path in sorted((ROOT / "skills").rglob("*.md")):
+            text = flat(path.read_text(encoding="utf-8"))
+            for phrase in ("no file here", "does not exist yet", "until that file exists", "have no file yet"):
+                with self.subTest(file=str(path.relative_to(ROOT)), phrase=phrase):
+                    self.assertNotIn(phrase, text)
+
+    def test_saas_every_button_states_the_terms_and_self_serve_meets_no_sales_call(self):
+        top = self.SAAS.read_text(encoding="utf-8").split("## Homepage")[0]
+        rule = top.partition("**Terms under the button.**")[2].split("\n- ")[0]
+        for word in ("free", "price", "card", "leave"):
+            self.assertIn(word, rule)
+        self.assertRegex(top, r"\| `Sign up alone` \|[^\n]*\| A sales call before the trial \|")
+
+    def test_saas_sign_up_page_is_a_form_and_plan_buttons_stay_one_action(self):
+        sections = self.part(self.SAAS, "Sign-up or trial start", "Sections")
+        self.assertIn("No menu", sections)
+        self.assertNotIn("(deck ", sections)
+        pricing = self.entry(self.SAAS, "Pricing")
+        for said in ("same words", "that plan chosen", "how it is billed"):
+            self.assertIn(said, pricing)
+
+    def test_saas_no_check_asks_for_false_urgency(self):
+        for row in self.rows(self.CHECKS[0]):
+            if re.search(r"crossed|countdown|timer", row[0], re.I):
+                self.assertRegex(row[0], r"true|real", row[0])
+
+    def test_bookings_first_screen_and_booking_order(self):
+        home = self.entry(self.BOOKINGS, "Homepage").lower()
+        for word in ("what", "where", "for whom", "next date", "without scrolling"):
+            self.assertIn(word, home)
+        sections = self.part(self.BOOKINGS, "Booking or enrolment page", "Sections")
+        names = [n.lower() for n in re.findall(r"(?m)^\d+\. \*\*([^*]+)\*\*", sections)]
+        at = [next((i for i, n in enumerate(names) if w in n), -1) for w in ("date", "people", "details", "pay")]
+        self.assertNotIn(-1, at, names)
+        self.assertEqual(at, sorted(at))
+
+    def test_bookings_terms_and_full_dates_stand_at_the_button(self):
+        self.assertIn("cancel", self.entry(self.BOOKINGS, "Offer page").lower())
+        booking = self.entry(self.BOOKINGS, "Booking or enrolment page").lower()
+        for said in ("cancel", "beside", "no account", "waiting list", "next date"):
+            self.assertIn(said, booking)
+        self.assertRegex(self.entry(self.BOOKINGS, "Rates").lower(), r"compulsory [^.]*(inside|in) the (shown )?price")
+
+    def test_bookings_checks_hold_the_rules_that_matter(self):
+        for page_type, said in (("Homepage", "next date"), ("Offer page", "cancel"), ("Rates", "compulsory"),
+                                ("Booking or enrolment page", "cancel"), ("Booking or enrolment page", "account"),
+                                ("Booking or enrolment page", "can still be booked")):
+            with self.subTest(page=page_type, said=said):
+                self.assertIn(said, self.checks_of(self.CHECKS[1], page_type))
 
 
 if __name__ == "__main__":

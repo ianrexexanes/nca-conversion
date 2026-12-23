@@ -43,7 +43,7 @@ Scores stay comparable. An audit of a page with no model still produces the same
 
 Score sheets keep their format. A 0.4.1 sheet still passes `score.py` and still goes to `/nca-conversion:cro compare`, which compares two audits only within one mode, one method and one set of anchors, as before. The plugin version recorded in a new sheet comes from the manifest's `version`, which is still 0.4.1 until 0.5.0 is released.
 
-One pair needs care: a before from 0.4.x and an after from 0.5.0 of a page whose row names a business model. 0.5.0 reads such a page with its model's layout in mind, so set the two side by side and do not read the difference in score as a change.
+One pair needs care: a homepage whose row names a business model, or a D2C product page audited as `landing`, with a before from 0.4.x and an after from 0.5.0. 0.5.0 scores some lines of such a page with its model's layout in mind, so set the two side by side and do not read the difference in score as a change.
 
 ## Checklist
 

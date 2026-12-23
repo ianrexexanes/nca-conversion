@@ -16,7 +16,7 @@ On every page here:
 - **Header.** Logo, menu, button, and a phone number to tap where the business takes calls; it stays on screen on phones. `page.role` is `homepage` for the homepage and `service` for every other page.
 - **Closer.** The hero again in small: three to five bullets, one proof, the button, no new argument.
 - **Price.** A shown price stays beside the button.
-- **Scarcity.** Places left, closing dates and early prices appear only when true and current. A real season or booking window may be named.
+- **Scarcity.** Places left, closing dates and early prices appear only when true and current.
 - **Proof and photos.** Proof names something the reader can check. People, rooms and work are real, never stock.
 - **Block count.** The deck check warns outside four to eight value blocks. Where a page's content needs another number, report the warning, and never pad or drop a block for it.
 - **Gaps.** `[NEEDED: <what>]`, never made up.
@@ -83,7 +83,7 @@ Keep what is included, the dates and the price open on the page, never behind a 
 2. **The offer and its facts** (deck `hero`; playbooks Hero and CTA; register medium). Name and gain; dates, length, level or suitability, group size, place and language; price and what it includes; the button, with the cancelling rule in one line under it. For a stay: arrival and departure times and how many people the room takes. For a treatment: who pays, such as insurance, and whether a referral is needed.
 3. **Proof** (deck `proof`; playbook Proof; register high). Reviews of this offer.
 4. **What it is like** (deck `value`; playbook Solution; register low). The session, day or stay in order, with photos of this offer.
-5. **Dates** (deck `value`, the next blocks; playbook Value stack; register high). Fixed dates are listed, each with its time and price. Open times and stays give the opening days or seasons, how long one lasts and the price, per night for a stay, and the button opens the calendar. Places left only when true. A full date offers the waiting list or the next one.
+5. **Dates** (deck `value`, the next blocks; playbook Value stack; register high). Fixed dates are listed, each with its time and price. Open times and stays give the opening days or seasons and the price, per night for a stay, and how long it lasts where that is fixed. Places left only when true. A full date offers the waiting list or the next one.
 6. **Before you come** (deck `value`, the next block; playbook Solution; register low). What to bring or wear, what costs extra and how to get there.
 7. **Who you will be with** (deck `team`; playbook Team; register medium). Where a person delivers the offer: the teacher, host, guide or practitioner, by name, with a photo. A room, table or ticket leaves this section out.
 8. **FAQ** (deck `faq`; playbooks FAQ and Objections; register medium). Beginners or first visits, access needs, late arrival, and the full terms for changing and cancelling.
@@ -116,7 +116,7 @@ Every price lives here, on one page.
 1. **Header** (deck `header`; playbook Header; register low). As on the homepage.
 2. **What it costs** (deck `hero`; playbooks Hero and CTA; register medium). What the price includes, the price from, and the button to the dates.
 3. **Proof** (deck `proof`; playbook Proof; register high). A review that speaks of value for the money.
-4. **The price list** (deck `value`, one block for each group of offers; playbook Value stack; register high). Each price shown without a click, with what it includes and a text link to book it.
+4. **The price list** (deck `value`, one block for each group of offers; playbook Value stack; register high). Each price shown without a click, or a price from where it changes by date, with what it includes and a text link to book it.
 5. **What changes the price** (deck `value`, the next block; playbook Value stack; register high). Season, group, member and child prices, optional extras and deposits. Compulsory fees are inside the shown price, never added later.
 6. **Packages side by side** (deck `compare`; playbook Compare; register high). Only when visitors weigh packages against each other: matching columns, the one to recommend marked. Clearly different packages stack.
 7. **FAQ** (deck `faq`; playbooks FAQ and Objections; register medium). Deposit, balance date, payment methods, refunds and vouchers.
@@ -142,7 +142,7 @@ Every price lives here, on one page.
 
 1. **Header** (deck `header`; playbook Header; register low). As on the homepage.
 2. **What people say** (deck `hero`; playbooks Hero and CTA; register medium). A headline on what people gained, the score with its count and review site, the button to the dates.
-3. **Reviews by offer** (deck `proof`; playbook Proof; register high). Real, dated reviews with names, sorted by offer, each with a short headline and a link to where it was given, laid out in the open. A poor one stays, with the business's reply beneath. Each group ends in a text link to its dates.
+3. **Reviews by offer** (deck `proof`; playbook Proof; register high). Real, dated reviews with names, sorted by offer, each with a short headline and a link to where it was given, laid out in the open. A poor one stays, with the business's reply beneath. Each group ends in a text link to its dates, term or voucher.
 4. **FAQ** (deck `faq`; playbook FAQ; register medium). Who can review, whether words are edited and how to leave one.
 5. **Closer** (deck `closer`; playbooks Closer and CTA; register high). One short review and the next date.
 

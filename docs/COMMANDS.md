@@ -71,7 +71,7 @@ Goes to the `offer-architect` skill.
 
 Writes the page's copy deck, section by section in page order, with the hero in three variants. Needs a Conversion Brief; with none, or with the page marked "mode pending: keyword research", it writes nothing and names `research`. Asks once for what the brief lacks.
 
-The page's row in the brief picks the layout: business model, then buying path, then page type. The SaaS and bookings layouts are a beta. With a `pending` business model or no row, the general layouts are used. The row's page goal is what the page's main button works toward; temperature sizes the first ask.
+The page's row in the brief picks the layout: business model, then buying path, then page type. The SaaS and bookings layouts are a beta. With a `pending` business model or no row, the general layouts are used. A page whose layout entry names no deck section, such as a cart, a checkout, a sign-up screen or a booking page, gets a page plan and no copy deck. The row's page goal is what the page's main button works toward; temperature sizes the first ask.
 
 Writes a copy deck in the project folder, named Copy Deck with the page name and the date. `deck_check.py` checks it.
 

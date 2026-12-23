@@ -5,8 +5,8 @@
 **Fixture location note (R2):** the brief specified `evals/audit-could-not-check/fixtures/`. The
 fixture lives at `evals/manual/fixtures/planted.html` instead, so the whole manual suite is
 self-contained in one directory a person can open without hopping between two eval trees. Moving
-it back when automated evals become available takes two commands — `git mv` does not create a
-missing destination parent on its own:
+it back when these cases are rewritten in that format takes two commands, because `git mv` does
+not create a missing destination parent on its own:
 
 ```
 mkdir -p evals/audit-could-not-check

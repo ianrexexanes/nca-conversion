@@ -1423,7 +1423,8 @@ class BuyingPathTests(unittest.TestCase):
         self.assertIn("a page with no answer is asked, never guessed", r)
 
     def test_kickoff_skips_business_question_for_a_filled_row(self):
-        self.assertIn("Skipped for a page whose brief row is already filled.", self.kickoff_item(3))
+        self.assertIn("Skipped for a page whose brief row already holds a business model and a buying path; a `pending` value "
+                      "is asked again.", self.kickoff_item(3))
 
     def test_buying_path_is_not_the_path_to_the_page(self):
         s = flat(section(template, "Business model and buying path"))
@@ -1479,7 +1480,7 @@ class BuyingPathReadersTests(unittest.TestCase):
         s = flat(section(cpa_skill(), "The page's row in the brief"))
         for part in ("ASK-PATH MISMATCH", "\"Fix now\"", "whenever the row's buying path is not `pending`",
                      "whatever the business model", "changes no factor score",
-                     "the page's primary ask, the row's buying path and, as what to ask for instead, the page goal the brief template's defaults table sets for that path",
+                     "the page's primary ask, the row's buying path and, as what to ask for instead, the page goal the defaults table in `../audience-research/assets/conversion-brief-template.md` sets for that path",
                      "never the row's Page goal cell", "a call or demo ask is filed", "HIGH RISK label",
                      "A cold page that first asks for a smaller step toward the path's goal is not a mismatch"):
             self.assertIn(part, s)
@@ -1505,7 +1506,7 @@ class BuyingPathReadersTests(unittest.TestCase):
     def test_cro_audit_flags_ask_path_mismatch(self):
         s = flat(audit_step(1))
         for part in ("ASK-PATH MISMATCH", "under Fix now", "changes no factor score", "`Tender or committee`",
-                     "defaults table sets for that path, never the row's Page goal cell",
+                     "defaults table in `${CLAUDE_PLUGIN_ROOT}/skills/audience-research/assets/conversion-brief-template.md` sets for that path, never the row's Page goal cell",
                      "buying path is not `pending`", "is not a mismatch"):
             self.assertIn(part, s)
         self.assertIn("audited exactly as in 0.4.1", s)
@@ -3039,6 +3040,9 @@ class OpenSourceFilesTests(unittest.TestCase):
         self.assertIn("Contributor Covenant", text)
 
 
+BUYING_PATHS = ("On the spot", "Sign up alone", "Book a date", "Through a salesperson", "Tender or committee", "pending")
+
+
 def assert_layout_entries(case, path, names):
     """Each `## <name>` entry of a per-model layout file holds LAYOUT_PARTS in order, numbered section lines and a source link."""
     for name in names:
@@ -3052,6 +3056,7 @@ def assert_layout_entries(case, path, names):
             for line in re.findall(r"(?m)^\d+\. .*$", section(entry, "Sections")):
                 case.assertRegex(line, r"register (low|medium|high)\b")
             case.assertRegex(section(entry, "Sources"), r"\]\([^)]*docs/playbook/")
+            case.assertRegex(section(entry, "Buying-path variants"), r"(?m)^- \*\*`(%s)`\*\*" % "|".join(BUYING_PATHS))
 
 
 def github_slug(heading):
@@ -3132,7 +3137,9 @@ class B2BLayoutTests(unittest.TestCase):
 
     def test_skills_do_not_name_sources(self):
         names = ("Thrill" + "X", "Thrill" + " X", r"\bAr" + r"sh\b", "Sanwar" + "wala",
-                 "Tio" + "zon", r"\bEr" + r"rol\b")
+                 "Tio" + "zon", r"\bEr" + r"rol\b",
+                 r"(?-i:\bDirect" + r"ive\b)", "Direct" + "ive ?Consult" + "ing", "Hawk" + "SEM",
+                 "Marketing" + "Sherpa", "Website " + "Architect")
         pattern = re.compile("|".join(names), re.I)
         for path in sorted((ROOT / "skills").rglob("*")):
             if path.is_file() and "__pycache__" not in path.parts:
@@ -3320,7 +3327,7 @@ class ModelCheckTests(unittest.TestCase):
                      "conversion-page-build/references/page-types-<model>.md",
                      "When the model is `pending`, the page has no row", "conversion-page-build/references/page-types.md`"):
             self.assertIn(part, hero_step)
-        self.assertIn("It wins over the type above", hero_step)
+        self.assertIn("That wins over the type above", hero_step)
         page_text = read("skills", "cro", "references", "page.md")
         page_step = step_of(page_text, 2)
         for part in ("names a business model other than `pending`", "page-types-<model>.md", "For every other page",
@@ -3452,13 +3459,26 @@ class BetaModelTests(unittest.TestCase):
         for check in found:
             self.assertRegex(check, r"\b(is|are) (real|true)\b", check)
 
-    def test_beta_layouts_have_the_path_table_and_page_roles(self):
+    NEVER_FOR_A_COMMITTEE = {"page-types-b2b-services.md": "A cold call booking",
+                             "page-types-ecommerce.md": "A cold call booking",
+                             "page-types-saas.md": "A cold demo booking",
+                             "page-types-bookings.md": "Places-left pressure on the buyer"}
+
+    def test_every_layout_has_the_path_table(self):
+        layouts = sorted(BUILD_REFERENCES.glob("page-types-*.md"))
+        self.assertEqual({p.name for p in layouts}, set(self.NEVER_FOR_A_COMMITTEE))
+        for path in layouts:
+            table = section(path.read_text(encoding="utf-8"), "What the page asks for, by buying path")
+            rows = {r[0].strip("`"): r for r in table_rows(table)}
+            for value in BUYING_PATHS:
+                with self.subTest(file=path.name, value=value):
+                    self.assertIn(value, rows)
+            with self.subTest(file=path.name, cell="Never"):
+                self.assertEqual(rows.get("Tender or committee", [""])[-1], self.NEVER_FOR_A_COMMITTEE[path.name])
+
+    def test_beta_layouts_have_the_page_roles(self):
         for path in self.LAYOUTS:
             text = path.read_text(encoding="utf-8")
-            for value in ("Sign up alone", "Through a salesperson", "Tender or committee", "Book a date",
-                          "On the spot", "pending"):
-                with self.subTest(file=path.name, value=value):
-                    self.assertRegex(text, r"(?m)^\| `%s` \|" % value)
             with self.subTest(file=path.name):
                 self.assertIn("`page.role` is `homepage` for the homepage and `service` for every other page", flat(text))
 
@@ -3484,7 +3504,7 @@ class BetaModelTests(unittest.TestCase):
     def test_bookings_checks_ask_no_person_where_none_delivers(self):
         offer = [r for r in self.rows(self.CHECKS[1]) if r[1] == "Offer page"]
         self.assertTrue([r for r in offer if r[0].startswith("Where a person delivers the offer")])
-        self.assertTrue([r for r in offer if r[0] == "The price stands beside the booking button."])
+        self.assertTrue([r for r in offer if r[0] == "Where the price is public, it stands beside the booking button."])
 
     def test_sign_up_form_rule_does_not_cite_marketingsherpa(self):
         text = read("docs", "playbook", "homepage.md")
@@ -3501,8 +3521,11 @@ class BetaModelTests(unittest.TestCase):
 
     def test_bookings_first_screen_and_booking_order(self):
         home = self.entry(self.BOOKINGS, "Homepage").lower()
-        for word in ("what", "where", "for whom", "next date", "without scrolling", "dates"):
+        for word in ("what", "where", "for whom", "next date", "without scrolling"):
             self.assertIn(word, home)
+        first_screen = next(l for l in self.part(self.BOOKINGS, "Homepage", "Sections").splitlines()
+                            if "**First screen**" in l)
+        self.assertIn("button to the dates", first_screen)
         sections = self.part(self.BOOKINGS, "Booking or enrolment page", "Sections")
         names = [n.lower() for n in re.findall(r"(?m)^\d+\. \*\*([^*]+)\*\*", sections)]
         at = [next((i for i, n in enumerate(names) if w in n), -1) for w in ("date", "people", "details", "pay")]
@@ -3523,6 +3546,156 @@ class BetaModelTests(unittest.TestCase):
                                 ("Booking or enrolment page", "can still be booked")):
             with self.subTest(page=page_type, said=said):
                 self.assertIn(said, self.checks_of(self.CHECKS[1], page_type))
+
+
+class BranchReviewTests(unittest.TestCase):
+    """What the review of the whole 0.5.0 branch found: the buying path on any page, pages without a deck, small gaps."""
+
+    CHECK_REFS = ModelCheckTests.REFS
+
+    def step(self, name, n):
+        return step_of(read("skills", "cro", "references", name), n)
+
+    def bookings_line(self, entry, start):
+        sections = section(md_section(BetaModelTests.BOOKINGS, "## " + entry), "Sections")
+        return next(l for l in sections.splitlines() if start in l)
+
+    def check_cells(self, name):
+        return [r[0] for r in table_rows(read("skills", "conversion-page-audit", "references", name))]
+
+    def test_step_1_takes_the_action_from_the_buying_path(self):
+        for name in ("hero.md", "page.md"):
+            with self.subTest(file=name):
+                step = self.step(name, 1)
+                self.assertIn("Business model and buying path, where the brief has it", step)
+                self.assertIn("the one action the page asks for, unless the page's row names a buying path other than "
+                              "`pending`: the path sets it then", step)
+
+    def test_hero_step_2_reads_the_variant_line_and_the_ask_table(self):
+        step = self.step("hero.md", 2)
+        for said in ("its section line for the deck's `hero`, and its Buying-path variants line for the row's path, say "
+                     "what the hero holds and whether it holds a form",
+                     "an entry that names a form in neither line gets no form hero",
+                     "says what the button asks for on every page of that model, a landing page without an entry of its "
+                     "own included",
+                     "the file has no entry for the page type,", "page-types.md` says what the hero holds"):
+            with self.subTest(said=said):
+                self.assertIn(said, step)
+
+    def test_page_step_2_keeps_the_ask_on_pages_without_an_entry(self):
+        step = self.step("page.md", 2)
+        other = step.partition("For every other page")[2]
+        self.assertIn("The row's buying path still sets what the button asks for there.", other)
+
+    def test_screen_entries_name_no_deck_section(self):
+        screens = {"page-types-ecommerce.md": ("Collection page", "Cart", "Checkout", "Thank-you and post-purchase"),
+                   "page-types-saas.md": ("Sign-up or trial start",),
+                   "page-types-bookings.md": ("Booking or enrolment page",)}
+        for path in sorted(BUILD_REFERENCES.glob("page-types-*.md")):
+            for name in re.findall(r"(?m)^## (.+)$", path.read_text(encoding="utf-8")):
+                lines = re.findall(r"(?m)^\d+\. .*$", section(md_section(path, "## " + name), "Sections"))
+                if not lines:
+                    continue
+                with self.subTest(file=path.name, entry=name):
+                    with_deck = sum("(deck `" in l for l in lines)
+                    self.assertEqual(with_deck, 0 if name in screens.get(path.name, ()) else len(lines))
+
+    def test_page_writes_a_page_plan_where_there_is_no_deck(self):
+        step = self.step("page.md", 2)
+        for said in ("When none of that entry's lines names a deck section",
+                     "write a page plan from those lines instead",
+                     "`<project folder>/<Page> \u2014 Page Plan \u2014 <YYYY-MM-DD>.md`", "skip steps 3 to 12"):
+            with self.subTest(said=said):
+                self.assertIn(said, step)
+        self.assertLess(step.find("take the sections and their order"), step.find("When none of that entry's lines"))
+        self.assertIn("page plan and no copy deck", flat(section(read("docs", "COMMANDS.md"), "`page <brief>`")))
+
+    def test_page_step_2_names_the_shop_landing_entry(self):
+        self.assertIn('a shop\'s paid-ad landing page takes the "Ad-to-landing-page match" entry',
+                      self.step("page.md", 2))
+
+    def test_not_a_problem_rows_stay(self):
+        pinned = {"checks-b2b-services.md": ("A technical or conservative page", "A second hero button",
+                                             "A quieter push to act", "For a sale through a salesperson",
+                                             "A qualifying question"),
+                  "checks-ecommerce.md": ("Express payment buttons", "A second hero button", "Many routes into",
+                                          "A product page with no cross-sells", "A product page with no separate")}
+        for name, starts in pinned.items():
+            rows = [r for r in table_rows(read("skills", "conversion-page-audit", "references", name))
+                    if len(r) == 5 and r[3] == "Not a problem"]
+            for start in starts:
+                with self.subTest(file=name, row=start):
+                    self.assertTrue([r for r in rows if r[0].startswith(start)])
+
+    def test_tender_page_may_offer_its_file_without_a_form(self):
+        self.assertIn("Unless buyers book, pay or download on the page, warm or search visitors find a short form in "
+                      "the first screen.", self.check_cells("checks-b2b-services.md"))
+
+    def test_the_defaults_table_has_its_place(self):
+        template_path = "skills/audience-research/assets/conversion-brief-template.md"
+        for path, link in (("skills/conversion-page-audit/SKILL.md",
+                            "../audience-research/assets/conversion-brief-template.md"),
+                           ("skills/conversion-page-audit/references/audit-framework.md",
+                            "../../audience-research/assets/conversion-brief-template.md"),
+                           ("skills/cro/references/audit.md", "${CLAUDE_PLUGIN_ROOT}/" + template_path)):
+            with self.subTest(file=path):
+                self.assertIn("the defaults table in `%s`" % link, flat(read(path)))
+                if not link.startswith("$"):
+                    self.assertEqual(((ROOT / path).parent / link).resolve(), (ROOT / template_path).resolve())
+
+    def test_kickoff_asks_a_pending_value_again(self):
+        self.assertIn("Skipped for a page whose brief row already holds a business model and a buying path; a `pending` "
+                      "value is asked again.", flat(read("skills", "cro", "references", "kickoff.md")))
+
+    def test_compare_explains_the_model_layout_change(self):
+        lines = read("skills", "cro", "references", "compare.md").splitlines()
+        at = next(i for i, l in enumerate(lines) if "`Anchors changed in 0.3.0`" in l)
+        self.assertIn("Not printed by the script: a homepage whose brief row names a business model, or a D2C product "
+                      "page audited as `landing`, with a before from 0.4.x or from before the page had that row.",
+                      lines[at + 1])
+        self.assertIn("so read the two side by side, never as a change.", lines[at + 1])
+
+    def test_bookings_layout_small_points(self):
+        text = BetaModelTests.BOOKINGS.read_text(encoding="utf-8")
+        self.assertNotIn("booking window may be named", text)
+        dates = self.bookings_line("Offer page", "**Dates**")
+        self.assertIn("Open times and stays give the opening days or seasons and the price, per night for a stay, and "
+                      "how long it lasts where that is fixed.", dates)
+        self.assertNotIn("opens the calendar", dates)
+        self.assertIn("Each price shown without a click, or a price from where it changes by date",
+                      self.bookings_line("Rates", "**The price list**"))
+        self.assertIn("Each group ends in a text link to its dates, term or voucher.",
+                      self.bookings_line("Reviews", "**Reviews by offer**"))
+
+    def test_saas_layout_small_points(self):
+        text = flat(BetaModelTests.SAAS.read_text(encoding="utf-8"))
+        self.assertIn("**Product on view.** A real screen (for a developer tool, real code counts as one) or a short "
+                      "silent clip, never stock or an invented screen.", text)
+        self.assertIn("the form asks only what is needed to prepare this buyer's item; data sheets are links.", text)
+
+    def test_beta_check_rows_small_points(self):
+        rows = {"checks-bookings.md": (
+                    "Photos of the place and the people are the business's own, not stock pictures.",
+                    "Where the price is public, it stands beside the booking button.",
+                    "Where the booking has a price, the total with any deposit shows before the visitor commits."),
+                "checks-saas.md": (
+                    "Where no card is needed, the note saying so has the true rating or user count beside it, if the "
+                    "business has one.",
+                    "Where there are several plans, one is marked as recommended and looks different.",
+                    "Where a shorter and a yearly plan are both sold, both are in view or one switch away.",
+                    "The page says who reads the form and when the sender hears back.")}
+        for name, checks in rows.items():
+            for check in checks:
+                with self.subTest(file=name, check=check):
+                    self.assertIn(check, self.check_cells(name))
+        self.assertIn("[no stock team](../../../docs/playbook/about.md#replace-stock-photos-with-your-real-staff)",
+                      read("skills", "conversion-page-audit", "references", "checks-saas.md"))
+
+    def test_build_skill_layout_paragraph_is_wrapped(self):
+        text = read("skills", "conversion-page-build", "SKILL.md")
+        paragraph = "**The brief's row" + text.partition("**The brief's row")[2].partition("\n\n")[0]
+        for line in paragraph.splitlines():
+            self.assertLessEqual(len(line), 110, line)
 
 
 class ReadmeCreditsTests(unittest.TestCase):

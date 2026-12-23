@@ -22,7 +22,7 @@ On every page here:
   follows or what decides it, whether a card is needed and how to leave.
 - **Header.** Logo, a short menu with Pricing (plus Docs for a developer tool), the button and a quiet "Log in" text link. `page.role` is
   `homepage` for the homepage and `service` for every other page, which all keep the menu.
-- **Product on view.** A real screen, a short silent clip or, for a developer tool, real code; never stock or an invented screen.
+- **Product on view.** A real screen (for a developer tool, real code counts as one) or a short silent clip, never stock or an invented screen.
 - **Closer.** The hero in small: three to five bullets, one proof, the button.
 - **Proof.** It names a person, company, review platform or document the reader can check.
 - **Truth.** Counts, ratings, limits, deadlines and old prices appear only when true and current.
@@ -193,7 +193,7 @@ A screen in the product. `form-and-signup-audit.md` in the conversion-page-audit
 ### Buying-path variants
 
 - **`Through a salesperson`**: the screen is the call request: name, work email and only what sales needs before replying. It says who answers and when.
-- **`Tender or committee`**: the form asks only for what must be made for this buyer; data sheets are links.
+- **`Tender or committee`**: the form asks only what is needed to prepare this buyer's item; data sheets are links.
 - **`Book a date`**: the calendar takes the form's place.
 - **`On the spot`**: payment joins the fields, with the total, the billing period, the renewal and how to cancel beside the pay button.
 

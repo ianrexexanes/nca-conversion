@@ -170,6 +170,7 @@ class MainTests(PrivacyCheckTestCase):
         self.assertEqual(self.run_main([str(clean)]), (0, ""))
         code, out = self.run_main([str(dirty)])
         self.assertEqual((code, out), (1, f"{dirty}:1: EMAIL: {ADDRESS}\n"))
+        self.assertEqual(self.stderr, "check_privacy: 1 hit(s); fix the file\n")
 
     def test_main_exits_2_on_a_malformed_allowlist(self):
         clean = self.write("clean.md", "Nothing private here.\n")

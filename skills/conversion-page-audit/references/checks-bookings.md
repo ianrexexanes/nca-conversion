@@ -11,7 +11,7 @@ Priority is Impact/Cost, each from 1 (low) to 3 (high). Start with high impact a
 | Check | Page type | Priority (Impact/Cost) | Report section | Source |
 | --- | --- | --- | --- | --- |
 | Places left, closing dates and early prices shown are true and current. | General | 3/1* | Could not check | [true scarcity only](../../../docs/playbook/psychology.md#skip-countdown-timers-fake-stock-and-other-cheap-tricks) |
-| Photos show the place and the people the visitor will meet, not stock pictures. | General | 3/2* | Fix now | [real photos](../../../docs/playbook/design-hierarchy.md#show-your-real-team-instead-of-stock-photos) |
+| Photos of the place and the people are the business's own, not stock pictures. | General | 3/2* | Fix now | [real photos](../../../docs/playbook/design-hierarchy.md#show-your-real-team-instead-of-stock-photos) |
 | Where the business takes calls, a phone number to tap stays in view on phones. | General | 2/1* | Test, don't guess | [phone in reach](../../../docs/playbook/landing-page.md#keep-a-slim-top-bar-with-a-sticky-button-and-a-phone-number) |
 | A real season or booking window named near the button is normal for a consumer offer. | General | 2/1* | Not a problem | [true urgency](../../../docs/playbook/conflicts.md#urgency-and-scarcity-beside-the-button) |
 | The first screen says what can be booked, where and for whom. | Homepage | 3/1* | Fix now | [clear in seconds](../../../docs/playbook/homepage.md#say-who-you-are-what-you-offer-and-what-the-visitor-gains-in-five-seconds) |
@@ -20,7 +20,7 @@ Priority is Impact/Cost, each from 1 (low) to 3 (high). Start with high impact a
 | Each kind of offer has its own block with a link to its own page. | Homepage | 3/2* | Fix now | [a page per offer](../../../docs/playbook/service-page.md#give-each-service-location-course-and-industry-its-own-page) |
 | Where taking part is the point, photos show people doing it. | Homepage | 3/2* | Test, don't guess | [experience photos](../../../docs/playbook/design-hierarchy.md#fill-the-page-with-photos-of-people-having-the-experience) |
 | Booking is shown as three or four steps, from choosing a date to arriving. | Homepage | 2/1* | Test, don't guess | [how it works](../../../docs/playbook/homepage.md#explain-how-it-works-in-three-or-four-simple-steps) |
-| The price stands beside the booking button. | Offer page | 3/1 | Fix now | [price by button](../../../docs/playbook/landing-page.md#show-the-price-next-to-the-main-button-and-make-it-prominent) |
+| Where the price is public, it stands beside the booking button. | Offer page | 3/1 | Fix now | [price by button](../../../docs/playbook/landing-page.md#show-the-price-next-to-the-main-button-and-make-it-prominent) |
 | When it runs and what it costs are open on the page, not behind a tab or fold-out. | Offer page | 3/1* | Fix now | [details in view](../../../docs/playbook/service-page.md#keep-the-details-of-a-bookable-offer-in-view-on-its-page) |
 | The page says who the offer suits, such as the level or experience needed. | Offer page | 3/1* | Fix now | [name the audience](../../../docs/playbook/landing-page.md#make-the-page-name-its-audience) |
 | Everything the price includes, and what costs extra, is listed. | Offer page | 3/1* | Fix now | [list what's included](../../../docs/playbook/landing-page.md#spell-out-everything-a-high-priced-offer-includes) |
@@ -39,7 +39,7 @@ Priority is Impact/Cost, each from 1 (low) to 3 (high). Start with high impact a
 | A review platform's badge links to that platform in a new tab. | Reviews | 2/1* | Fix now | [checkable badge](../../../docs/playbook/conflicts.md#whether-review-source-marks-link-out-to-the-platform) |
 | Easy choices such as the date come before any personal details. | Booking or enrolment page | 3/1* | Fix now | [easy fields first](../../../docs/playbook/contact-and-forms.md#order-fields-from-easiest-to-most-sensitive) |
 | The cancelling terms stand beside the button that books or pays. | Booking or enrolment page | 3/1* | Fix now | [reassurance by button](../../../docs/playbook/landing-page.md#put-reassurance-directly-under-the-main-button) |
-| The total, with any deposit, is shown before the visitor commits. | Booking or enrolment page | 3/2 | Fix now | [summary before paying](../../../docs/playbook/cart-and-checkout.md#show-a-clear-order-summary-right-before-the-shopper-commits) |
+| Where the booking has a price, the total with any deposit shows before the visitor commits. | Booking or enrolment page | 3/2 | Fix now | [summary before paying](../../../docs/playbook/cart-and-checkout.md#show-a-clear-order-summary-right-before-the-shopper-commits) |
 | Each date shows whether it can still be booked, so a full one is seen before it is picked. | Booking or enrolment page | 3/2 | Fix now | [show availability](../../../docs/playbook/landing-page.md#show-shipping-extra-charges-and-availability-near-the-main-button) |
 | A failed submit keeps what the visitor typed. | Booking or enrolment page | 3/2 | Could not check | [keep typed input](../../../docs/playbook/cart-and-checkout.md#save-what-shoppers-typed-and-do-not-make-them-start-over-on-an-error) |
 | Booking or enrolling works without creating an account. | Booking or enrolment page | 3/3 | Fix now | [no account needed](../../../docs/playbook/cart-and-checkout.md#allow-guest-purchases-and-let-returning-customers-log-in) |

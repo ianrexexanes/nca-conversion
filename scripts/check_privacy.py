@@ -143,7 +143,7 @@ def main(argv: list[str]) -> int:
     for hit in hits:
         print(hit.removeprefix(prefix))
     if hits:
-        print(f"check_privacy: {len(hits)} hit(s); fix the file, or allow a test fixture in scripts/privacy_allowlist.txt",
+        print(f"check_privacy: {len(hits)} hit(s); fix the file",
               file=sys.stderr)
     return 1 if hits else 0
 

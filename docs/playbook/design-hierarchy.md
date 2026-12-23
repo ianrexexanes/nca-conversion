@@ -2,7 +2,7 @@
 
 How to rank what a visitor sees first, and how layout, spacing, type, colour, images and mobile design support the sale. Rules are grouped by business model.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 ## All business models
 
@@ -505,6 +505,7 @@ Sources:
 - ThrillX, "Give me 8 mins, and I’ll increase your conversion rate by 176%": [04:39](https://youtu.be/Rl-Tx58lDu0?t=279)
 - ThrillX, "aesthetic landing page blueprint [for leads + conversions]": [11:29](https://youtu.be/usNJksomiYk?t=689)
 - ThrillX, "32 Landing Page Tricks To Get More Leads INSTANTLY": [11:33](https://youtu.be/y2BWcqdH7bA?t=693)
+- MarketingSherpa: [a tested redesign of a software product page](https://marketingsherpa.com/article/case-study/conversion-optimization-B2B)
 
 ### Show your real team instead of stock photos
 

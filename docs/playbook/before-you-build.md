@@ -2,7 +2,7 @@
 
 Research, discovery questions and audits to settle before you design or rebuild a page. It covers the goal, the audience, the offer, the traffic, the client conversation and the numbers you check first.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 ## All business models
 

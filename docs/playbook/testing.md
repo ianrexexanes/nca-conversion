@@ -2,7 +2,7 @@
 
 How to find out what is wrong with a page and how to test fixes: analytics, heatmaps and recordings, user tests, A/B test method, and what to measure. Many figures here are one speaker's own numbers, so treat them as examples, not benchmarks.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 ## All business models
 

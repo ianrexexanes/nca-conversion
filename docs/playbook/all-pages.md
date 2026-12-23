@@ -2,7 +2,7 @@
 
 Rules that hold on every page of a site: headlines and copy basics, page jobs and order, navigation, calls to action, speed and the footer. Store-specific items such as search, the cart widget and the footer links sit under D2C e-commerce.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 Proof, visual design, buyer psychology and testing have their own files: [social-proof.md](social-proof.md), [design-hierarchy.md](design-hierarchy.md), [psychology.md](psychology.md) and [testing.md](testing.md).
 

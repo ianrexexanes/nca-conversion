@@ -2,7 +2,7 @@
 
 Rules for the product pages of online stores: the first screen, the buy box, price and savings, bundles, the gallery, the description and the proof around them. Rules that hold for every offer type come first.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 Proof, visual design, buyer psychology and testing have their own files: [social-proof.md](social-proof.md), [design-hierarchy.md](design-hierarchy.md), [psychology.md](psychology.md) and [testing.md](testing.md).
 
@@ -623,3 +623,11 @@ The founder of one software group says the same team improved its websites first
 Sources:
 
 - ThrillX, "ThrillX Reviews - Vendisys Client Success Story": [01:54](https://youtu.be/17IuwsYFPDw?t=114)
+
+### Show what the product connects to and how it guards data
+
+On a software product page, list the tools it works with and sum up in plain words how customer data is protected. Buyers weighing a switch worry about both, often late in their decision. Skip the list when the product stands alone, and only claim safeguards you can document.
+
+Sources:
+
+- Directive: [what late stage software buyers check on a product page](https://directiveconsulting.com/blog/blog-b2b-conversion-rate-optimization-guide/)

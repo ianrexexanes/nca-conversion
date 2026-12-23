@@ -2,7 +2,7 @@
 
 Rules for pages that sell a service, course or location offer, from the first screen down to the closing section. Many apply to any page a visitor can land on.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 Proof, visual design, buyer psychology and testing have their own files: [social-proof.md](social-proof.md), [design-hierarchy.md](design-hierarchy.md), [psychology.md](psychology.md) and [testing.md](testing.md).
 
@@ -429,3 +429,11 @@ The word shifts the visitor's thinking to what they gain. One speaker reports th
 Sources:
 
 - ThrillX, "The Psychology of $100M Websites": [04:56](https://youtu.be/bqe-Dl2iPaI?t=296)
+
+### Keep the details of a bookable offer in view on its page
+
+Lay out what the visitor gets, when it runs and what it costs straight on the page. Anything tucked behind a tab or a fold-out has to be opened before it can persuade, and many people never open it. Side questions that only some visitors have can still sit in a fold-out list.
+
+Sources:
+
+- The Website Architect, "Web Design Throwback: My First Websites, My Biggest Mistakes": [14:23](https://youtu.be/YScP07kDpus?t=863)

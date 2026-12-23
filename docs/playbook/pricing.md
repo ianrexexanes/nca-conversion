@@ -2,7 +2,7 @@
 
 Rules for pricing pages, price sections and the offer around the price. It covers how to present plans, bonuses and guarantees so the price feels fair.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 Proof, visual design, buyer psychology and testing have their own files: [social-proof.md](social-proof.md), [design-hierarchy.md](design-hierarchy.md), [psychology.md](psychology.md) and [testing.md](testing.md).
 
@@ -139,6 +139,14 @@ Sources:
 
 - ThrillX, "Microsoft Clarity COMPLETE Tutorial in 2026 to Skyrocket Conversions": [22:27](https://youtu.be/W03ewS6PLEs?t=1347)
 
+### Let visitors pick a plan first and put feature detail further down
+
+Treat the pricing page as the place to choose a plan, so lead with the plans and their buttons. Readers who need more before paying can scroll to a fuller feature breakdown underneath. If one feature is what separates two plans, name it on the plan itself.
+
+Sources:
+
+- HawkSEM: [a pricing page seen as a landing page](https://hawksem.com/blog/b2b-landing-page/)
+
 ## Bookings and enrolments
 
 ### Build the buy section from a benefit headline, bullets and proof
@@ -156,3 +164,11 @@ Extra sign-ups from a confusing offer can bring chargebacks and complaints. One 
 Sources:
 
 - ThrillX, "Give Me 18 Minutes, I’ll Save You Millions in Landing Page Mistakes": [16:49](https://youtu.be/K_7_9Ym91ns?t=1009)
+
+### Set packages side by side only when visitors need to compare them
+
+Show every package and its rate without asking for a click. Put them in matching columns when people are weighing one against another. When each package is clearly a different thing, a simple stacked layout is easier to scan.
+
+Sources:
+
+- The Website Architect, "Breaking Down a Real Client Website Design (SuperGamingParties)": [08:11](https://youtu.be/m3ICYGr-H60?t=491)

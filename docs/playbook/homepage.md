@@ -2,7 +2,7 @@
 
 How to build the top of a homepage, what follows it, how visitors find their way around, and how the homepage copy should read. A homepage is close to a landing page, so most of the conversion rules for landing pages apply here too.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 Proof, visual design, buyer psychology and testing have their own files: [social-proof.md](social-proof.md), [design-hierarchy.md](design-hierarchy.md), [psychology.md](psychology.md) and [testing.md](testing.md).
 
@@ -796,6 +796,7 @@ Offer email plus Google or Apple login, so signing up is as short as possible.
 Sources:
 
 - ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [25:12](https://youtu.be/q7CNSVLaKBY?t=1512)
+- MarketingSherpa: [a tested redesign of a software product page](https://marketingsherpa.com/article/case-study/conversion-optimization-B2B)
 
 ## Bookings and enrolments
 

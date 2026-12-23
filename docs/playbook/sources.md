@@ -1,6 +1,6 @@
 # Playbook sources
 
-This file lists every video and the checklist that the playbook is built from, with the status of each. Anyone can rerun the commands below and compare the result with the table.
+This file lists every video and the checklist that the playbook is built from, with the status of each. [Other public sources](#other-public-sources) are listed after that table. Anyone can rerun the commands below and compare the result with the table.
 
 ## How this list was made
 
@@ -208,3 +208,15 @@ As of the 0.5.0 study, the table has 81 `studied` rows (80 videos and the checkl
 | Errol Tiozon | qq_J_0NUcuE | What is conversion rate optimization | 2019-12-09 | 3 | skipped | page craft, not in the 0.5.0 study set (next refresh) |
 | Errol Tiozon | vfbftJ-LV8c | Website VS Landing page and what to choose for your business | 2019-12-09 | 4 | skipped | page craft, not in the 0.5.0 study set (next refresh) |
 | Errol Tiozon | checklist | 304+ Comprehensive Shopify Optimization Checklist | — | — | studied | Public page: https://erroltiozon.notion.site/300-cro-checklist. 318 items in 9 page folders, counted 2026-12-09: home page 21, category 29, product 69, cart 25, checkout 38, thank-you 8, general 45, paid-ad landing page 76, ad-to-landing alignment 7 |
+
+## Other public sources
+
+These are pages and videos outside the two studied libraries. We read them for single points on SaaS and bookings pages, and checked each one at the source on 2026-12-23.
+
+| Publisher | Title | Published | Basis | Used for |
+| --- | --- | --- | --- | --- |
+| Directive | [B2B Conversion Rate Optimization: 2026 CRO Playbook](https://directiveconsulting.com/blog/blog-b2b-conversion-rate-optimization-guide/) | 2025-12-18, updated 2026-12-10 | Examples and opinion | Show what the product connects to and how it guards data |
+| MarketingSherpa | [Conversion Optimization for B2B SaaS Companies: Get actionable insights from these winning and losing A/B tests](https://marketingsherpa.com/article/case-study/conversion-optimization-B2B) | 2025-03-17 | Test, with several changes made at once | Put the sign-up form in the hero with one-click login; Show your own work or the real product as the hero visual; Put a testimonial and a risk reducer beside the main button |
+| HawkSEM | [18 B2B Landing Page Examples + How to Build a Winning Page](https://hawksem.com/blog/b2b-landing-page/) | December 2023, updated 2024-11-15 | Example and opinion | Let visitors pick a plan first and put feature detail further down |
+| [The Website Architect](https://youtu.be/m3ICYGr-H60) | Breaking Down a Real Client Website Design (SuperGamingParties) | 2025-12-10 | Opinion, with one client example | Put the booking button first on the contact page, with a question form below; Set packages side by side only when visitors need to compare them |
+| [The Website Architect](https://youtu.be/YScP07kDpus) | Web Design Throwback: My First Websites, My Biggest Mistakes | 2023-09-30 | Opinion, on an early student project | Keep the details of a bookable offer in view on its page |

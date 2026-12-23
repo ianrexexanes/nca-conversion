@@ -2,7 +2,7 @@
 
 How to build contact pages and lead or sign-up forms: what to ask for, how long the form should be, what to put around it and where it sits on the page.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 Proof, visual design, buyer psychology and testing have their own files: [social-proof.md](social-proof.md), [design-hierarchy.md](design-hierarchy.md), [psychology.md](psychology.md) and [testing.md](testing.md).
 
@@ -288,3 +288,13 @@ A page type with only the parts it needs is simpler to edit and to keep complian
 Sources:
 
 - Errol Tiozon, "Landing Page Categories inside Systeme IO": [07:13](https://youtu.be/Ei--GWGTSac?t=433)
+
+## Bookings and enrolments
+
+### Put the booking button first on the contact page, with a question form below
+
+Start the contact page with a button that opens your booking tool, and keep a short form underneath. People who have decided can book at once, and people with a doubt can still ask. Pages built for paid ads are a separate case, and so is a business with no online booking.
+
+Sources:
+
+- The Website Architect, "Breaking Down a Real Client Website Design (SuperGamingParties)": [09:32](https://youtu.be/m3ICYGr-H60?t=572)

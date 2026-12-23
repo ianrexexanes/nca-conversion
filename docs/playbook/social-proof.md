@@ -2,7 +2,7 @@
 
 Reviews, testimonials, ratings, press and client logos, case studies and trust seals: which kinds to use, how to present them so visitors believe them, and where on the page to put them.
 
-Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and the checklist pages it comes from. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
+Rules are grouped by business model. Under each rule, Sources lists the videos it comes from, linked to the moment it is said, and any checklist pages and articles. [sources.md](sources.md) lists every source, and [README.md](README.md) explains how the playbook was made.
 
 ## All business models
 
@@ -339,6 +339,7 @@ Sources:
 - ThrillX, "The Best Landing Page Structure for 2026": [02:18](https://youtu.be/vwhR2M0SQtI?t=138)
 - ThrillX, "Why Beautiful Landing Pages Don’t Convert": [07:46](https://youtu.be/nI9gXo9OZP8?t=466)
 - ThrillX, "The World's Shortest Landing Page Guide You Will Ever Need": [00:27](https://youtu.be/D4Bl1erYxgo?t=27)
+- MarketingSherpa: [a tested redesign of a software product page](https://marketingsherpa.com/article/case-study/conversion-optimization-B2B)
 
 ### Put reviews or testimonials next to the contact form
 

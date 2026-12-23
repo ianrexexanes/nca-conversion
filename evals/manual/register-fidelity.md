@@ -1,10 +1,6 @@
 # Manual eval: register fidelity
 
-**Status:** hand-run. Automated (`claude plugin eval nca-conversion --case register-fidelity
---ablation with-without --runs 3`) is blocked — `claude plugin eval` reports early access is
-unavailable for this account (`init` and the runner both exit 1 with that message; confirmed
-2026-09-07). This checklist carries the same assertions a `case.yaml` would have encoded, so the
-move to automated form is a transcription, not a redesign.
+**Status:** run by hand. Its assertions are not in the format of `claude plugin eval` yet.
 
 This is spec §10's "the eval that matters most": whether the register layer
 (`skills/audience-research/references/register-profiles.md`) actually changes anything, or is

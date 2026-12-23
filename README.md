@@ -7,6 +7,8 @@ seven-sweep editing) and register-aware, so the same reasoning produces delibera
 copy for different brands rather than one house voice. It also asks how your customers buy,
 and sets each page's goal from the answer.
 
+What changed in each version: [CHANGELOG.md](./CHANGELOG.md).
+
 ## Install
 
 ```
@@ -110,7 +112,7 @@ skills fall back to `copy-sweeps/references/banned-vocabulary.md` instead.
 
 ## The buying question
 
-The kickoff (`/nca-conversion:cro` with no argument) asks what the business sells and how its customers buy. It asks before any page is planned, because the answer changes what the page should ask for. A page that asks tender buyers for a call gets few leads and looks like a failure. The answer goes into the Conversion Brief, one row per page, and sets each page's goal.
+The kickoff (`/nca-conversion:cro` with no argument) asks what the business sells and how its customers buy. It asks before any page is planned, because the answer changes what the page should ask for. A page that asks tender buyers for a call gets few form leads even when it reaches the right people, so it is judged a failure. The answer goes into the Conversion Brief, one row per page, and sets each page's goal.
 
 | Buying path | Page goal |
 | --- | --- |
@@ -122,7 +124,7 @@ The kickoff (`/nca-conversion:cro` with no argument) asks what the business sell
 
 A visitor who arrives cold may get a smaller first ask on the way to that goal.
 
-If you answer "both" or "don't know", the row is recorded as `pending`. The page goal and success measure then read `NOT ESTABLISHED`, and no goal is guessed.
+If you answer "both" or "don't know", the buying path is recorded as `pending`. The page goal and success measure then read `NOT ESTABLISHED`, and no goal is guessed.
 
 The audit reads the row too. When a page's main ask contradicts its buying path, such as a "Book a demo" hero on a tender row, it files an ASK-PATH MISMATCH finding under "Fix now". The finding changes no factor score.
 
@@ -143,7 +145,7 @@ One site can mix models and buying paths, with one row per page. When the model 
 
 ### SaaS and bookings are a beta
 
-The SaaS and sign-up and the Bookings and enrolments layouts and checks rest on thin material in places: for SaaS, the sign-up or trial, product, customer story, About and Contact pages; for bookings, hotels, tables, tours, cancelling and waiting lists. A run that uses them says they are a beta.
+The layouts and checks for two models, SaaS and sign-up and Bookings and enrolments, are thin in places. For SaaS, that is the sign-up or trial, product, customer story, About and Contact pages. For bookings, it is the rates, reviews, booking, About and Contact pages, and little was studied on hotels, restaurant tables, tours, cancelling or waiting lists. A run that uses them says they are a beta.
 
 ## The playbook
 

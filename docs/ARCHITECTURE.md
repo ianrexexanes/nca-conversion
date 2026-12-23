@@ -34,7 +34,7 @@ The Conversion Brief's section `## Business model and buying path` has one row p
 
 | Read by | What it reads | Chosen by |
 | --- | --- | --- |
-| `conversion-page-build` | `references/page-types-<model>.md`, then the entry's buying-path variant | business model, then buying path, then page type |
+| `conversion-page-build` | `references/page-types-<model>.md`, then the entry's buying-path variant | business model, then buying path, then page type; the row's page goal is the main button's aim, and temperature sizes the first ask |
 | `conversion-page-audit` | `references/checks-<model>.md` | business model |
 | `conversion-page-audit` | the ASK-PATH MISMATCH rule in its `SKILL.md` | buying path |
 | `offer-architect` | the row itself | buying path sets the end goal of the offer |
@@ -132,6 +132,6 @@ Each script has a test file next to it (`test_<script>.py`), written with `unitt
 
 `evals/` holds three things:
 
-- `evals/manual/` has two hand-run checklists, `register-fidelity.md` and `audit-could-not-check.md`, with a planted-defect page in `evals/manual/fixtures/`. They are run by hand. `claude plugin eval` is generally available ([docs](https://code.claude.com/docs/en/plugin-evals)), but the cases in this repository are not in its format yet.
+- `evals/manual/` has two hand-run checklists, `register-fidelity.md` and `audit-could-not-check.md`, with a planted-defect page in `evals/manual/fixtures/`. `claude plugin eval` is generally available ([docs](https://code.claude.com/docs/en/plugin-evals)), but the cases in this repository are not in its format yet.
 - `evals/0.5.0/evals.json` holds ten cases for the business model and buying path work, each with a prompt, an expected output and a list of expectations, in the `evals.json` format of Anthropic's skill-creator. Their input files are in `evals/0.5.0/fixtures/`.
 - `evals/0.5.0/golden/` holds files made from the 0.4.1 release and never regenerated: a page-facts file for the planted page, score results for five audit fixtures and a copy of the 0.4.1 score anchors. They pin what 0.4.1 produced, so an audit of a page with no business model must still match them in 0.5.0.

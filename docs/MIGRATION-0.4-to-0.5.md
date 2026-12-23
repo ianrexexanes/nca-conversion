@@ -25,9 +25,9 @@ An old brief has no `## Business model and buying path` section. When the `audie
 
 It never fills a buying path from a guess, and it does not build a row from what the page asks for today. An answer of "both" or "don't know" is recorded as `pending`, with `NOT ESTABLISHED` for the page goal and the success measure. A fixture that shows the case is `evals/0.5.0/fixtures/old-brief.md`: a brief with no such section, used by the eval case `old-brief-asks`, which expects the question to be asked, any buying path that is written to be `pending`, and every other section to stay byte-identical.
 
-You need to do only one thing: answer the question when it is asked.
+You need to do only one thing: answer the question when it is asked. `/nca-conversion:cro page`, `hero` and `audit` never ask it. They treat a brief without the section as 0.4.1 did, until `research` has added it.
 
-## An audit under 0.5.0
+## Audits and page plans under 0.5.0
 
 Whether the new rules apply depends on the page's row in the brief.
 
@@ -42,6 +42,8 @@ Scores stay comparable. An audit of a page with no model still produces the same
 ## Score sheets and compare
 
 Score sheets keep their format. A 0.4.1 sheet still passes `score.py` and still goes to `/nca-conversion:cro compare`, which compares two audits only within one mode, one method and one set of anchors, as before. The plugin version recorded in a new sheet comes from the manifest's `version`, which is still 0.4.1 until 0.5.0 is released.
+
+One pair needs care: a before from 0.4.x and an after from 0.5.0 of a page whose row names a business model. 0.5.0 reads such a page with its model's layout in mind, so set the two side by side and do not read the difference in score as a change.
 
 ## Checklist
 

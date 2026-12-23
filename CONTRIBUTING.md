@@ -31,11 +31,11 @@ python3 scripts/check_frontmatter.py
 - `scripts/check_privacy.py` scans every tracked file for home-directory paths, private notes-folder names and email addresses, and exits 0 when it finds none. It reads only files Git tracks, so run `git add` on a new file first. If it flags something, fix the file. Do not add an entry to `scripts/privacy_allowlist.txt` to get past a hit.
 - `scripts/check_frontmatter.py` checks that each skill's front matter carries only the keys the Agent Skills spec allows.
 
-The script folders next to each skill hold their own tests, for example `skills/cro/scripts/test_score.py`. Run the ones for the script you changed with `python3 -m unittest -v` and the module name.
+The script folders next to each skill hold their own tests, for example `skills/cro/scripts/test_score.py`. Run the ones for the script you changed from the repository root, for example `python3 -m unittest discover -s skills/cro/scripts -p test_score.py`.
 
 ## The own-words check
 
-`scripts/check_overlap.py` compares the published text with the videos, saved answers and checklist the playbook was written from. It fails when 8 or more words in a row are the same. Those sources sit in the maintainer's private `.study` folder, which is not in the repository, so contributors cannot run the check and do not need to. If a run reports a hit on your change, rewrite that passage in your own words.
+`scripts/check_overlap.py` compares the published text with the videos, saved answers and checklist the playbook was written from. It fails when 8 or more words in a row are the same. Those sources sit in the maintainer's private `.study` folder, which is not in the repository, so contributors cannot run the check and do not need to. If the maintainer's run reports a hit on your change, rewrite that passage in your own words.
 
 ## Rules for the text
 

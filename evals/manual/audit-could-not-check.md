@@ -1,10 +1,6 @@
 # Manual eval: planted-defect audit, graded on placement
 
-**Status:** hand-run. Automated (`claude plugin eval nca-conversion --case
-audit-could-not-check --runs 3`) is blocked — `claude plugin eval` reports early access is
-unavailable for this account (confirmed 2026-09-07, see `evals/manual/register-fidelity.md` for
-the probe output). This checklist and its fixture carry the same assertions a `case.yaml` would
-have encoded.
+**Status:** run by hand. Its assertions are not in the format of `claude plugin eval` yet.
 
 **Fixture location note (R2):** the brief specified `evals/audit-could-not-check/fixtures/`. The
 fixture lives at `evals/manual/fixtures/planted.html` instead, so the whole manual suite is

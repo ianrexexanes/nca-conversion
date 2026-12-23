@@ -3529,7 +3529,9 @@ class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""
 
     MODELS = ("B2B services and lead-gen", "D2C e-commerce", "SaaS and sign-up", "Bookings and enrolments")
-    PATHS = ("On the spot", "Sign up alone", "Book a date", "Through a salesperson", "Tender or committee")
+    PATHS = (("On the spot", "Buy now"), ("Sign up alone", "Start a trial or sign up"), ("Book a date", "Book or enrol"),
+             ("Through a salesperson", "Book a call"),
+             ("Tender or committee", "A low-commitment item the buyer can take to the committee"))
 
     def under(self, heading):
         body = md_section(ROOT / "README.md", heading)
@@ -3543,13 +3545,22 @@ class ReadmeCreditsTests(unittest.TestCase):
 
     def test_readme_names_every_model_and_path(self):
         for model in self.MODELS:
-            self.assertIn(model, self.under("## Business models"))
-        for path in self.PATHS:
-            self.assertIn(path, self.under("## The buying question"))
+            self.assertIn("| %s |" % model, self.under("## Business models"))
+        for path, goal in self.PATHS:
+            self.assertIn("| %s | %s |" % (path, goal), self.under("## The buying question"))
+
+    def test_readme_states_the_limits(self):
+        question = self.under("## The buying question")
+        for said in ("the buying path is recorded as `pending`", "changes no factor score",
+                     "An older brief without this section keeps working"):
+            self.assertIn(said, question)
+        playbook = self.under("## The playbook")
+        for said in ("None of the authors wrote, reviewed or endorsed it", "the skills do not open it during a run"):
+            self.assertIn(said, playbook)
 
     def test_readme_beta_note_says_what_is_thin(self):
         note = self.under("### SaaS and bookings are a beta")
-        for said in ("SaaS and sign-up", "Bookings and enrolments", "thin", "sign-up or trial", "cancelling"):
+        for said in ("SaaS and sign-up", "Bookings and enrolments", "thin", "sign-up or trial", "rates, reviews, booking", "cancelling"):
             self.assertIn(said, note)
 
     def test_readme_playbook_count_matches(self):

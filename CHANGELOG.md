@@ -7,7 +7,7 @@ All notable changes to nca-conversion are listed here, newest first. The format 
 ### Added
 
 - The Conversion Brief has a new section, "Business model and buying path". It holds one row per page: what the business sells, how its customers buy, and the page goal and success measure that follow.
-- The `/nca-conversion:cro` kickoff asks how the business sells and how its customers buy, and writes the answer into that section.
+- The `/nca-conversion:cro` kickoff asks how the business sells and how its customers buy, and `/nca-conversion:cro research` writes the answer into that section.
 - `offer-architect` reads the page's row and lets the buying path set the end goal of the offer.
 - `conversion-page-build` reads the row, so business model, buying path and page type together pick the layout.
 - `conversion-page-audit` reads the row. A page whose main ask contradicts its buying path gets an ASK-PATH MISMATCH finding under "Fix now". The finding does not change any factor score.
@@ -23,7 +23,7 @@ All notable changes to nca-conversion are listed here, newest first. The format 
 
 ### Changed
 
-- The kickoff asks one more question, on what the business sells and how its customers buy, before it asks for the mode.
+- The kickoff asks one more question: what the business sells and how its customers buy.
 - `audience-research` asks that question when it reads a brief without the new section, then adds the section and leaves the rest as it was.
 
 ### Fixed

@@ -3796,5 +3796,28 @@ class ReadmeCreditsTests(unittest.TestCase):
             self.assertIn("\n| `%s` |" % path.relative_to(ROOT).as_posix(), derivation)
 
 
+class SettledConflictTests(unittest.TestCase):
+    """The three questions the maintainer settled before 0.5.0: each entry is closed and states the rule in force."""
+
+    RULES = {
+        "Two buttons for two audiences on a homepage": (
+            "A homepage the plugin builds has one main button, and each group's block links to that group's page.",
+            "A live homepage that serves two distinct groups may have two, each leading to its own page"),
+        "No button near the top of a long copy page": ("Keep the plugin's rule.",),
+        "Placing the price low on the page": (
+            "The price stays visible beside the button.",
+            "A shop whose brief records a price objection may test it lower"),
+    }
+
+    def test_each_settled_question_is_closed_and_states_its_rule(self):
+        for heading, rules in self.RULES.items():
+            entry = md_section(ROOT / "docs/playbook/conflicts.md", "### " + heading)
+            with self.subTest(entry=heading):
+                self.assertIn("\n- Still open: no", entry)
+                self.assertNotIn("Until this is settled", entry)
+                for rule in rules:
+                    self.assertIn(rule, entry)
+
+
 if __name__ == "__main__":
     unittest.main()

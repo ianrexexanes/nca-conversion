@@ -101,15 +101,15 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: A homepage, above all a shop's, may carry one or two prominent buttons on the first screen, one for each main group of visitors. ([Homepage: Place one or two main calls to action above the fold](homepage.md#place-one-or-two-main-calls-to-action-above-the-fold))
 - The plugin: The page procedure asks for one action with a single destination for every button, while the description of a home page gives each audience segment its own button to its own page. ([page.md](../../skills/cro/references/page.md), section "The /cro page procedure"; [page-types.md](../../skills/conversion-page-build/references/page-types.md), section "Home page")
-- Default: Until this is settled, a homepage has one main button, or two when it serves two distinct groups, each leading to its own page. Every other page keeps one button and one destination. Neither the buying path nor the register says whether two audience buttons count as one action. The copy deck holds one button, so a page built from it keeps one, and each group's block links to that group's page.
-- Still open: yes
+- Default: A homepage the plugin builds has one main button, and each group's block links to that group's page. A live homepage that serves two distinct groups may have two, each leading to its own page, and the B2B services and e-commerce checks do not count the second as a fault. Every other page keeps one button and one destination. Neither the buying path nor the register changes this.
+- Still open: no
 
 ### No button near the top of a long copy page
 
 - The sources: One speaker reports that a page of about 3,000 words, with no button until far down, drew serious buyers, with leads near 66 dollars and about six times the ad spend returned in the first month. ([Landing page: Use a very long copy-led page when lead quality matters more than volume](landing-page.md#use-a-very-long-copy-led-page-when-lead-quality-matters-more-than-volume))
 - The plugin: The hero and the closer always show the button, and it is never missing from two neighbouring sections. ([page.md](../../skills/cro/references/page.md), section "The /cro page procedure"; [section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "Repeating the action")
 - Default: Keep the plugin's rule. The reported figures compare whole pages, so they do not show that the missing button produced them. Long copy itself is already allowed. Neither the buying path nor the register bears on it.
-- Still open: yes
+- Still open: no
 
 ### Buttons that open a separate contact page
 
@@ -178,8 +178,8 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: Where shoppers balk at the price, move it under the trust signals and let a sticky button keep the action in reach; one speaker reports a 32 percent lift. Course pages may hold it until the end. ([Product page: Move the price lower and stack trust above it when price is the objection](product-page.md#move-the-price-lower-and-stack-trust-above-it-when-price-is-the-objection); [Pricing: Hold the price of a course or info product until the end](pricing.md#hold-the-price-of-a-course-or-info-product-until-the-end); [Social proof: Show proof before the price when shoppers balk at it](social-proof.md#show-proof-before-the-price-when-shoppers-balk-at-it))
 - The plugin: Consumer pages show the price before the click, and the audit counts a price nobody can see as a fault except on high-ticket or call-booked offers. ([section-playbooks.md](../../skills/conversion-page-build/references/section-playbooks.md), section "CTA"; [audit-framework.md](../../skills/conversion-page-audit/references/audit-framework.md), section "Solution")
-- Default: The price stays visible beside the button. A shop whose brief records a price objection may test it lower, under the trust signals, as a split test with the price still on the page. Neither the buying path nor the register covers a proven price objection, for example at a shop that costs more than its rivals.
-- Still open: yes
+- Default: The price stays visible beside the button. A shop whose brief records a price objection may test it lower, under the trust signals, as a split test with the price still on the page. The recorded objection decides this, not the buying path or the register.
+- Still open: no
 
 ### Crossed-out bonus values and a total value reveal
 

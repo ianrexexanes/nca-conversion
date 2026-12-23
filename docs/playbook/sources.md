@@ -220,3 +220,25 @@ These are pages and videos outside the two studied libraries. We read them for s
 | HawkSEM | [18 B2B Landing Page Examples + How to Build a Winning Page](https://hawksem.com/blog/b2b-landing-page/) | December 2023, updated 2024-11-15 | Example and opinion | Let visitors pick a plan first and put feature detail further down |
 | [The Website Architect](https://youtu.be/m3ICYGr-H60) | Breaking Down a Real Client Website Design (SuperGamingParties) | 2025-12-10 | Opinion, with one client example | Put the booking button first on the contact page, with a question form below; Set packages side by side only when visitors need to compare them |
 | [The Website Architect](https://youtu.be/YScP07kDpus) | Web Design Throwback: My First Websites, My Biggest Mistakes | 2023-09-30 | Opinion, on an early student project | Keep the details of a bookable offer in view on its page |
+
+## Refresh
+
+The playbook is refreshed once a quarter. One round goes like this:
+
+1. Run the two listing commands under [How this list was made](#how-this-list-was-made) again, and write the new date and video counts there.
+2. Compare the ids with the big table. Add a row with the status `queued` for every id the table does not have. In the first round after 0.5.0, also queue the rows skipped as `page craft, not in the 0.5.0 study set (next refresh)`.
+3. Open each page and video under [Other public sources](#other-public-sources) again and check that it still says what the rules cite it for. When one is gone or has changed, drop that source from its rules. A rule left with no source goes too, once nothing links to it.
+4. Fetch each queued transcript with the command under [How this list was made](#how-this-list-was-made), one at a time.
+5. Write a note for each video under `sources/thrillx/` or `sources/errol-tiozon/`, in our own words, with a timestamp for every rule. Then set its row to `studied`, or to `skipped` with the reason.
+6. Merge the new rules into the topic files. When a rule is already there, add the new source under it. When a new rule goes against an existing one, add the pair to [conflicts.md](conflicts.md) with a default. Keep existing headings as they are, because the layout files and check sets link to them.
+7. Correct the counts in [README.md](README.md) and in this file.
+8. Read the layout files (`page-types-*.md` in `skills/conversion-page-build/references/`) and check sets (`checks-*.md` in `skills/conversion-page-audit/references/`) that link to a changed topic file. Update them where a new rule calls for it.
+9. Run the three checks in [CONTRIBUTING.md](../../CONTRIBUTING.md). The maintainer also runs the own-words check described there, which reads the private `.study/` folder and the checklist export:
+
+   ```
+   python3 scripts/check_overlap.py --sources .study/transcripts --checklist <checklist folder> docs skills README.md CHANGELOG.md ATTRIBUTION.md evals
+   ```
+
+10. Ship the round as a patch release with its own entry in the [changelog](../../CHANGELOG.md).
+
+A round that finds no new id and no gone or changed page ends after step 3.

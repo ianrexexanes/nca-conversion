@@ -14,7 +14,21 @@ All notable changes to nca-conversion are listed here, newest first. The format 
 - A brief with no row for a page, or a row still marked `pending`, gets the 0.4.1 audit unchanged.
 - `scripts/check_privacy.py` scans every tracked file for home-directory paths, private notes-folder names and email addresses. Any contributor can run it. `scripts/privacy_allowlist.txt` lists what is allowed, and the script has its own tests.
 - Open-source files for contributors: this changelog, CONTRIBUTING, CONTRIBUTORS, CODE_OF_CONDUCT, CITATION.cff, PRIVACY, issue forms and a `docs/` folder.
-- Eval cases, fixtures and golden files for 0.4.1.
+- Ten eval cases with their fixtures, and golden files made from 0.4.1.
+- Page layouts for four business models: B2B services and lead-gen, D2C e-commerce, SaaS and sign-up, and Bookings and enrolments. The SaaS and bookings layouts are a beta.
+- Audit check sets for the same four models. The SaaS and bookings checks are a beta.
+- A playbook in `docs/playbook/`: rules in our own words from two creators' videos, one checklist and five other public sources, each linked to its source. The skills do not open it during a run.
+- `scripts/check_overlap.py`, which fails on eight words in a row copied from a source. It needs the maintainer's private copies of the sources.
+- A routine for refreshing the playbook once a quarter.
+
+### Changed
+
+- The kickoff asks one more question, on what the business sells and how its customers buy, before it asks for the mode.
+- `audience-research` asks that question when it reads a brief without the new section, then adds the section and leaves the rest as it was.
+
+### Fixed
+
+- The launch render no longer records a page error on a clean page because Chromium forbids the `unload` event. The guard adds that listener only where the page allows it.
 
 ## [0.4.1] - 2026-11-17
 

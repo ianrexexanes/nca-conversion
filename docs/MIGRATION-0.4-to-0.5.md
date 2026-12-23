@@ -33,7 +33,9 @@ Whether the new rules apply depends on the page's row in the brief.
 
 - No row for the page, or a row whose business model and buying path are both `pending`. The audit is the 0.4.1 audit: the same checks and the same scores, and nothing about buying paths appears in the report, the score sheet or any other output. This covers every audit you ran before, every audit of a page with no brief, and every page whose row you left `pending`.
 - A row with a buying path that is not `pending`. The audit adds one kind of finding. If the page's primary ask contradicts the row's buying path (a "Book a demo" hero on a `Tender or committee` row, for example), it files `ASK-PATH MISMATCH` under Fix now. It is a finding only. It changes no factor score, the ten factors and the three page roles stay as they are, and no key of `score.json` changes.
-- A row that names a business model other than `pending`. The audit looks for a check file for that model, `references/checks-<model>.md` in the audit skill. On this branch no such file exists, so no model checks run, with no error and no invented checks.
+- A row that names a business model other than `pending`. The audit also runs the checks for that model, from `references/checks-<model>.md` in the audit skill. Each result is a finding with a priority and changes no factor score. The SaaS and bookings checks are a beta.
+
+Page planning changes the same way. A row with a business model picks that model's layout, and a page with a `pending` model or no row gets the general layouts, as before.
 
 Scores stay comparable. An audit of a page with no model still produces the same facts, scores and anchor lines as 0.4.1. The repository keeps golden files made from the 0.4.1 release in `evals/0.5.0/golden/` to hold that line.
 

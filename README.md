@@ -4,7 +4,8 @@
 research, offer architecture, page copy, conversion audits, copy editing, hooks, and design
 handoff, all in one toolkit. It is framework-driven (the Value Equation, evidence-bounded audits,
 seven-sweep editing) and register-aware, so the same reasoning produces deliberately different
-copy for different brands rather than one house voice.
+copy for different brands rather than one house voice. It also asks how your customers buy,
+and sets each page's goal from the answer.
 
 ## Install
 
@@ -107,6 +108,47 @@ Skills that save a file name it after what it holds, such as `Conversion Brief �
 a final pass over reader-facing copy. It isn't part of this plugin; if it isn't installed, both
 skills fall back to `copy-sweeps/references/banned-vocabulary.md` instead.
 
+## The buying question
+
+The kickoff (`/nca-conversion:cro` with no argument) asks what the business sells and how its customers buy. It asks before any page is planned, because the answer changes what the page should ask for. A page that asks tender buyers for a call gets few leads and looks like a failure. The answer goes into the Conversion Brief, one row per page, and sets each page's goal.
+
+| Buying path | Page goal |
+| --- | --- |
+| On the spot | Buy now |
+| Sign up alone | Start a trial or sign up |
+| Book a date | Book or enrol |
+| Through a salesperson | Book a call |
+| Tender or committee | A low-commitment item the buyer can take to the committee |
+
+A visitor who arrives cold may get a smaller first ask on the way to that goal.
+
+If you answer "both" or "don't know", the row is recorded as `pending`. The page goal and success measure then read `NOT ESTABLISHED`, and no goal is guessed.
+
+The audit reads the row too. When a page's main ask contradicts its buying path, such as a "Book a demo" hero on a tender row, it files an ASK-PATH MISMATCH finding under "Fix now". The finding changes no factor score.
+
+An older brief without this section keeps working. When `audience-research` next reads it, it asks the question, adds the section and leaves the rest of the brief as it was. Until then, pages are planned with the general layouts and audited as in 0.4.1.
+
+## Business models
+
+Each row also names one of four business models. The model decides which page layouts are used when a page is planned and which extra checks run when a page is audited.
+
+| Business model | Page layouts | Audit checks |
+| --- | --- | --- |
+| B2B services and lead-gen | [layouts](skills/conversion-page-build/references/page-types-b2b-services.md) | [checks](skills/conversion-page-audit/references/checks-b2b-services.md) |
+| D2C e-commerce | [layouts](skills/conversion-page-build/references/page-types-ecommerce.md) | [checks](skills/conversion-page-audit/references/checks-ecommerce.md) |
+| SaaS and sign-up | [layouts](skills/conversion-page-build/references/page-types-saas.md) | [checks](skills/conversion-page-audit/references/checks-saas.md) |
+| Bookings and enrolments | [layouts](skills/conversion-page-build/references/page-types-bookings.md) | [checks](skills/conversion-page-audit/references/checks-bookings.md) |
+
+One site can mix models and buying paths, with one row per page. When the model is `pending`, the [general layouts](skills/conversion-page-build/references/page-types.md) are used and no model checks run.
+
+### SaaS and bookings are a beta
+
+The SaaS and sign-up and the Bookings and enrolments layouts and checks rest on thin material in places: for SaaS, the sign-up or trial, product, customer story, About and Contact pages; for bookings, hotels, tables, tours, cancelling and waiting lists. A run that uses them says they are a beta.
+
+## The playbook
+
+[The playbook](docs/playbook/README.md) holds 951 rules for pages that are built to convert. They come from two creators' videos and one creator's checklist, plus five other public sources. Each rule is written in our own words and links to its source. None of the authors wrote, reviewed or endorsed it. It is there for you to read and check: the skills do not open it during a run. It is refreshed once a quarter. [ATTRIBUTION.md](./ATTRIBUTION.md) holds the credits.
+
 ## How registers work
 
 The frameworks above are the reasoning engine, and they travel to any brand or market unchanged.
@@ -127,18 +169,10 @@ change; only its voice does.
 
 ## Evals
 
-Automated evals (`claude plugin eval`) are gated behind early access, which this account does not
-currently have — `init` and the runner both exit non-zero with that message. Until that opens up,
-the two planned cases exist as hand-run checklists under `evals/manual/`:
+`claude plugin eval` is generally available. Its [documentation](https://code.claude.com/docs/en/plugin-evals) asks for Claude Code v2.1.269 or later. This plugin's cases are not in its format yet.
 
-- `evals/manual/register-fidelity.md` — the same offer at two registers, asserting the outputs
-  diverge on the dimensions `register-profiles.md` defines, plus a manual no-plugin baseline arm.
-- `evals/manual/audit-could-not-check.md` — a planted-defect fixture
-  (`evals/manual/fixtures/planted.html`) graded on whether the audit files each defect under the
-  right section, not just whether it finds it.
-
-Both carry the same assertions the automated `case.yaml` files would have encoded, so moving to
-automated form later is a transcription, not a redesign.
+- `evals/0.5.0/` holds ten cases with fixtures and golden files. The cases use the `evals.json` format of Anthropic's skill-creator.
+- `evals/manual/` holds two older checklists that you run by hand: `register-fidelity.md` (one offer at two registers) and `audit-could-not-check.md` (a page with planted defects in `evals/manual/fixtures/`).
 
 ## Attribution
 

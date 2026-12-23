@@ -28,6 +28,23 @@ With no word, `cro` follows `references/kickoff.md`. With a word that is not in 
 
 A reference file for a command holds a numbered procedure. Each one names the scripts to run, the files to write and what to do when a step cannot be done. Skill front matter is limited to the six keys the Agent Skills spec allows (`name`, `description`, `license`, `allowed-tools`, `compatibility`, `metadata`); `scripts/check_frontmatter.py` enforces that.
 
+## Layouts and check sets by business model
+
+The Conversion Brief's section `## Business model and buying path` has one row per page. The skills read that row, and its two values decide which files are loaded.
+
+| Read by | What it reads | Chosen by |
+| --- | --- | --- |
+| `conversion-page-build` | `references/page-types-<model>.md`, then the entry's buying-path variant | business model, then buying path, then page type |
+| `conversion-page-audit` | `references/checks-<model>.md` | business model |
+| `conversion-page-audit` | the ASK-PATH MISMATCH rule in its `SKILL.md` | buying path |
+| `offer-architect` | the row itself | buying path sets the end goal of the offer |
+
+`<model>` is `b2b-services`, `ecommerce`, `saas` or `bookings`. With a `pending` model or no row, page planning uses `page-types.md` and the audit runs no model checks. The `saas` and `bookings` files are a beta, and a run that uses them says so.
+
+## The playbook
+
+`docs/playbook/` holds the rules that the layouts and check sets link to, each with a link to its source. No skill opens it during a run: the rules a run needs are already in the reference files, and the Sources links are there for people to check them. It is refreshed once a quarter, by the routine under [Refresh](playbook/sources.md#refresh).
+
 ## Scripts
 
 Scripts are Python and fall into two groups.
@@ -103,17 +120,18 @@ Outside a project, the reference files say to write wherever your project keeps 
 | `check_frontmatter.py` | Every `SKILL.md` carries only the six allowed front matter keys. |
 | `find_figures.py` | Lists the figures in `skills/*/references/*.md` and checks a ledger accounts for each one. |
 | `test_repo.py` | Tests of the plugin's own text: the route table, the audit procedure, the score anchors, the client-version rules and the like. |
+| `check_overlap.py` | Fails on eight words in a row copied from a source. It reads the maintainer's private copies of the sources, so contributors cannot run it on the real material. |
 
 `check_privacy.py` scans tracked files only, so a new file must be staged before it is scanned.
 
 ## Tests and gates
 
-Each script has a test file next to it (`test_<script>.py`), written with `unittest`. Tests of rendered scripts use local pages and a local server that records every request, so nothing points at a live site; `guard_tests.py` and `form_tests.py` hold the shared pieces. Fixtures for scripts sit in `fixtures/` folders next to them. The repo-level tests are `scripts/test_repo.py`, `scripts/test_check_privacy.py`, `scripts/test_check_frontmatter.py` and `scripts/test_find_figures.py`.
+Each script has a test file next to it (`test_<script>.py`), written with `unittest`. Tests of rendered scripts use local pages and a local server that records every request, so nothing points at a live site; `guard_tests.py` and `form_tests.py` hold the shared pieces. Fixtures for scripts sit in `fixtures/` folders next to them. The repo-level tests are `scripts/test_repo.py`, `scripts/test_check_privacy.py`, `scripts/test_check_frontmatter.py`, `scripts/test_check_overlap.py` and `scripts/test_find_figures.py`.
 
 ## Evals
 
 `evals/` holds three things:
 
-- `evals/manual/` has two hand-run checklists, `register-fidelity.md` and `audit-could-not-check.md`, with a planted-defect page in `evals/manual/fixtures/`. Automated `claude plugin eval` runs are not available on the maintainer's account, so these are run by hand.
-- `evals/0.5.0/evals.json` holds ten cases for the business model and buying path work, each with a prompt, an expected output and a list of expectations. Their input files are in `evals/0.5.0/fixtures/`.
+- `evals/manual/` has two hand-run checklists, `register-fidelity.md` and `audit-could-not-check.md`, with a planted-defect page in `evals/manual/fixtures/`. They are run by hand. `claude plugin eval` is generally available ([docs](https://code.claude.com/docs/en/plugin-evals)), but the cases in this repository are not in its format yet.
+- `evals/0.5.0/evals.json` holds ten cases for the business model and buying path work, each with a prompt, an expected output and a list of expectations, in the `evals.json` format of Anthropic's skill-creator. Their input files are in `evals/0.5.0/fixtures/`.
 - `evals/0.5.0/golden/` holds files made from the 0.4.1 release and never regenerated: a page-facts file for the planted page, score results for five audit fixtures and a copy of the 0.4.1 score anchors. They pin what 0.4.1 produced, so an audit of a page with no business model must still match them in 0.5.0.

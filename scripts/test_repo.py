@@ -3525,5 +3525,66 @@ class BetaModelTests(unittest.TestCase):
                 self.assertIn(said, self.checks_of(self.CHECKS[1], page_type))
 
 
+class ReadmeCreditsTests(unittest.TestCase):
+    """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""
+
+    MODELS = ("B2B services and lead-gen", "D2C e-commerce", "SaaS and sign-up", "Bookings and enrolments")
+    PATHS = ("On the spot", "Sign up alone", "Book a date", "Through a salesperson", "Tender or committee")
+
+    def under(self, heading):
+        body = md_section(ROOT / "README.md", heading)
+        self.assertTrue(body, "no section %s" % heading)
+        return flat(body)
+
+    def test_readme_has_the_new_sections(self):
+        for heading in ("## Business models", "## The buying question", "## The playbook"):
+            self.under(heading)
+        self.assertIn("### SaaS and bookings are a beta", md_section(ROOT / "README.md", "## Business models"))
+
+    def test_readme_names_every_model_and_path(self):
+        for model in self.MODELS:
+            self.assertIn(model, self.under("## Business models"))
+        for path in self.PATHS:
+            self.assertIn(path, self.under("## The buying question"))
+
+    def test_readme_beta_note_says_what_is_thin(self):
+        note = self.under("### SaaS and bookings are a beta")
+        for said in ("SaaS and sign-up", "Bookings and enrolments", "thin", "sign-up or trial", "cancelling"):
+            self.assertIn(said, note)
+
+    def test_readme_playbook_count_matches(self):
+        counted = re.search(r"holds (\d+) rules", read("docs", "playbook", "README.md"))
+        self.assertIsNotNone(counted)
+        said = re.findall(r"(\d+) rules", self.under("## The playbook"))
+        self.assertEqual(said, [counted.group(1)])
+
+    def test_readme_evals_section_is_current(self):
+        evals = self.under("## Evals")
+        self.assertNotRegex(evals, r"gated|early access")
+        self.assertIn("evals/0.5.0/", evals)
+        self.assertIn("https://code.claude.com/docs/en/plugin-evals", evals)
+
+    def test_attribution_credits_both_creators(self):
+        sources = section_between(read("ATTRIBUTION.md"), "## 1. Sources", "## 2. Statement of changes")
+        rows = [r for r in sources.splitlines() if r.startswith("| [")]
+        creators = (
+            ("Ar" + "sh " + "Sanwar" + "wala", ["https://www.youtube.com/@ar" + "sh-sanwar" + "wala"]),
+            ("Er" + "rol " + "Tio" + "zon", ["https://www.youtube.com/c/Er" + "rol" + "Tio" + "zon",
+                                        "https://er" + "rol" + "tio" + "zon.notion.site/300-cro-checklist"]),
+        )
+        for name, links in creators:
+            row = [r for r in rows if "| %s |" % name in r]
+            self.assertEqual(len(row), 1, name)
+            for link in links:
+                self.assertIn("(%s)" % link, row[0])
+
+    def test_every_model_file_has_a_derivation_row(self):
+        derivation = read("ATTRIBUTION.md").split("## 3. Derivation map", 1)[1]
+        files = sorted(f for pattern in ("page-types-*.md", "checks-*.md") for f in (ROOT / "skills").rglob(pattern))
+        self.assertEqual(len(files), 8)
+        for path in files:
+            self.assertIn("\n| `%s` |" % path.relative_to(ROOT).as_posix(), derivation)
+
+
 if __name__ == "__main__":
     unittest.main()

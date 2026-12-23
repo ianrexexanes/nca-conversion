@@ -21,7 +21,7 @@ Procedure: `references/kickoff.md`.
 
 ### `audit <url>`
 
-Audits one page and scores it on ten factors. Needs the page address, and asks once for what is missing: mode, the keyword and its spelling variants for a Search page, the ad or message that sent the visitor for a Direct page, traffic source, page role (homepage, service or landing) and register. You can give these in the command, for example `audit https://example.com/ mode: Direct; traffic: ads; page role: landing page`. A Conversion Brief for the page is read when one exists; without one the report says so as a limitation and goes on. The rendered steps need the runtime from `setup`.
+Audits one page and scores it on ten factors. Needs the page address, and asks once for what is missing: mode, the keyword and its spelling variants for a Search page, the ad or message that sent the visitor for a Direct page, traffic source, page role (homepage, service or landing) and register. You can give these in the command, for example `audit https://example.com/ mode: Direct; traffic: ads; page role: landing page`. A Conversion Brief for the page is read when one exists; without one the report says so as a limitation and goes on. The page's row in the brief also counts. A buying path other than `pending` adds the ASK-PATH MISMATCH check, under "Fix now" when the main ask contradicts the path, with no change to any score. A business model other than `pending` adds that model's checks (SaaS and bookings are a beta). With no row, or both fields `pending`, the audit is the 0.4.1 audit. The rendered steps need the runtime from `setup`.
 
 Writes an internal report, a client version, and an evidence folder with `score.json`, `facts.json`, `speed.json`, `render/` and, on a Search page, `search.json`. The report has four sections: Fix now, Test don't guess, Not a problem and Could not check. The score total comes from `score.py`.
 
@@ -70,6 +70,8 @@ Goes to the `offer-architect` skill.
 ### `page <brief>`
 
 Writes the page's copy deck, section by section in page order, with the hero in three variants. Needs a Conversion Brief; with none, or with the page marked "mode pending: keyword research", it writes nothing and names `research`. Asks once for what the brief lacks.
+
+The page's row in the brief picks the layout: business model, then buying path, then page type. The SaaS and bookings layouts are a beta. With a `pending` business model or no row, the general layouts are used.
 
 Writes a copy deck in the project folder, named Copy Deck with the page name and the date. `deck_check.py` checks it.
 

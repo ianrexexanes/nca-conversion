@@ -41,7 +41,8 @@ reasoning doesn't fit in the template margin:
 
 Fill this section from the kickoff's business-and-buying-path question, one row per page. The
 buying path sets each page's goal and success measure; the temperature in Traffic and awareness
-still sizes the first ask. Write the risk flag in the row's Risk flags cell, as the template says.
+still sizes the first ask. Write the risk flag in the row's Risk flags cell, as the template says,
+also when only the live page still asks for the form lead.
 
 - An existing brief without `## Business model and buying path` (any brief written before the
   section existed): ask the kickoff's business-and-buying-path question and add the section after

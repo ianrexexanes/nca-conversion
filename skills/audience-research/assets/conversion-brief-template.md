@@ -111,10 +111,12 @@ sets, not the first ask. Temperature sizes the first ask, which is recorded with
   `NOT ESTABLISHED` for the page goal and the success measure, never a default of leads, because a
   guessed goal gets built into the page and measured against the wrong thing.
 - When the buying path is `Tender or committee` and the page goal is a form lead (a lead form, a
-  call or demo booking), the row's Risk flags cell carries
+  call or demo booking), or the live page still asks for one while the row's page goal is already
+  the committee item, the row's Risk flags cell carries
   `HIGH RISK: form-lead goal for a tender or committee buyer`, followed by the reason: buyers who
   buy through tenders rarely fill a cold lead form; measure reach among the target titles and
-  report leads beside it.
+  report leads beside it. In the second case, name today's ask beside the label, and take the label
+  out once the page no longer asks for it.
 - Deal size and cycle length are asked for B2B; for the other models write `none`.
 
 **Failure mode of leaving it thin:** the page asks for the wrong thing and is measured by the wrong
@@ -134,6 +136,7 @@ A general tender example, for a firm selling to public-sector buyers (an archety
 | Page | Business model | Buying path | Deal size | Cycle length | Page goal | Success measure | Risk flags |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Procurement-team landing page | B2B services and lead-gen | Tender or committee | large multi-year contract | set by the tender calendar | A low-commitment item the buyer can take to the committee | Reach and frequency among the target titles, leads reported beside it | none |
+| Same page, live, with a call button today | B2B services and lead-gen | Tender or committee | large multi-year contract | set by the tender calendar | A low-commitment item the buyer can take to the committee | Reach and frequency among the target titles, leads reported beside it | HIGH RISK: form-lead goal for a tender or committee buyer: the page asks for a call today, and buyers who buy through tenders rarely fill a cold lead form; measure reach among the target titles and report leads beside it |
 | Same page with a lead-form goal | B2B services and lead-gen | Tender or committee | large multi-year contract | set by the tender calendar | Book a call | Leads | HIGH RISK: form-lead goal for a tender or committee buyer: buyers who buy through tenders rarely fill a cold lead form; measure reach among the target titles and report leads beside it |
 
 ## ICP

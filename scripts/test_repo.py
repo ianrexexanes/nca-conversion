@@ -1405,6 +1405,18 @@ class BuyingPathTests(unittest.TestCase):
         self.assertIn("When the buying path is `Tender or committee` and the page goal is a form lead", flat(s))
         self.assertIn("the row's Risk flags cell carries `" + self.RISK + "`", flat(s))
 
+    def test_risk_label_stays_while_the_live_page_asks_for_a_lead(self):
+        s = section(template, "Business model and buying path")
+        for said in ("or the live page still asks for one while the row's page goal is already the committee item",
+                     "name today's ask beside the label", "take the label out once the page no longer asks for it"):
+            with self.subTest(said=said):
+                self.assertIn(said, flat(s))
+        rows = [r for r in table_rows(s) if len(r) == 8 and r[2] == "Tender or committee"]
+        self.assertTrue([r for r in rows if r[5].startswith("A low-commitment item") and r[7].startswith(self.RISK)
+                         and "asks for a call today" in r[7]])
+        self.assertTrue([r for r in rows if r[5].startswith("A low-commitment item") and r[7] == "none"])
+        self.assertIn("also when only the live page still asks for the form lead", flat(audience_skill))
+
     def test_kickoff_asks_business_and_buying_path_third(self):
         self.assertTrue(self.kickoff_item(3).startswith("3. **Business and buying path.**"), self.kickoff_item(3))
         self.assertTrue(self.kickoff_item(2).startswith("2. **Page type.**"), self.kickoff_item(2))

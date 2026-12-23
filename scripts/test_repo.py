@@ -3139,7 +3139,7 @@ class B2BLayoutTests(unittest.TestCase):
         names = ("Thrill" + "X", "Thrill" + " X", r"\bAr" + r"sh\b", "Sanwar" + "wala",
                  "Tio" + "zon", r"\bEr" + r"rol\b",
                  r"(?-i:\bDirect" + r"ive\b)", "Direct" + "ive ?Consult" + "ing", "Hawk" + "SEM",
-                 "Marketing" + "Sherpa", "Website " + "Architect")
+                 "Marketing" + "Sherpa", "Website " + "Architect", "Kurz" + "weg", "Bur" + "stein", "Ingham" + "-Smith")
         pattern = re.compile("|".join(names), re.I)
         for path in sorted((ROOT / "skills").rglob("*")):
             if path.is_file() and "__pycache__" not in path.parts:
@@ -3569,15 +3569,19 @@ class BranchReviewTests(unittest.TestCase):
                 step = self.step(name, 1)
                 self.assertIn("Business model and buying path, where the brief has it", step)
                 self.assertIn("the one action the page asks for, unless the page's row names a buying path other than "
-                              "`pending`: the path sets it then", step)
+                              "`pending`: the path sets it then, as the model's layout says, or, with the model "
+                              "`pending`, as the defaults table in `${CLAUDE_PLUGIN_ROOT}/skills/audience-research/"
+                              "assets/conversion-brief-template.md` says", step)
 
     def test_hero_step_2_reads_the_variant_line_and_the_ask_table(self):
         step = self.step("hero.md", 2)
         for said in ("its section line for the deck's `hero`, and its Buying-path variants line for the row's path, say "
                      "what the hero holds and whether it holds a form",
-                     "an entry that names a form in neither line gets no form hero",
-                     "says what the button asks for on every page of that model, a landing page without an entry of its "
-                     "own included",
+                     "unless one of these two lines puts a form in the hero, the page gets no form hero",
+                     "says what the button asks for, also on a page without an entry of its own, such as a landing page",
+                     "Where the entry gives the button another job, as on a contact page or a shop's homepage, the entry "
+                     "wins",
+                     'a shop\'s paid-ad landing page takes the "Ad-to-landing-page match" entry',
                      "the file has no entry for the page type,", "page-types.md` says what the hero holds"):
             with self.subTest(said=said):
                 self.assertIn(said, step)
@@ -3628,8 +3632,8 @@ class BranchReviewTests(unittest.TestCase):
                     self.assertTrue([r for r in rows if r[0].startswith(start)])
 
     def test_tender_page_may_offer_its_file_without_a_form(self):
-        self.assertIn("Unless buyers book, pay or download on the page, warm or search visitors find a short form in "
-                      "the first screen.", self.check_cells("checks-b2b-services.md"))
+        self.assertIn("Unless buyers book, pay or download the committee item on the page, warm or search visitors "
+                      "find a short form in the first screen.", self.check_cells("checks-b2b-services.md"))
 
     def test_the_defaults_table_has_its_place(self):
         template_path = "skills/audience-research/assets/conversion-brief-template.md"

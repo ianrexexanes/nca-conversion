@@ -141,7 +141,7 @@ Sources:
 
 ### Let visitors pick a plan first and put feature detail further down
 
-Treat the pricing page as the place to choose a plan, so lead with the plans and their buttons. Readers who need more before paying can scroll to a fuller feature breakdown underneath. If one feature is what separates two plans, name it on the plan itself.
+Treat the pricing page as the place to choose a plan, so lead with the plans and their buttons. Readers who need more before paying can scroll to a fuller feature breakdown underneath.
 
 Sources:
 

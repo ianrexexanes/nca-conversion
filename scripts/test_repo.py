@@ -3306,6 +3306,14 @@ class ModelCheckTests(unittest.TestCase):
                 self.assertIn("becomes one finding", top)
                 self.assertIn("changes no factor score", top)
 
+    def test_both_audit_files_say_the_same_roles(self):
+        said = ("`landing` for a shop's product page and for a sign-up, trial or booking page that is only its form, "
+                "and `service` for every other page outside the three roles that keeps its menu, such as a B2B About, "
+                "Pricing or packages, Case study or Contact page")
+        for where, text in (("SKILL.md", cpa_skill()), ("audit.md", read("skills", "cro", "references", "audit.md"))):
+            with self.subTest(file=where):
+                self.assertIn(said, flat(text))
+
     def test_hero_and_page_read_the_model_layout(self):
         hero_step = step_of(read("skills", "cro", "references", "hero.md"), 2)
         for part in ("`## Business model and buying path`", "names a business model other than `pending`",
@@ -3439,13 +3447,61 @@ class BetaModelTests(unittest.TestCase):
             self.assertIn(said, pricing)
 
     def test_saas_no_check_asks_for_false_urgency(self):
-        for row in self.rows(self.CHECKS[0]):
-            if re.search(r"crossed|countdown|timer", row[0], re.I):
-                self.assertRegex(row[0], r"true|real", row[0])
+        found = [r[0] for r in self.rows(self.CHECKS[0]) if re.search(r"crossed|countdown|timer", r[0], re.I)]
+        self.assertTrue(any("countdown" in c.lower() for c in found), found)
+        for check in found:
+            self.assertRegex(check, r"\b(is|are) (real|true)\b", check)
+
+    def test_beta_layouts_have_the_path_table_and_page_roles(self):
+        for path in self.LAYOUTS:
+            text = path.read_text(encoding="utf-8")
+            for value in ("Sign up alone", "Through a salesperson", "Tender or committee", "Book a date",
+                          "On the spot", "pending"):
+                with self.subTest(file=path.name, value=value):
+                    self.assertRegex(text, r"(?m)^\| `%s` \|" % value)
+            with self.subTest(file=path.name):
+                self.assertIn("`page.role` is `homepage` for the homepage and `service` for every other page", flat(text))
+
+    def test_saas_sign_up_screen_offers_log_in_and_the_privacy_notice(self):
+        sections = self.part(self.SAAS, "Sign-up or trial start", "Sections").lower()
+        for said in ("log in", "privacy"):
+            self.assertIn(said, sections)
+
+    def test_saas_rules_a_later_edit_could_lose(self):
+        rows = self.rows(self.CHECKS[0])
+        self.assertTrue([r for r in rows if "qualifying question" in r[0] and r[3] == "Not a problem"])
+        rating = [r[0] for r in rows if "rating" in r[0]]
+        self.assertTrue(any("Where no card is needed" in c for c in rating), rating)
+        self.assertIn("both sold", self.part(self.SAAS, "Pricing", "Sections"))
+
+    def test_bookings_layout_serves_dates_stays_and_open_times(self):
+        text = flat(self.BOOKINGS.read_text(encoding="utf-8"))
+        for said in ("**fixed dates**", "**open times**", "**stays**", "a stay asks for arrival and departure",
+                     "Where payment is taken now", "Where a person delivers the offer"):
+            with self.subTest(said=said):
+                self.assertIn(said, self.BOOKINGS.read_text(encoding="utf-8") if said.startswith("**") else text)
+
+    def test_bookings_checks_ask_no_person_where_none_delivers(self):
+        offer = [r for r in self.rows(self.CHECKS[1]) if r[1] == "Offer page"]
+        self.assertTrue([r for r in offer if r[0].startswith("Where a person delivers the offer")])
+        self.assertTrue([r for r in offer if r[0] == "The price stands beside the booking button."])
+
+    def test_sign_up_form_rule_does_not_cite_marketingsherpa(self):
+        text = read("docs", "playbook", "homepage.md")
+        rule = text.partition("### Put the sign-up form in the hero with one-click login")[2].partition("\n### ")[0]
+        self.assertTrue(rule)
+        self.assertNotIn("MarketingSherpa", rule)
+
+    def test_the_skills_say_the_two_layouts_are_a_beta(self):
+        for parts in (("skills", "cro", "references", "page.md"), ("skills", "conversion-page-build", "SKILL.md"),
+                      ("skills", "conversion-page-audit", "SKILL.md")):
+            with self.subTest(file="/".join(parts)):
+                said = [t for t in re.split(r"(?<=\.)\s", flat(read(*parts))) if "are a beta" in t]
+                self.assertTrue([t for t in said if "saas" in t.lower() and "booking" in t.lower()], said)
 
     def test_bookings_first_screen_and_booking_order(self):
         home = self.entry(self.BOOKINGS, "Homepage").lower()
-        for word in ("what", "where", "for whom", "next date", "without scrolling"):
+        for word in ("what", "where", "for whom", "next date", "without scrolling", "dates"):
             self.assertIn(word, home)
         sections = self.part(self.BOOKINGS, "Booking or enrolment page", "Sections")
         names = [n.lower() for n in re.findall(r"(?m)^\d+\. \*\*([^*]+)\*\*", sections)]
@@ -3454,7 +3510,8 @@ class BetaModelTests(unittest.TestCase):
         self.assertEqual(at, sorted(at))
 
     def test_bookings_terms_and_full_dates_stand_at_the_button(self):
-        self.assertIn("cancel", self.entry(self.BOOKINGS, "Offer page").lower())
+        hero = next(l for l in self.part(self.BOOKINGS, "Offer page", "Sections").splitlines() if "(deck `hero`" in l)
+        self.assertIn("cancel", hero.lower())
         booking = self.entry(self.BOOKINGS, "Booking or enrolment page").lower()
         for said in ("cancel", "beside", "no account", "waiting list", "next date"):
             self.assertIn(said, booking)

@@ -20,7 +20,8 @@ set, is inherited, not re-decided).
 `## Business model and buying path`: business model plus buying path plus page type picks the layout.
 Use `references/page-types-<model>.md`, with `<model>` set by the row's business model: `b2b-services`
 (B2B services and lead-gen), `ecommerce` (D2C e-commerce), `saas` (SaaS and sign-up) or `bookings`
-(Bookings and enrolments), and take its Buying-path variants entry for the row's path. When the model
+(Bookings and enrolments), and take its Buying-path variants entry for the row's path. The `saas` and `bookings` layouts are a beta: say so in the
+page plan and in your reply. When the model
 is `pending` or the page has no row, use
 `references/page-types.md`, with no error. The row's page goal is the end goal of the page's CTA, and
 the temperature in `## Traffic and awareness` sizes the first ask. Read each page's own row, because a

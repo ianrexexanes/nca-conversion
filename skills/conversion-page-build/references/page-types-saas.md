@@ -20,9 +20,9 @@ On every page here:
   else the calendar, else the contact page. Other routes are text links.
 - **Terms under the button.** One short line under every button that starts or buys: what is free and for how long, the price that
   follows or what decides it, whether a card is needed and how to leave.
-- **Header.** Logo, a short menu with Pricing, the button and a quiet "Log in" text link. `page.role` is
+- **Header.** Logo, a short menu with Pricing (plus Docs for a developer tool), the button and a quiet "Log in" text link. `page.role` is
   `homepage` for the homepage and `service` for every other page, which all keep the menu.
-- **Product on view.** A real screen or a short silent clip, never stock or an invented screen.
+- **Product on view.** A real screen, a short silent clip or, for a developer tool, real code; never stock or an invented screen.
 - **Closer.** The hero in small: three to five bullets, one proof, the button.
 - **Proof.** It names a person, company, review platform or document the reader can check.
 - **Truth.** Counts, ratings, limits, deadlines and old prices appear only when true and current.
@@ -52,7 +52,7 @@ changes only the ask.
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). As above.
-2. **Hero** (deck `hero`; playbook Hero; register medium). Headline: the outcome and who it is for. Then what it does and how long setup takes. The button, with the starting price or free plan in its terms line. A real screen. Two proofs, such as a sourced rating and the user count beside the no-card note.
+2. **Hero** (deck `hero`; playbook Hero; register medium). Headline: the outcome and who it is for. Then what it does and how long setup takes. The button, with the starting price or free plan in its terms line. A real screen. Two proofs, such as a sourced rating and the user count, beside the no-card note where no card is needed.
 3. **Proof** (deck `proof`; playbook Proof; register high). Named customers, the sourced rating and one quote with a result.
 4. **Problem, kept short** (deck `pain`; playbook Problem; register low). The job as done today and what it costs, in the buyer's words.
 5. **What gets done** (deck `value`, the first blocks; playbooks Outcome and Solution; register low). A block per main job: the result as heading, a real screen, a text link to its feature page.
@@ -63,8 +63,6 @@ changes only the ask.
 10. **Team** (deck `team`; playbook Team; register medium). Who builds and supports it, with real names and photos.
 11. **FAQ** (deck `faq`; playbooks FAQ and Objections; register medium). Real objections: after the trial, the card, cancelling, moving data in, getting the team to use it.
 12. **Closer** (deck `closer`; playbooks Closer and CTA; register high). The outcome and the reason to start now.
-
-Guarantee sits on Pricing; here the leaving terms stand under the button.
 
 ### Buying-path variants
 
@@ -125,8 +123,8 @@ Choosing a plan is the page's one job. Do not argue the problem again.
 
 1. **Header** (deck `header`; playbook Header; register low). As above.
 2. **Hero** (deck `hero`; playbook Hero; register medium). One line on what every plan gives and what can be tried free, the button with its terms line and proof in both slots, short enough that the plans start on the first screen.
-3. **Plans** (deck `value`, one block per plan; playbook Value stack; register high). Plans and buttons lead. Side by side: who each is for, limits, price, button, and the feature that separates it from the next. A free plan is a card too. Mark the recommended plan. Every plan button says the same words and opens the sign-up with that plan chosen. A plan sold through sales has a text link in its card, worded as what it opens.
-4. **Price terms and limits** (deck `value`, the next block; playbooks Value stack and Solution; register high). Both billing periods are in view or one switch away. The price on show says how it is billed; a yearly price has its yearly total beside it, and a saving is stated in money. Say what each limit does (stops, charges or asks to upgrade) and costs. Below, the full features by plan.
+3. **Plans** (deck `value`, one block per plan; playbook Value stack; register high). Plans and buttons lead. Side by side: who each is for, limits, price, button, and the feature that separates it from the next. A free plan is a card too. Mark the recommended plan. One plan alone: no mark, nothing to compare. Every plan button says the same words and opens the sign-up with that plan chosen. A plan sold through sales says what decides its price and has a text link in its card, worded as what it opens.
+4. **Price terms and limits** (deck `value`, the next block; playbooks Value stack and Solution; register high). Where monthly and yearly billing are both sold, both are in view or one switch away. The price on show says how it is billed; a yearly price has its yearly total beside it, and a saving, where there is one, is stated in money. Say what each limit does and costs. Below, the full features by plan.
 5. **Customer proof** (deck `value`, the last block; playbook Proof; register high). One named paying customer and what they got.
 6. **After sign-up** (deck `how`; playbook Mechanism; register medium). What happens on the click, what to set up and when the first charge falls.
 7. **Leaving** (deck `guarantee`; playbook Guarantee; register high). The cancel, refund and data terms the business keeps. With none, say when the buyer commits.
@@ -145,7 +143,6 @@ Choosing a plan is the page's one job. Do not argue the problem again.
 [answer the fear](../../../docs/playbook/pricing.md#rework-the-pricing-page-to-answer-fear-and-uncertainty) ·
 [the recommended plan](../../../docs/playbook/pricing.md#make-the-plan-you-want-chosen-look-different-from-the-others) ·
 [price without a click](../../../docs/playbook/pricing.md#make-price-blocks-clickable-or-show-the-price-without-a-click) ·
-[lower the risk](../../../docs/playbook/pricing.md#reduce-perceived-risk-with-a-guarantee-return-policy-or-free-trial) ·
 [plan first, detail below](../../../docs/playbook/pricing.md#let-visitors-pick-a-plan-first-and-put-feature-detail-further-down)
 
 ## Customer stories
@@ -186,8 +183,8 @@ A screen in the product. `form-and-signup-audit.md` in the conversion-page-audit
 
 ### Sections
 
-1. **Way back** (playbook Header; register low). No menu. The logo, unlinked, and one link back to the page before.
-2. **What they get** (playbook CTA; register high). A heading with what they are starting, what happens next and the trial terms right beside the button. A card is asked for only where the business needs it, with the reason and the date of the first charge.
+1. **Way back** (playbook Header; register low). No menu. The logo, unlinked, one link back to the page before and a "Log in" link for people who have an account.
+2. **What they get** (playbook CTA; register high). A heading with what they are starting, what happens next and the trial terms right beside the button, with links to the terms of use and the privacy notice that open in a new tab. A card is asked for only where the business needs it, with the reason and the date of the first charge.
 3. **Fields** (playbook CTA; register high). The fewest that open an account: one-click login with a provider buyers use, or email and, if needed, a password. One column, visible labels. Name, company, team size and phone wait until inside.
 4. **Errors and passwords** (playbook CTA; register high). Password rules show before typing; pasting works. An error sits by its field, says how to fix it and keeps what was typed.
 5. **One proof** (playbook Proof; register high). A rating, user count or short quote, small, beside the form.
@@ -253,7 +250,7 @@ Help comes first, then a person. The one button is the question form's; the tria
 
 - **`Through a salesperson`**: the form may add the one question sales needs, such as team size.
 - **`Tender or committee`**: link data and price sheets beside the form and name a contact for tender questions.
-- **`Book a date`**: the button books a demo date from the calendar; the form stays for questions.
+- **`Book a date`**: the form also asks for the demo date wanted; the calendar is a text link.
 
 ### Sources
 

@@ -796,7 +796,6 @@ Offer email plus Google or Apple login, so signing up is as short as possible.
 Sources:
 
 - ThrillX, "Turning Your Website Into a Revenue-Generating Machine | The Business Creators' Radio Show | ThrillX": [25:12](https://youtu.be/q7CNSVLaKBY?t=1512)
-- MarketingSherpa: [a tested redesign of a software product page](https://marketingsherpa.com/article/case-study/conversion-optimization-B2B)
 
 ## Bookings and enrolments
 

@@ -1,6 +1,6 @@
 # Contributing
 
-nca-conversion is a Claude Code plugin: Markdown skills and reference files, plus Python scripts that use only the standard library. Everything here is public, so what you write will be read by strangers.
+nca-conversion is a Claude Code plugin: Markdown skills and reference files, plus Python scripts that use the standard library, plus Playwright for the four browser scripts. Everything here is public, so what you write will be read by strangers.
 
 ## Report a problem or suggest something
 
@@ -19,7 +19,7 @@ Clone with the HTTPS address: `git clone https://github.com/ianrexexanes/nca-con
 
 ## The three checks
 
-Run them from the repository root. Python 3.10 or later is enough; the scripts need no packages.
+Run them from the repository root. Python 3.10 or later is enough; the checks need no packages.
 
 ```
 python3 -m unittest -v scripts.test_repo

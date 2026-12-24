@@ -3880,6 +3880,23 @@ class Release051DocsTests(unittest.TestCase):
                  "Then run `/nca-conversion:cro setup` once, and `/nca-conversion:cro audit https://your-page.example/` for a first result. You need Python 3.10 or later.")
         self.lacks("README.md", "Version 2")
 
+    def test_privacy_names_every_other_receiver_and_read(self):
+        self.has("PRIVACY.md", "| Other hosts the audited page loads from |", "show your IP address to those hosts",
+                 "local Lighthouse writes no such log", "The same holds for NotebookLM, which gets your research questions, and for Paper",
+                 "| Your list of installed Claude plugins and npm's global folder |")
+
+    def test_standard_library_claims_name_playwright(self):
+        said = "Python scripts that use the standard library, plus Playwright for the four browser scripts"
+        for name in ("PRIVACY.md", "CONTRIBUTING.md"):
+            self.has(name, said)
+        self.has("CONTRIBUTING.md", "the checks need no packages")
+        self.lacks("CONTRIBUTING.md", "the scripts need no packages")
+
+    def test_privacy_says_what_is_kept(self):
+        self.has("PRIVACY.md", "reports, copy decks, screenshots, page text, `network-log.json`, `form.json` and `clarity.json`",
+                 "Two downloads stay outside both places", "`~/.cache/ms-playwright` on Linux")
+        self.lacks("PRIVACY.md", "Nothing is kept anywhere else.")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -3907,6 +3907,24 @@ class Release051DocsTests(unittest.TestCase):
         self.has("docs/MIGRATION-0.4-to-0.5.md", "If you pasted allow rules from `setup --permissions`, run it again, because the rules name the version's folder.",
                  "Since 0.5.1 the same goes for an About, Pricing, Case study or Contact page whose row names a business model, with a before from 0.5.0 or older.")
 
+    def test_own_words_check_reads_saved_answers(self):
+        self.has("docs/playbook/sources.md", "--sources .study/transcripts --sources <saved answers folder>",
+                 "Take citation markers such as [1] out of saved answers first, because they break the eight-word runs.")
+
+    def test_conflicts_cover_carousels_bookings_and_old_prices(self):
+        path = ROOT / "docs/playbook/conflicts.md"
+        self.assertEqual(len(re.findall(r"^### ", path.read_text(encoding="utf-8"), re.M)), 40)
+        entry = md_section(path, "### Carousels and sliders")
+        self.assertEqual([line.split(":")[0] for line in entry.splitlines() if line.startswith("- ")],
+                         ["- The sources", "- The plugin", "- Default", "- Still open"])
+        self.assertIn("Show the items in a grid or a list. A product photo gallery the shopper swipes is the store template's own control "
+                      "and may stay. A carousel is at most a split test on a live page. No buying path or register changes this.", entry)
+        self.assertIn("A bookings contact page is the exception: its button books, and a question form with its own send button sits below.",
+                      md_section(path, "### Where a button on a landing page should lead"))
+        price = md_section(path, "### A raised compare-at price to make the saving look larger")
+        self.assertIn("the lowest price of at least the 30 days before it", price)
+        self.assertIn("https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528", price)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -3849,6 +3849,15 @@ class Release051SkillTextTests(unittest.TestCase):
             "question, and run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/cro/scripts/deck_check.py \"<deck>\"` on it again."),
             out)
 
+    def test_check_runs_the_site_gate_once_per_deck(self):
+        self.assertIn("for `PARITY` and `FAQ_SCHEMA`. When the pages have different decks, run the site gate once per "
+                      "deck, each time with the `--map` lines of that deck's pages.", self.step("check.md", 2))
+
+    def test_check_reads_one_target_and_a_page_without_a_form(self):
+        self.assertIn("`ONE_TARGET` is a WARN when the targets differ only after the `?`, as plan buttons do that open one "
+                      "sign-up with the plan chosen: check that each opens the right plan.", self.step("check.md", 5))
+        self.assertIn("A page with no form is SKIPPED here, and the row names the page's action.", self.step("check.md", 8))
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

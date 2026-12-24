@@ -93,7 +93,7 @@ term buyers search for. Another service gets its own page.
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). As described above.
-2. **Hero** (deck `hero`; playbook Hero; register medium). The result this segment gets from this service, how it is delivered, the button with its doubt reducers and proof from the same segment. For warm and search visitors, a short form sits in the hero, beside the image or in its place.
+2. **Hero** (deck `hero`; playbook Hero; register medium). The result this segment gets from this service, how it is delivered, the button with its doubt reducers and proof from the same segment. With no checkout, calendar or download behind the button, warm and search visitors get a short hero form.
 3. **Proof** (deck `proof`; playbook Proof; register high). Clients of this segment who bought this service: name, role and firm, starting point, result and how long it took.
 4. **Problem and its knock-on costs** (deck `pain`; playbook Problem; register low). This segment's pain in their words, what each leads to and why their own fixes fail. Keep it short for warm visitors.
 5. **What they get** (deck `value`, one block per selling point; playbooks Outcome and Solution; register low). A benefit headline, a number where the brief has one, what the company does differently and proof under the claim.
@@ -109,7 +109,7 @@ term buyers search for. Another service gets its own page.
 
 - **`Through a salesperson`**: the hero form asks only what the first call needs. A qualifying question stays only when sales cannot reply without it.
 - **`Tender or committee`**: Proof adds a reference list and certificates, and Scope reads as a sample scope of work. A data sheet or specification downloads without a form; a form is only for something made for this buyer, and asks what is needed to send it.
-- **`Book a date`**: the button and every repeat open the calendar for the audit or visit. On a page fed by paid ads a short form in the hero comes first, as the table says.
+- **`Book a date`**: every button opens the calendar. Fed by paid ads, every button leads to a short hero form that opens it, as the table says.
 - **`On the spot`**: the fixed package and its price stand beside the button from the hero on; Scope lists what is in it.
 
 ### Sources
@@ -214,7 +214,7 @@ No second offer competes with the form.
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). As described above.
-2. **Hero with the form** (deck `hero`; playbooks Hero and CTA; register high). A heading that says what the reader gains, not "Contact us". One column, visible labels, four fields at most: name, email and the question about their case, phone only where sales needs it. Beside the form, as benefit lines, three or four short points on what happens after sending: who reads it, when they reply, what the first talk covers.
+2. **Hero with the form** (deck `hero`; playbooks Hero and CTA; register high). A heading that says what the reader gains, not "Contact us". One column, visible labels, four fields at most: name, email and the question about their case, phone only where sales needs it. Beside the form, as benefit lines (Direct pages only), three or four short points on what happens after sending: who reads it, when they reply, what the first talk covers.
 3. **Proof** (deck `proof`; playbook Proof; register high). One client quote or result beside the form.
 4. **How it works** (deck `how`; playbook Mechanism; register medium). The steps after that first reply, up to the start of the work.
 5. **Who answers** (deck `team`; playbook Team; register medium). A named person with a photo, a role and their phone line.

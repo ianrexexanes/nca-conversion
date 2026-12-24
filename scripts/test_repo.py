@@ -3932,6 +3932,16 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn(said, send)
         self.assertLess(send.index("Always print the exact command"), send.index("Under the command"))
 
+    def test_b2b_hero_form_and_contact(self):
+        service = self.layout("b2b-services", "Service page")
+        self.assertIn("With no checkout, calendar or download behind the button, warm and search visitors get a short hero "
+                      "form.", service)
+        self.assertNotIn("beside the image or in its place", service)
+        self.assertIn("- **`Book a date`**: every button opens the calendar. Fed by paid ads, every button leads to a short "
+                      "hero form that opens it, as the table says.", service)
+        self.assertIn("as benefit lines (Direct pages only), three or four short points",
+                      self.layout("b2b-services", "Contact"))
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

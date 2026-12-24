@@ -3815,6 +3815,19 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("is a second action. One layout is an exception: on a bookings contact page the button books, and a "
                       "question form with its own send button sits below it for people who are not ready.", repeat)
 
+    def test_the_build_skill_yields_to_the_layout_file(self):
+        build = self.said("conversion-page-build", "SKILL.md")
+        self.assertIn("Where a layout file applies, its entry's sections and their order replace the eleven below. Write "
+                      "that page as `../cro/references/page.md` says: a copy deck, or a page plan for a screen such as a "
+                      "cart. In a section spec, `section_type` is then the deck section's name (`header`, `team`, `closer` "
+                      "and so on).", build)
+        self.assertIn("section_type: <one of the eleven, or the deck section's name where a layout file applies>", build)
+        self.assertNotIn("across all eleven sections", build)
+        cell = next(l for l in read("skills", "design-handoff", "references", "section-to-component.md").splitlines()
+                    if l.startswith("| `section_type` |"))
+        self.assertIn("A deck section name picks its row in \"Layout families by section\" below, whose last column says "
+                      "which of the eleven it stands for", cell)
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

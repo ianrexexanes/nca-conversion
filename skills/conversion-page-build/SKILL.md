@@ -28,6 +28,10 @@ each page's own row, because a site can mix buying paths. A `Tender or committee
 committee-ready, low-commitment item, never a cold call booking; a `pending` path is `NOT ESTABLISHED`,
 never defaulted to leads.
 
+Where a layout file applies, its entry's sections and their order replace the eleven below. Write that
+page as `../cro/references/page.md` says: a copy deck, or a page plan for a screen such as a cart. In
+a section spec, `section_type` is then the deck section's name (`header`, `team`, `closer` and so on).
+
 ## The procedure: two writing passes, then a spec
 
 Every section below gets written in two passes, in that order, and the second never leaks into the
@@ -43,7 +47,7 @@ done:
 2. **Write it in the register the brief specifies.** Register decides claim intensity, what counts
    as proof, whether urgency is usable at all, and how directly the page asks — it is not a tone
    pass applied after the copy is otherwise done. Pull the register named in the brief's Register
-   section and hold it across all eleven sections without re-deciding it mid-page.
+   section and hold it across the whole page without re-deciding it mid-page.
 
 Skip step 1 and you get fluent copy arguing the wrong thing to the right person. Skip step 2 and you
 get an accurate argument nobody in this register will finish reading. Merge them into one pass and
@@ -87,7 +91,7 @@ Produce one section spec per section, alongside the copy, in this exact shape �
 consumes it by these five key names and no others:
 
 ```yaml
-section_type: <one of the eleven>
+section_type: <one of the eleven, or the deck section's name where a layout file applies>
 purpose: <what this section has to accomplish, from the framework pass>
 content_hierarchy: <what a reader takes in first, second, third within the section>
 components: <the concrete elements — heading, subhead, media slot, form, comparison table, badge…>

@@ -3746,6 +3746,39 @@ class BranchReviewTests(unittest.TestCase):
             self.assertLessEqual(len(line), 110, line)
 
 
+class Release051SkillTextTests(unittest.TestCase):
+    """0.5.1: what the procedures, skills, layouts and check sets now say."""
+
+    def said(self, *parts):
+        return flat(read("skills", *parts))
+
+    def step(self, name, n):
+        return step_of(read("skills", "cro", "references", name), n)
+
+    def layout(self, model, entry):
+        return flat(md_section(BUILD_REFERENCES / ("page-types-%s.md" % model), "## " + entry))
+
+    def check_rows(self, model):
+        return table_rows(read("skills", "conversion-page-audit", "references", "checks-%s.md" % model))
+
+    def test_wireframe_takes_the_hero_type_from_the_deck(self):
+        layout = self.step("wireframe.md", 3)
+        self.assertIn("unless the section's job says otherwise. Say in the output which of the two was used. On either "
+                      "route the hero follows its visual line in the deck, which opens with the hero type: `Form hero:` "
+                      "gets `form-split`, and `Image hero:` or `Video hero:` gets `split-media`. Awareness decides only "
+                      "when that line names no type: cold visitors get `split-media`, warm visitors `form-split`.", layout)
+        self.assertNotIn("awareness decides the hero, so", layout)
+        notes = self.step("wireframe.md", 8)
+        self.assertIn("the hero type the deck names", notes)
+        self.assertNotIn("the awareness that picked the hero", notes)
+
+    def test_wireframe_draws_a_shot_nobody_has_yet(self):
+        first = self.step("wireframe.md", 1)
+        self.assertIn("A named gap in the deck becomes a hole in every frame. One FAIL does not stop you: `PLACEHOLDER` "
+                      "on a `visual` line, a photo or capture nobody has yet. The figure's box shows the missing shot in "
+                      "the deck's words, and the report lists it as open.", first)
+
+
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""
 

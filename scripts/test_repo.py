@@ -3778,6 +3778,43 @@ class Release051SkillTextTests(unittest.TestCase):
                       "on a `visual` line, a photo or capture nobody has yet. The figure's box shows the missing shot in "
                       "the deck's words, and the report lists it as open.", first)
 
+    def test_hero_stops_on_a_page_without_a_deck(self):
+        self.assertIn("the entry wins. When none of the entry's lines names a deck section, as on a cart, a checkout, a "
+                      "collection page, a sign-up screen or a booking page, the page has no hero and no copy deck: write "
+                      "nothing, say so, and name `/cro page`, which writes its page plan.", self.step("hero.md", 2))
+
+    def test_page_and_hero_read_the_offer_file(self):
+        self.assertIn("When `Offer — <Name>.md` sits beside the brief, as `offer-architect` saves it, read it too: the "
+                      "value, guarantee and button texts take its stack, its terms and its first ask. Confirm with the user "
+                      "anything it marks as a recommendation or `NOT ESTABLISHED` before you write it.",
+                      self.step("page.md", 1))
+        self.assertIn("When `Offer — <Name>.md` sits beside the brief, read it too: the promise and the button take its "
+                      "result, its terms and its first ask, and anything it marks as a recommendation or `NOT ESTABLISHED` "
+                      "is confirmed with the user first.", self.step("hero.md", 1))
+
+    def test_a_search_page_plan_keeps_the_keyword(self):
+        self.assertIn("say so, and skip steps 3 to 12. On a Search page the plan also gives the six placements in "
+                      "`${CLAUDE_PLUGIN_ROOT}/skills/cro/references/modes.md`: the title, the meta description, the "
+                      "address, the H1, the first sentence and an H2.", self.step("page.md", 2))
+        self.assertTrue(self.step("page.md", 1).endswith(
+            "A page that gets a page plan instead of a deck (step 2) needs no awareness and no page role, so leave those "
+            "questions out."))
+
+    def test_the_layout_entry_names_the_playbooks(self):
+        self.assertIn("Write each section through its playbooks. Where step 2 took a model's layout, the section's own "
+                      "line there names them. Otherwise the \"Playbooks that write it\" cell of the section's row in the "
+                      "order table does. They live in `${CLAUDE_PLUGIN_ROOT}/skills/conversion-page-build/references/"
+                      "section-playbooks.md`.", self.step("page.md", 4))
+
+    def test_a_layout_may_send_the_button_elsewhere(self):
+        self.assertIn("on a page with a form that place is the form. A layout entry that names another place for the button "
+                      "wins: on a bookings Contact page the button leads to the booking page, and only the question form's "
+                      "own button sends the form.", self.step("page.md", 5))
+        repeat = flat(section(read("skills", "conversion-page-build", "references", "section-playbooks.md"),
+                              "Repeating the action"))
+        self.assertIn("is a second action. One layout is an exception: on a bookings contact page the button books, and a "
+                      "question form with its own send button sits below it for people who are not ready.", repeat)
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

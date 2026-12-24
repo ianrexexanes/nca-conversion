@@ -321,7 +321,8 @@ is never more than one section away from the button.
   that variant's words.
 - Each button goes where the others go: every repeat goes to the same place, and on a page with a form,
   every button leads to the form. A button that opens a pop-up, a calendar or another page the form does
-  not use is a second action.
+  not use is a second action. One layout is an exception: on a bookings contact page the button books,
+  and a question form with its own send button sits below it for people who are not ready.
 - The doubt reducers sit under every repeat (in a deck, `cta.fud`), each time naming the same
   commitment point. The reader decides at the moment of the click, so the answer to the worry that
   stops it has to be there.

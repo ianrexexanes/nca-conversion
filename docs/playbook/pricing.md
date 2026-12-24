@@ -86,7 +86,7 @@ Sources:
 
 ### Make each step up save the same amount to steer buyers to the middle option
 
-A drinks brand pushed shoppers to the three-pack this way. One speaker reports about 12 percent higher conversion and about 5 percent higher order value and revenue per visitor. The test changed a second thing at once: the crossed-out prices went up while buyers paid the same.
+A drinks brand pushed shoppers to the three-pack this way. One speaker reports about 12 percent higher conversion and about 5 percent higher order value and revenue per visitor. The test changed a second thing at once: the crossed-out prices went up while buyers paid the same. Do not copy that part: use real former prices only ([why](conflicts.md#a-raised-compare-at-price-to-make-the-saving-look-larger)).
 
 Sources:
 

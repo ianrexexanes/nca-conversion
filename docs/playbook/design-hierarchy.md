@@ -8,7 +8,7 @@ Rules are grouped by business model. Under each rule, Sources lists the videos i
 
 ### Rank every element by size, weight and colour
 
-Decide what matters most and make it larger, bolder or higher in contrast, then quiet everything else. The eye should travel headline, supporting text, button, and a page where all items look alike gives it no path. Several videos report that one store's conversion rate rose 64 percent and its revenue per visitor 52 to 72 percent, depending on the video, once the competing elements in its first screen were put in order, and that redesigns of this kind brought 80 percent more conversions for a store and 187 percent more qualified leads for a B2B client.
+Decide what matters most and make it larger, bolder or higher in contrast, then quiet everything else. The eye should travel headline, supporting text, button, and a page where all items look alike gives it no path. Several videos report that one store's conversion rate rose 64 percent and its revenue per visitor 52 to 72 percent, depending on the video, once the competing elements in its first screen were put in order, and that whole-page redesigns, copy included, brought 80 percent more conversions for a store and 187 percent more qualified leads for a B2B client.
 
 Sources:
 

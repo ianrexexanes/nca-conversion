@@ -577,7 +577,7 @@ Sources:
 
 ### Test an entirely new page version late and ramp up slowly
 
-Start at 10 percent of traffic and increase. One speaker reports typical gains of 30 to 60 percent but warns of large losses, and reports lifts of 109 percent and 45.5 percent for two clients from a new layout tested against the old page. Run it only where traffic and conversions are sufficient.
+Start at 10 percent of traffic and increase. One speaker reports typical gains of 30 to 60 percent but warns of large losses, and reports lifts of 109 percent and 45.5 percent for two clients from a new layout tested against the old page. Split test it only where traffic and conversions are sufficient.
 
 Sources:
 

@@ -42,6 +42,8 @@ Some rules ask for a deadline, a stock count or a saving. Show one only when it 
 
 The Sources list under each rule gives each video as timestamp links, checklist items by number, and each article as a link.
 
+Advice that bears on several topics appears in each of their files, so the count of 951 includes repeats.
+
 ## Where sources disagree
 
 Creators sometimes advise opposite things for the same page. [conflicts.md](conflicts.md) sets these cases side by side and gives a default for each one. An entry marked "Still open: yes" is not settled yet, so its default may change in a later release.

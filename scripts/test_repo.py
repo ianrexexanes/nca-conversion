@@ -3925,6 +3925,21 @@ class Release051DocsTests(unittest.TestCase):
         self.assertIn("the lowest price of at least the 30 days before it", price)
         self.assertIn("https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528", price)
 
+    def test_short_form_rules_do_not_claim_bookings(self):
+        for name, heading in (("contact-and-forms.md", "### Use a short form, not a calendar booking, for paid ad traffic"),
+                              ("landing-page.md", "### Ask for simple details in a short form before a calendar booking")):
+            entry = md_section(ROOT / "docs/playbook" / name, heading)
+            with self.subTest(doc=name):
+                self.assertTrue(entry)
+                self.assertNotIn("Also applies to Bookings", entry)
+
+    def test_playbook_rule_wording(self):
+        self.has("docs/playbook/design-hierarchy.md", "whole-page redesigns, copy included, brought 80 percent more conversions")
+        self.has("docs/playbook/cart-and-checkout.md", "One checklist advises a grey background so the fields feel more trustworthy.")
+        self.has("docs/playbook/pricing.md", "Do not copy that part: use real former prices only ([why](conflicts.md#a-raised-compare-at-price-to-make-the-saving-look-larger)).")
+        self.has("docs/playbook/README.md", "Advice that bears on several topics appears in each of their files, so the count of 951 includes repeats.")
+        self.has("docs/playbook/testing.md", "Split test it only where traffic and conversions are sufficient.")
+
 
 if __name__ == "__main__":
     unittest.main()

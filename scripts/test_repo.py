@@ -3995,6 +3995,14 @@ class Release051SkillTextTests(unittest.TestCase):
                 self.assertEqual(row[:4], [check, page_type, priority, "Fix now"])
                 self.assertTrue(row[4].endswith(playbook + source), row[4])
 
+    def test_saas_and_bookings_checks_match_their_layouts(self):
+        rows = self.check_rows("saas")
+        at = next(i for i, r in enumerate(rows) if r[0].startswith("Where a shorter and a yearly plan"))
+        self.assertEqual(rows[at + 1][:4], ["The price shown says how it is billed, and a yearly price shows its yearly "
+                                            "total.", "Pricing", "3/1*", "Fix now"])
+        self.assertIn(["The page gives a way on to the dates or to a quote.", "About"],
+                      [r[:2] for r in self.check_rows("bookings")])
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

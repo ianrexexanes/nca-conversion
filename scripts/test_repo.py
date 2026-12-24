@@ -3923,6 +3923,15 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("**Register:** [archetype] [" + said + "]",
                       self.said("conversion-page-audit", "references", "report-template.md"))
 
+    def test_the_consent_command_comes_with_the_rest_of_the_fill(self):
+        send = self.step("form.md", 7)
+        said = ("Under the command, list what else the script fills in, from `forms[0].filled` in "
+                "`<folder>/simulated-success/form.json`: each choice in a list, each ticked box by its label, above all a "
+                "terms or consent box, and each test value such as the phone number. Text fields get the consent line in "
+                "the real send. On that yes the user runs the command")
+        self.assertIn(said, send)
+        self.assertLess(send.index("Always print the exact command"), send.index("Under the command"))
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

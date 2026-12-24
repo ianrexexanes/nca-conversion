@@ -1197,7 +1197,7 @@ Sources:
 
 ### Ask for simple details in a short form before a calendar booking
 
-For paid traffic, booking adds friction before trust exists. A short form is easier. For cold traffic where lead quality matters, one video prefers a dedicated page over a quiz or a brief lead form, because people then understand what they are signing up for and are better qualified. Also applies to Bookings and enrolments.
+For paid traffic, booking adds friction before trust exists. A short form is easier. For cold traffic where lead quality matters, one video prefers a dedicated page over a quiz or a brief lead form, because people then understand what they are signing up for and are better qualified.
 
 Sources:
 

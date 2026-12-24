@@ -214,7 +214,7 @@ Sources:
 
 ### Use a short form, not a calendar booking, for paid ad traffic
 
-Booking adds friction before trust exists. Ask for simple details first and arrange the time afterwards. Also applies to Bookings and enrolments.
+Booking adds friction before trust exists. Ask for simple details first and arrange the time afterwards.
 
 Sources:
 

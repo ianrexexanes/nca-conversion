@@ -236,8 +236,10 @@ The playbook is refreshed once a quarter. One round goes like this:
 9. Run the three checks in [CONTRIBUTING.md](../../CONTRIBUTING.md). The maintainer also runs the own-words check described there, which reads the private `.study/` folder and the checklist export:
 
    ```
-   python3 scripts/check_overlap.py --sources .study/transcripts --checklist <checklist folder> docs skills README.md CHANGELOG.md ATTRIBUTION.md evals
+   python3 scripts/check_overlap.py --sources .study/transcripts --sources <saved answers folder> --checklist <checklist folder> docs skills README.md CHANGELOG.md ATTRIBUTION.md evals
    ```
+
+   Take citation markers such as [1] out of saved answers first, because they break the eight-word runs.
 
 10. Ship the round as a patch release with its own entry in the [changelog](../../CHANGELOG.md).
 

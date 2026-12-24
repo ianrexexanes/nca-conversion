@@ -382,7 +382,7 @@ Sources:
 
 ### Show a grey background on card number fields
 
-The grey background makes the fields feel more trustworthy.
+One checklist advises a grey background so the fields feel more trustworthy.
 
 Sources:
 

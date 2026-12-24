@@ -22,7 +22,7 @@ These are the places where the studied sources disagree with each other, or with
 
 - One side: Each button should scroll to the form on the same page, because opening another page invites people to leave. One speaker reports a test lift of about 220 percent for this over a separate sign-up page. ([Landing page: Make section buttons scroll to the form on the same page](landing-page.md#make-section-buttons-scroll-to-the-form-on-the-same-page); [Testing: Point the top button straight at the form on the same page](testing.md#point-the-top-button-straight-at-the-form-on-the-same-page))
 - The other side: A button may open a pop-up form, or, for costly or nerve-racking purchases, a separate contact page with nothing else to distract. ([Landing page: Open a pop-up form from the button](landing-page.md#open-a-pop-up-form-from-the-button); [Contact and forms: Send complex, high-ticket offers to a dedicated form page](contact-and-forms.md#send-complex-high-ticket-offers-to-a-dedicated-form-page); [Landing page: Link every button to a separate contact page for high-anxiety offers](landing-page.md#link-every-button-to-a-separate-contact-page-for-high-anxiety-offers))
-- Default: Where the page carries a form, every button leads to it, and a pop-up holding that form counts as the same place. A large deal sold "Through a salesperson" or by "Tender or committee" may be built with no form on the page and every button going to one contact page. No register changes this.
+- Default: Where the page carries a form, every button leads to it, and a pop-up holding that form counts as the same place. A large deal sold "Through a salesperson" or by "Tender or committee" may be built with no form on the page and every button going to one contact page. No register changes this. A bookings contact page is the exception: its button books, and a question form with its own send button sits below.
 - Still open: no
 
 ### How long the headline should run
@@ -276,5 +276,12 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: One speaker describes the same test in two videos. The crossed-out prices and the savings shown went up on every pack while buyers paid the same, so the deal felt bigger. The same test also made each step up save the same amount. Conversions rose by about 11.74 percent. ([note on the first video](sources/thrillx/lHB-8fPinIQ.md), row 27; [note on the second video](sources/thrillx/UUlV-DKNfHw.md), row 17)
 - The plugin: A price anchor is believable only when the higher figure is real and published. ([pricing-and-anchoring.md](../../skills/offer-architect/references/pricing-and-anchoring.md), section "Does the anchor read as credible, or as pressure?")
-- Default: Use real former prices only. No buying path or register changes this.
+- Default: Use real former prices only. No buying path or register changes this. In the EU an announced price cut has to show the lowest price of at least the 30 days before it ([Directive 98/6/EC, Article 6a](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528)). Other countries, Switzerland among them, set their own rule, so check the one where the shop sells.
+- Still open: no
+
+### Carousels and sliders
+
+- The sources: A carousel of your own work or of customer videos can sit in the hero or near the buy button, and a team can be shown in a slider. ([Design hierarchy: Mix people photos and finished work in a carousel above the fold](design-hierarchy.md#mix-people-photos-and-finished-work-in-a-carousel-above-the-fold); [Testing: Test a content carousel in the hero when you have plenty of produced work](testing.md#test-a-content-carousel-in-the-hero-when-you-have-plenty-of-produced-work); [Testing: Try a customer video carousel near the buy button](testing.md#try-a-customer-video-carousel-near-the-buy-button); [About: Show the people who will serve the customer](about.md#show-the-people-who-will-serve-the-customer))
+- The plugin: Pages carry no carousels or sliders. ([design-rules.md](../../skills/design-handoff/references/design-rules.md), section "The six rules")
+- Default: Show the items in a grid or a list. A product photo gallery the shopper swipes is the store template's own control and may stay. A carousel is at most a split test on a live page. No buying path or register changes this.
 - Still open: no

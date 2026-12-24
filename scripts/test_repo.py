@@ -599,8 +599,8 @@ class CroRulingsTest(unittest.TestCase):
 
     def test_readme_v2_section(self):
         text = README.read_text(encoding="utf-8")
-        self.assertIn("\n## Version 2: the front door\n", text)
-        start = text.index("\n## Version 2: the front door\n")
+        self.assertIn("\n## The front door\n", text)
+        start = text.index("\n## The front door\n")
         self.assertLess(text.index("\n## Install\n"), start)
         self.assertLess(start, text.index("\n## The toggle, and why it exists\n"))
         section = text[start:text.index("\n## ", start + 1)]
@@ -618,7 +618,7 @@ class CroRulingsTest(unittest.TestCase):
 
     def test_readme_lists_four_commands_ready_and_the_permissions_command(self):
         text = README.read_text(encoding="utf-8")
-        start = text.index("\n## Version 2: the front door\n")
+        start = text.index("\n## The front door\n")
         section = text[start:text.index("\n## ", start + 1)]
         for word in ("`research`", "`page <brief>`", "`hero`", "`vsl`"):
             row = next(line for line in section.splitlines() if line.startswith("| " + word + " |"))
@@ -2569,7 +2569,7 @@ class RouterTests(unittest.TestCase):
     FORM_PARAGRAPH = ("`/nca-conversion:cro form` reads a form without sending it. Its simulated success and simulated error press the submit "
                       "button, but after the plugin's route is installed it replies in place of the form's own address, so nothing reaches the owner. A real "
                       "test submission runs only through `form_consent.py`, and only with the owner's yes for that test. "
-                      "The model shows you the exact command with every value it will send and asks for your yes in the chat. "
+                      "The model shows you the exact command and lists what else the script will fill in, such as test values, list choices and ticked boxes, and asks for your yes in the chat. "
                       "You then run the command yourself in a terminal. Unless the form sends to your own machine's loopback address, "
                       "the script prints the host the form sends to and sends only when you type that host back; without a terminal it sends nothing. "
                       "That check stops a run that has no terminal. It cannot tell a person from a program that imitates one. "
@@ -2596,7 +2596,7 @@ class RouterTests(unittest.TestCase):
 
     def readme_section(self):
         text = README.read_text(encoding="utf-8")
-        start = text.index("\n## Version 2: the front door\n")
+        start = text.index("\n## The front door\n")
         return text[start:text.index("\n## ", start + 1)]
 
     def test_consent_script_is_never_pre_approved(self):
@@ -4111,6 +4111,101 @@ class SettledConflictTests(unittest.TestCase):
                 self.assertNotIn("Until this is settled", entry)
                 for rule in rules:
                     self.assertIn(rule, entry)
+
+
+class Release051DocsTests(unittest.TestCase):
+    """0.5.1: the public documents and the playbook say what the plugin does."""
+
+    def doc(self, name):
+        return flat((ROOT / name).read_text(encoding="utf-8"))
+
+    def has(self, name, *parts):
+        text = self.doc(name)
+        for part in parts:
+            with self.subTest(doc=name, part=part):
+                self.assertIn(part, text)
+
+    def lacks(self, name, *parts):
+        text = self.doc(name)
+        for part in parts:
+            with self.subTest(doc=name, part=part):
+                self.assertNotIn(part, text)
+
+    def test_real_test_send_is_described_in_full(self):
+        self.has("PRIVACY.md", "Your email address, the line `Test submission, consented by <owner>, <date>` in the text fields",
+                 "required boxes ticked, and whatever the form already holds in hidden or pre-filled fields.")
+        self.lacks("PRIVACY.md", "The values shown to you before you agreed.")
+        self.has("README.md", "lists what else the script will fill in, such as test values, list choices and ticked boxes")
+
+    def test_readme_front_door_and_first_run(self):
+        self.has("README.md", "## The front door The eighth skill, `cro`, sits in front of the seven.",
+                 "Then run `/nca-conversion:cro setup` once, and `/nca-conversion:cro audit https://your-page.example/` for a first result. You need Python 3.10 or later.")
+        self.lacks("README.md", "Version 2")
+
+    def test_privacy_names_every_other_receiver_and_read(self):
+        self.has("PRIVACY.md", "| Other hosts the audited page loads from |", "show your IP address to those hosts",
+                 "local Lighthouse writes no such log", "The same holds for NotebookLM, which gets your research questions, and for Paper",
+                 "| Your list of installed Claude plugins and npm's global folder |")
+
+    def test_standard_library_claims_name_playwright(self):
+        said = "Python scripts that use the standard library, plus Playwright for the four browser scripts"
+        for name in ("PRIVACY.md", "CONTRIBUTING.md"):
+            self.has(name, said)
+        self.has("CONTRIBUTING.md", "the checks need no packages")
+        self.lacks("CONTRIBUTING.md", "the scripts need no packages")
+
+    def test_privacy_says_what_is_kept(self):
+        self.has("PRIVACY.md", "reports, copy decks, screenshots, page text, `network-log.json`, `form.json` and `clarity.json`",
+                 "Two downloads stay outside both places", "`~/.cache/ms-playwright` on Linux")
+        self.lacks("PRIVACY.md", "Nothing is kept anywhere else.")
+
+    def test_installation_says_how_to_install_and_remove(self):
+        self.has("docs/INSTALLATION.md", "installs at user scope without a confirmation step; the guide says this requires v2.1.339 or later",
+                 "`claude plugin uninstall nca-conversion@nca-conversion --scope local`, with the scope you installed at.",
+                 "Uninstalling the last copy also deletes the plugin's data folder.")
+        self.lacks("docs/INSTALLATION.md", "Installing by name from inside a session needs")
+
+    def test_migration_covers_allow_rules_and_new_pairs(self):
+        self.has("docs/MIGRATION-0.4-to-0.5.md", "If you pasted allow rules from `setup --permissions`, run it again, because the rules name the version's folder.",
+                 "Since 0.5.1 the same goes for an About, Pricing, Case study or Contact page whose row names a business model, with a before from 0.5.0 or older.")
+
+    def test_own_words_check_reads_saved_answers(self):
+        self.has("docs/playbook/sources.md", "--sources .study/transcripts --sources <saved answers folder>",
+                 "Take citation markers such as [1] out of saved answers first, because they break the eight-word runs.")
+
+    def test_conflicts_cover_carousels_bookings_and_old_prices(self):
+        path = ROOT / "docs/playbook/conflicts.md"
+        self.assertEqual(len(re.findall(r"^### ", path.read_text(encoding="utf-8"), re.M)), 40)
+        entry = md_section(path, "### Carousels and sliders")
+        self.assertEqual([line.split(":")[0] for line in entry.splitlines() if line.startswith("- ")],
+                         ["- The sources", "- The plugin", "- Default", "- Still open"])
+        self.assertIn("Show the items in a grid or a list. A product photo gallery the shopper swipes is the store template's own control "
+                      "and may stay. A carousel is at most a split test on a live page. No buying path or register changes this.", entry)
+        self.assertIn("A bookings contact page is the exception: its button books, and a question form with its own send button sits below.",
+                      md_section(path, "### Where a button on a landing page should lead"))
+        price = md_section(path, "### A raised compare-at price to make the saving look larger")
+        self.assertIn("the lowest price of at least the 30 days before it", price)
+        self.assertIn("https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528", price)
+
+    def test_short_form_rules_do_not_claim_bookings(self):
+        for name, heading in (("contact-and-forms.md", "### Use a short form, not a calendar booking, for paid ad traffic"),
+                              ("landing-page.md", "### Ask for simple details in a short form before a calendar booking")):
+            entry = md_section(ROOT / "docs/playbook" / name, heading)
+            with self.subTest(doc=name):
+                self.assertTrue(entry)
+                self.assertNotIn("Also applies to Bookings", entry)
+
+    def test_playbook_rule_wording(self):
+        self.has("docs/playbook/design-hierarchy.md", "whole-page redesigns, copy included, brought 80 percent more conversions")
+        self.has("docs/playbook/cart-and-checkout.md", "One checklist advises a grey background so the fields feel more trustworthy.")
+        self.has("docs/playbook/pricing.md", "Do not copy that part: use real former prices only ([why](conflicts.md#a-raised-compare-at-price-to-make-the-saving-look-larger)).")
+        self.has("docs/playbook/README.md", "Advice that bears on several topics appears in each of their files, so the count of 951 includes repeats.")
+        self.has("docs/playbook/testing.md", "Split test it only where traffic and conversions are sufficient.")
+
+    def test_manual_evals_stand_without_unseen_documents(self):
+        self.lacks("evals/manual/audit-could-not-check.md", "Fixture location note", "the brief specified", "the brief singles out",
+                   "git mv evals/manual/fixtures")
+        self.lacks("evals/manual/register-fidelity.md", "spec §", "§")
 
 
 if __name__ == "__main__":

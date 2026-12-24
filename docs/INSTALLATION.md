@@ -4,7 +4,7 @@ nca-conversion installs through Claude Code's plugin marketplace. This page foll
 
 ## What you need
 
-- Claude Code. Installing by name from inside a session needs a version the guide lists as v2.1.339 or later.
+- Claude Code. Typing `/plugin install` with the plugin's name and marketplace installs at user scope without a confirmation step; the guide says this requires v2.1.339 or later.
 - Python 3.10 or later, for the plugin's scripts.
 - For the rendered checks: Chrome, or Playwright's bundled Chromium when Chrome is not installed. `setup` handles the second case.
 - The plugin is built and tested on Linux with bash. Other systems are not tested.
@@ -60,7 +60,7 @@ claude plugin update nca-conversion@nca-conversion
 
 The first command refreshes marketplace listings and leaves installed plugins at their current versions; the second updates the plugin. If you pasted allow rules from `/nca-conversion:cro setup --permissions`, run that command again after each update, because the rules name the installed version's folder.
 
-To turn the plugin off or remove it, run `/plugin` and use the Installed tab, or `/plugin disable` and `/plugin uninstall`.
+To turn the plugin off or remove it, run `/plugin` and use the Installed tab, or `/plugin disable` and `/plugin uninstall`. From a shell: `claude plugin uninstall nca-conversion@nca-conversion --scope local`, with the scope you installed at. Uninstalling the last copy also deletes the plugin's data folder.
 
 ## If something fails
 

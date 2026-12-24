@@ -144,6 +144,20 @@ class LaunchRenderTests(unittest.TestCase):
         _c, out, rows = self.render("clean.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
         self.assertFalse(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
 
+    def test_targets_that_differ_only_after_the_question_mark_are_a_warning(self):
+        _c, out, rows = self.render("plan-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
+        self.assertTrue(self.has(rows, "WARN", "ONE_TARGET", 1440, "differ only after the ?"), out)
+        self.assertTrue(self.has(rows, "WARN", "ONE_TARGET", 1440, "check that each opens the right plan"), out)
+        self.assertFalse(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
+
+    def test_targets_with_different_fragments_still_fail(self):
+        _c, out, rows = self.render("fragment-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
+        self.assertTrue(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
+
+    def test_a_target_address_that_cannot_be_read_is_reported(self):
+        _c, out, rows = self.render("unreadable-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
+        self.assertTrue(self.has(rows, "FAIL", "ONE_TARGET", 1440, "http://[your-domain]/trial"), out)
+
     def test_a_label_with_an_arrow_is_still_the_label(self):
         _c, out, rows = self.render("arrow-label.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
         self.assertFalse(self.has(rows, "FAIL", "LABEL_FOLD", 1440, "no button or link shows it"), out)
@@ -409,7 +423,7 @@ class GuardUnloadListenerTests(unittest.TestCase):
         cls.addClassCleanup(cls.server.server_close)
         cls.addClassCleanup(cls.server.shutdown)
 
-    def load(self, path, *, no_policy_api=False):
+    def load(self, path, *, no_policy_api=False, policy=None):
         """(listener types the guard registered, console and page-error texts) for one load under the guard."""
         from playwright.sync_api import sync_playwright
         import cro_runtime
@@ -421,6 +435,8 @@ class GuardUnloadListenerTests(unittest.TestCase):
                 context.add_init_script(_SPY)
                 if no_policy_api:
                     context.add_init_script("Object.defineProperty(Document.prototype, 'featurePolicy', {get() { return undefined; }});")
+                if policy:
+                    context.add_init_script("Object.defineProperty(Document.prototype, 'featurePolicy', {get() { return %s; }});" % policy)
                 context.add_init_script(cro_runtime.INIT_SCRIPT)
                 page = context.new_page()
                 page.on("console", lambda m: seen.append(m.text))
@@ -445,6 +461,14 @@ class GuardUnloadListenerTests(unittest.TestCase):
 
     def test_without_the_policy_api_the_listener_is_still_added(self):
         types, _seen = self.load("/", no_policy_api=True)
+        self.assertIn("unload", types)
+
+    def test_a_policy_that_does_not_list_unload_still_gets_the_listener(self):
+        types, _seen = self.load("/", policy="{features: () => ['camera'], allowsFeature: () => false}")
+        self.assertIn("unload", types)
+
+    def test_a_policy_without_a_feature_list_still_gets_the_listener(self):
+        types, _seen = self.load("/", policy="{allowsFeature: () => false}")
         self.assertIn("unload", types)
 
 

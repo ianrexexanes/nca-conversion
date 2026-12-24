@@ -28,7 +28,7 @@ python3 scripts/check_frontmatter.py
 ```
 
 - `scripts.test_repo` runs the repo's own tests. Some tests skip when PyYAML is not installed; the others still check the same files by a plain line scan.
-- `scripts/check_privacy.py` scans every tracked file for home-directory paths, private notes-folder names and email addresses, and exits 0 when it finds none. It reads only files Git tracks, so run `git add` on a new file first. If it flags something, fix the file. Do not add an entry to `scripts/privacy_allowlist.txt` to get past a hit.
+- `scripts/check_privacy.py` scans every tracked file and its file names for home-directory paths, private notes-folder names and email addresses, and exits 0 when it finds none. It reads only files Git tracks, so run `git add` on a new file first. If it flags something, fix the file. Do not add an entry to `scripts/privacy_allowlist.txt` to get past a hit.
 - `scripts/check_frontmatter.py` checks that each skill's front matter carries only the keys the Agent Skills spec allows.
 
 The script folders next to each skill hold their own tests, for example `skills/cro/scripts/test_score.py`. Run the ones for the script you changed from the repository root, for example `python3 -m unittest discover -s skills/cro/scripts -p test_score.py`.

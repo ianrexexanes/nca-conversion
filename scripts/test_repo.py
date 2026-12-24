@@ -2,6 +2,7 @@ import contextlib
 import fnmatch
 import io
 import json
+import os
 import re
 import subprocess
 import sys
@@ -20,6 +21,7 @@ import check_frontmatter  # noqa: E402
 import check_privacy  # noqa: E402
 
 VERSION = "0.5.0"
+NEEDS_GIT = unittest.skipUnless((ROOT / ".git").exists(), "needs a git checkout")
 
 
 def skill_version(path: Path) -> str:
@@ -845,6 +847,7 @@ class FinalReviewFixesTest(unittest.TestCase):
         self.assertIn("`network-log.json`", step)
         self.assertIn("completed third-party requests that look like trackers", step)
 
+    @NEEDS_GIT
     def test_no_playwright_mcp_text_is_left_in_the_tracked_repo(self):
         phrase = "Playwright" + " MCP"
         files = subprocess.run(["git", "-C", str(ROOT), "ls-files"], capture_output=True, text=True, check=True).stdout.split("\n")
@@ -920,6 +923,7 @@ class PublicWordingTests(unittest.TestCase):
             if (old_set or name.endswith((".md", ".yml", ".cff"))) and (ROOT / name).is_file():
                 yield name
 
+    @NEEDS_GIT
     def test_public_text_names_no_owner_or_private_skill(self):
         owner = re.compile(r"\b" + "I" + "an" + r"\b")
         private_skill = "ian" + "-voice"
@@ -930,6 +934,7 @@ class PublicWordingTests(unittest.TestCase):
                     hits.append(f"{name}:{number}")
         self.assertEqual(hits, [])
 
+    @NEEDS_GIT
     def test_public_text_names_no_vault_and_no_c_file(self):
         needles = ("va" + "ult", "03 Pro" + "jects", "_Rese" + "arch", "[" + "C]")
         hits = []
@@ -939,10 +944,15 @@ class PublicWordingTests(unittest.TestCase):
                     hits.append(f"{name}:{number}")
         self.assertEqual(hits, [])
 
+    @NEEDS_GIT
     def test_privacy_check_passes_on_tracked_files(self):
-        out = io.StringIO()
-        with contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
-            code = check_privacy.main([])
+        out, before = io.StringIO(), Path.cwd()
+        os.chdir(ROOT)  # the check finds its repository from the current folder
+        try:
+            with contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
+                code = check_privacy.main([])
+        finally:
+            os.chdir(before)
         self.assertEqual(code, 0, out.getvalue())
 
 
@@ -1367,6 +1377,157 @@ class ResearchTests(unittest.TestCase):
 
     def test_research_opens_with_the_paths_note(self):
         self.assertIn("full paths", research.split("1. ")[0])
+
+
+# Each layout entry's sections in order: the deck section, or the line's title where the screen has no deck.
+RELEASE_LAYOUT_SECTIONS = {
+    "b2b-services": {
+        "Homepage": "header|hero|proof|pain|value|value|how|team|faq|closer",
+        "Service page": "header|hero|proof|pain|value|value|compare|how|team|guarantee|faq|closer",
+        "About": "header|hero|proof|value|value|team|faq|closer",
+        "Pricing or packages": "header|hero|value|compare|guarantee|faq|closer",
+        "Case study": "header|hero|proof|pain|value|value|faq|closer",
+        "Contact": "header|hero|proof|how|team|faq|closer",
+    },
+    "bookings": {
+        "Homepage": "header|hero|proof|value|how|team|faq|closer",
+        "Offer page": "header|hero|proof|value|value|value|team|faq|closer",
+        "Rates": "header|hero|proof|value|value|compare|faq|closer",
+        "Reviews": "header|hero|proof|faq|closer",
+        "Booking or enrolment page": "The offer and the date|The people|Your details|Payment and terms|What comes after",
+        "About": "header|hero|proof|value|team|faq|closer",
+        "Contact": "header|hero|proof|value|faq|closer",
+    },
+    "ecommerce": {
+        "Store homepage": "header|hero|proof|value|value|value|team|guarantee|faq|closer",
+        "Collection page": "Header|Title and controls|Product grid|Quick add|Category text and questions",
+        "Product page": "header|hero|proof|value|compare|how|guarantee|faq|closer",
+        "Cart": "Items|Shipping progress|Totals|Checkout button|Reassurance and help|A few extras",
+        "Checkout": "Order summary|Contact and delivery|Payment|Trust and help",
+        "Thank-you and post-purchase": "Confirmation|Delivery|Help|One further offer|Short question|Confirmation email",
+        "About": "header|hero|proof|value|team|faq|closer",
+        "Contact": "header|hero|proof|faq|closer",
+        "Ad-to-landing-page match": "header|hero|pain|proof|value|compare|how|guarantee|faq|closer",
+    },
+    "saas": {
+        "Homepage": "header|hero|proof|pain|value|value|value|compare|how|team|faq|closer",
+        "Product or features": "header|hero|proof|pain|value|value|how|faq|closer",
+        "Pricing": "header|hero|value|value|value|how|guarantee|faq|closer",
+        "Customer stories": "header|hero|proof|pain|value|value|faq|closer",
+        "Sign-up or trial start": "Way back|What they get|Fields|Errors and passwords|One proof|First screen inside",
+        "About": "header|hero|proof|value|value|team|faq|closer",
+        "Contact": "header|hero|proof|how|team|faq|closer",
+    },
+}
+# The committee variant on each layout's main offer page; a shop has no committee buyer.
+RELEASE_COMMITTEE = {
+    "b2b-services": ('Service page', 'Proof adds a reference list and certificates, and Scope reads as a sample scope of work. A data sheet or specification downloads without a form; a form is only for something made for this buyer, and asks what is needed to send it.'),
+    "bookings": ('Offer page', 'leave out places left; add a text link to one printable sheet with content, price and terms for the people who approve it.'),
+    "ecommerce": ('Product page', None),
+    "saas": ('Product or features', "the data block grows into the committee's sheet, and the button sends it."),
+}
+
+
+class Release051RepoTests(unittest.TestCase):
+    PATH_DEFAULTS = (("`On the spot`", "Buy now", "Sales"),
+                     ("`Sign up alone`", "Start a trial or sign up", "Sign-ups"),
+                     ("`Book a date`", "Book or enrol", "Bookings"),
+                     ("`Through a salesperson`", "Book a call", "Leads"),
+                     ("`Tender or committee`", "A low-commitment item the buyer can take to the committee",
+                      "Reach and frequency among the target titles, leads reported beside it"))
+    MAIN_HEADINGS = {
+        "docs/ARCHITECTURE.md": ("The pieces", "Skills and the front door", "Layouts and check sets by business model",
+                                 "The playbook", "Scripts", "The guarded render runtime", "Where data and outputs go",
+                                 "Repo checks in `scripts/`", "Tests and gates", "Evals"),
+        "docs/MIGRATION-0.4-to-0.5.md": ("What is new", "An old 0.4.x brief", "Audits and page plans under 0.5.0",
+                                         "Score sheets and compare", "Checklist"),
+        "docs/TROUBLESHOOTING.md": ("The runtime", "Key and token files", "The audit", "Forms", "Permission prompts", "Other"),
+        "CONTRIBUTORS.md": ("Maintainer", "Sources", "Everyone else"),
+    }
+
+    def test_the_brief_template_keeps_its_five_default_rows_whole(self):
+        rows = table_rows(section(template, "Business model and buying path"))
+        for row in self.PATH_DEFAULTS:
+            with self.subTest(path=row[0]):
+                self.assertIn(list(row), rows)
+
+    def test_the_kickoff_question_names_all_five_buying_paths(self):
+        item = next(l for l in read("skills", "cro", "references", "kickoff.md").splitlines() if l.startswith("3. "))
+        for said in ("on the spot", "signing up on their own", "booking a date", "through a salesperson",
+                     "tender or buying committee"):
+            with self.subTest(said=said):
+                self.assertIn(said, item)
+
+    def layout(self, model):
+        return BUILD_REFERENCES / ("page-types-%s.md" % model)
+
+    def test_each_layout_entry_holds_its_deck_sections_in_order(self):
+        for model, entries in RELEASE_LAYOUT_SECTIONS.items():
+            text = self.layout(model).read_text(encoding="utf-8")
+            found = [name for name in re.findall(r"(?m)^## (.+)$", text)
+                     if section(md_section(self.layout(model), "## " + name), "Sections")]
+            self.assertEqual(found, list(entries), model)
+            for name, keys in entries.items():
+                with self.subTest(model=model, entry=name):
+                    lines = section(md_section(self.layout(model), "## " + name), "Sections")
+                    got = [key or title for title, key in
+                           re.findall(r"(?m)^\d+\. \*\*(.+?)\*\*(?: \(deck `(\w+)`)?", lines)]
+                    self.assertEqual("|".join(got), keys)
+
+    def test_each_main_offer_page_keeps_its_committee_variant(self):
+        for model, (name, sentence) in RELEASE_COMMITTEE.items():
+            with self.subTest(model=model):
+                entry = md_section(self.layout(model), "## " + name)
+                self.assertTrue(entry, name)
+                said = re.findall(r"(?m)^- \*\*`Tender or committee`\*\*: (.+)$", entry)
+                self.assertEqual(said, [] if sentence is None else [sentence])
+
+    def headings(self, path):
+        """Every heading of a Markdown file as GitHub's anchor, a repeat numbered; code blocks are left out."""
+        text = re.sub(r"(?ms)^```.*?^```", "", path.read_text(encoding="utf-8"))
+        seen, anchors = {}, set()
+        for heading in re.findall(r"(?m)^#{1,6} (.+)$", text):
+            slug = github_slug(heading)
+            count = seen.get(slug, 0)
+            seen[slug] = count + 1
+            anchors.add("%s-%d" % (slug, count) if count else slug)
+        return anchors
+
+    def test_every_relative_link_in_the_readme_and_docs_resolves(self):
+        checked = 0
+        for page in [ROOT / "README.md", *sorted((ROOT / "docs").glob("*.md"))]:
+            text = re.sub(r"(?ms)^```.*?^```", "", page.read_text(encoding="utf-8"))
+            for target in re.findall(r"\]\(([^)\s]+)\)", text):
+                if re.match(r"[a-z][a-z0-9+.-]*:", target):
+                    continue
+                checked += 1
+                with self.subTest(page=page.name, link=target):
+                    name, _, anchor = target.partition("#")
+                    aim = (page.parent / name).resolve() if name else page
+                    self.assertTrue(aim.exists(), "no such file")
+                    if anchor and aim.suffix == ".md":
+                        self.assertIn(anchor, self.headings(aim), "no such heading")
+        self.assertGreater(checked, 10)
+
+    def test_the_project_documents_are_not_empty_shells(self):
+        for name, heads in self.MAIN_HEADINGS.items():
+            for head in heads:
+                with self.subTest(file=name, heading=head):
+                    body = section_between(read(name), "## " + head, "## ").split("\n", 1)
+                    self.assertTrue(len(body) == 2 and body[1].strip(), "heading missing or empty")
+
+    def test_the_marketplace_source_leads_to_the_plugin(self):
+        listed = json.loads(read(".claude-plugin", "marketplace.json"))["plugins"]
+        self.assertTrue(listed)
+        for plugin in listed:
+            self.assertTrue((ROOT / plugin["source"] / ".claude-plugin" / "plugin.json").is_file(), plugin["source"])
+
+    def test_the_ids_in_each_issue_form_are_unique(self):
+        for form in OpenSourceFilesTests.FORMS:
+            with self.subTest(form=form):
+                ids = re.findall(r"(?m)^\s+id:\s*(\S+)", read(".github", "ISSUE_TEMPLATE", form + ".yml"))
+                self.assertTrue(ids)
+                self.assertEqual(sorted(ids), sorted(set(ids)))
 
 
 class BuyingPathTests(unittest.TestCase):
@@ -2767,6 +2928,7 @@ class ScoreRulePinsTest(unittest.TestCase):
 
 
 class AttributionTextTests(unittest.TestCase):
+    @NEEDS_GIT
     def test_every_skill_file_and_reference_has_a_derivation_row(self):
         section = read("ATTRIBUTION.md").split("## 3. Derivation map", 1)[1]
         rows = [r for r in section.splitlines() if r.startswith("| `")]
@@ -3076,6 +3238,24 @@ class OpenSourceFilesTests(unittest.TestCase):
 
     def test_privacy_names_every_outbound_host(self):
         text = self.text("PRIVACY.md")
+        hosts, code = set(), ""
+        for script in sorted(ROOT.glob("skills/*/scripts/*.py")):
+            if script.name.startswith("test_"):
+                continue
+            source = script.read_text(encoding="utf-8")
+            code += source
+            # a module constant that is an address is a host the script calls
+            hosts.update(re.findall(r'(?m)^[A-Z_]+ = "https?://([^/"]+)', source))
+        self.assertGreaterEqual(len(hosts), 2, hosts)
+        # hosts no script spells out, each with the line of code that reaches it
+        for call, named in (('"pip", "install"', "Python package index"), ('"npx"', "npm registry"),
+                            ('"playwright", "install"', "Playwright's download host")):
+            with self.subTest(call=call):
+                self.assertIn(call, code)
+                hosts.add(named)
+        for host in sorted(hosts):
+            with self.subTest(host=host):
+                self.assertIn(host, text)
         self.assertIn("googleapis.com", text)
         self.assertIn("PageSpeed Insights", text)
         self.assertIn("clarity.ms", text)

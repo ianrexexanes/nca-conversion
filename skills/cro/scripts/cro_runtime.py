@@ -16,13 +16,14 @@ OWN_ABORTS = ("net::ERR_FAILED", "net::ERR_BLOCKED_BY_CLIENT")
 
 # Registers first, in the capture phase, so teardown handlers never run; no worker runs. Current Chromium forbids
 # unload by Permissions Policy by default and reports a listener for it as a page error, so that one listener is
-# added only where the document allows the feature (document.featurePolicy.allowsFeature); without that API, it is added.
+# left out only where document.featurePolicy lists the feature and forbids it; otherwise, or without that API, it is added.
 INIT_SCRIPT = """
 (() => {
   const allowed = (feature) => {
     try {
       const policy = document.featurePolicy;
-      return !policy || typeof policy.allowsFeature !== 'function' || policy.allowsFeature(feature);
+      // Forbidden only when the browser knows the feature and says no.
+      return !(policy.features().includes(feature) && !policy.allowsFeature(feature));
     } catch (error) {
       return true;
     }

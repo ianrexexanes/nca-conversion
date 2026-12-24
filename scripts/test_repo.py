@@ -3961,6 +3961,18 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("- **`Book a date`**: the calendar takes the form's place.", contact)
         self.assertNotIn("the calendar is a text link", contact)
 
+    def test_bookings_layout_proofs_about_and_tender(self):
+        home = self.layout("bookings", "Homepage")
+        self.assertIn("two proofs, the price from and a button to the dates.", home)
+        about = self.layout("bookings", "About")
+        self.assertIn("5. **The people and the place** (deck `team`; playbook Team; register medium). Names, faces, what "
+                      "each one teaches or does, qualifications a reader can check; photos of the rooms and surroundings, "
+                      "and the address. 6. **FAQ**", about)
+        self.assertIn("7. **Closer**", about)
+        self.assertNotIn("8. **", about)
+        self.assertIn("leave out places left; add a text link to one printable sheet with content, price and terms for the "
+                      "people who approve it.", self.layout("bookings", "Offer page"))
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

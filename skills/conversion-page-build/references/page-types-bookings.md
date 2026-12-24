@@ -42,7 +42,7 @@ A cold visitor can be asked for a smaller first step toward the same goal, such 
 ### Sections
 
 1. **Header** (deck `header`; playbook Header; register low). The menu names what can be booked, rates and contact.
-2. **First screen** (deck `hero`; playbooks Hero and CTA; register medium). Without scrolling: what can be booked, where, for whom and when the next date is. A real photo of people taking part, or of the room or place itself, one proof, the price from and a button to the dates.
+2. **First screen** (deck `hero`; playbooks Hero and CTA; register medium). Without scrolling: what can be booked, where, for whom and when the next date is. A real photo of people taking part, or of the room or place itself, two proofs, the price from and a button to the dates.
 3. **Proof** (deck `proof`; playbook Proof; register high). A few dated reviews, and the score with its review site.
 4. **What you can book** (deck `value`; playbook Solution; register low). One block for each kind of offer: what is included, how long it takes, price from, next date and a text link to its offer page.
 5. **How booking works** (deck `how`; playbook Mechanism; register medium). Three or four steps, from choosing a date to arriving.
@@ -95,7 +95,7 @@ Keep what is included, the dates and the price open on the page, never behind a 
 - **`On the spot`**: an open pass or voucher shows where and how long it can be used in place of the dates.
 - **`Sign up alone`**: give the start date, weekly time, number of sessions and what happens to a missed one.
 - **`Through a salesperson`**: the button asks for a quote; say what can be changed for a private group and show a price from if it is public.
-- **`Tender or committee`**: add a text link to one printable sheet with content, price and terms for the people who approve it.
+- **`Tender or committee`**: leave out places left; add a text link to one printable sheet with content, price and terms for the people who approve it.
 
 ### Sources
 
@@ -199,10 +199,9 @@ This is a booking tool or form, not a deck. Where the tool fixes a step, set wha
 2. **Who you will meet** (deck `hero`; playbooks Hero and CTA; register medium). What these people help visitors do, a real photo of them at work, the button to the dates.
 3. **Proof** (deck `proof`; playbook Proof; register high). What visitors say about the people.
 4. **The story** (deck `value`; playbook Solution; register low). Why the place began and what that means for a visitor today.
-5. **The people** (deck `team`; playbook Team; register medium). Names, faces, what each one teaches or does, and qualifications a reader can check.
-6. **The place** (deck `team`; playbook Team; register medium). Photos of the rooms and surroundings, and the address.
-7. **FAQ** (deck `faq`; playbook FAQ; register medium). Group size, languages, access.
-8. **Closer** (deck `closer`; playbooks Closer and CTA; register high). One line on the people and the next date.
+5. **The people and the place** (deck `team`; playbook Team; register medium). Names, faces, what each one teaches or does, qualifications a reader can check; photos of the rooms and surroundings, and the address.
+6. **FAQ** (deck `faq`; playbook FAQ; register medium). Group size, languages, access.
+7. **Closer** (deck `closer`; playbooks Closer and CTA; register high). One line on the people and the next date.
 
 ### Buying-path variants
 

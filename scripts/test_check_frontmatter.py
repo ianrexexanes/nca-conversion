@@ -1,8 +1,11 @@
 import os
+import sys
 import tempfile
 import unittest
+from pathlib import Path
 
-from check_frontmatter import ALLOWED_KEYS, check_frontmatter, main
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check_frontmatter import ALLOWED_KEYS, check_frontmatter, main  # noqa: E402
 
 
 class CheckFrontmatterTest(unittest.TestCase):

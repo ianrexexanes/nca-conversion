@@ -4,6 +4,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -118,9 +119,49 @@ class ScanTests(PrivacyCheckTestCase):
         self.assertEqual(check_privacy.scan([path], self.allowlist("")), [])
 
     def test_skips_its_own_three_files(self):
-        own = [self.write(name, ADDRESS + "\n") for name in ("check_privacy.py", "test_check_privacy.py", "privacy_allowlist.txt")]
-        other = self.write("other.md", ADDRESS + "\n")
-        self.assertEqual(check_privacy.scan(own + [other], self.allowlist("")), [f"{other}:1: EMAIL: {ADDRESS}"])
+        here = Path(check_privacy.__file__).resolve().parent
+        own = [here / name for name in ("check_privacy.py", "test_check_privacy.py", "privacy_allowlist.txt")]
+        self.assertEqual(check_privacy.scan(own, self.allowlist("")), [])
+
+    def test_a_file_with_one_of_those_names_elsewhere_is_scanned(self):
+        for name in ("check_privacy.py", "test_check_privacy.py", "privacy_allowlist.txt"):
+            with self.subTest(name=name):
+                path = self.write("other/" + name, ADDRESS + "\n")
+                self.assertEqual(check_privacy.scan([path], self.allowlist("")), [f"{path}:1: EMAIL: {ADDRESS}"])
+
+    def test_flags_home_after_an_escaped_newline_tab_or_return(self):
+        for escape in ("\\n", "\\t", "\\r"):
+            with self.subTest(escape=escape):
+                self.assert_one_hit('"log": "line' + escape + LINUX_HOME + '"', "HOME_PATH", LINUX_HOME)
+
+    def test_flags_home_after_a_one_letter_compiler_flag(self):
+        for flag in ("-I", "-L"):
+            with self.subTest(flag=flag):
+                self.assert_one_hit("cc " + flag + LINUX_HOME, "HOME_PATH", LINUX_HOME)
+
+    def test_flags_git_bash_home(self):
+        path = "/c/Us" + "ers/bob/x"
+        self.assert_one_hit("cd " + path, "HOME_PATH", path)
+
+    def test_longer_words_before_home_are_still_not_hits(self):
+        text = ("see https://example.com/ho" + "me/word src/ho" + "me/word ~/ho" + "me/word x-I/ho" + "me/word "
+                "https://example.com/c/Us" + "ers/word\n")
+        self.assertEqual(check_privacy.scan([self.write("a.md", text)], self.allowlist("")), [])
+
+    def test_flags_the_folder_slug_of_a_home(self):
+        for slug in ("-ho" + "me-bob-", "-Us" + "ers-bob-"):
+            with self.subTest(slug=slug):
+                self.assert_one_hit("in projects/" + slug + "Documents", "HOME_PATH", slug)
+
+    def test_a_hyphenated_word_is_not_a_folder_slug(self):
+        text = "a stay-at-ho" + "me-mum-blog, the --ho" + "me-dir-x flag and Power-Us" + "ers-and-more\n"
+        self.assertEqual(check_privacy.scan([self.write("a.md", text)], self.allowlist("")), [])
+
+    def test_a_very_long_line_is_scanned_quickly(self):
+        path = self.write("long.md", "a" * 200000 + "\n" + "a" * 100000 + "@" + "a" * 100000 + "\n")
+        start = time.monotonic()
+        self.assertEqual(check_privacy.scan([path], self.allowlist("")), [])
+        self.assertLess(time.monotonic() - start, 2)
 
     def test_skips_a_file_with_a_nul_byte_in_its_first_8_kb(self):
         path = self.dir / "nul.bin"
@@ -217,6 +258,29 @@ class MainTests(PrivacyCheckTestCase):
             os.chdir(before)
         self.assertEqual((code, out), (2, ""))
         self.assertIn("git checkout", self.stderr)
+
+    def test_main_exits_2_on_a_file_that_cannot_be_read(self):
+        path = self.write("a.md", "Nothing private here.\n")
+        with mock.patch.object(Path, "read_bytes", side_effect=PermissionError(13, "Permission denied", str(path))):
+            code, out = self.run_main([str(path)])
+        self.assertEqual((code, out), (2, ""))
+        self.assertEqual(self.stderr, f"check_privacy: cannot read {path}: Permission denied\n")
+
+    def test_main_checks_the_names_of_tracked_files(self):
+        repo = self.make_repo()
+        folder = vault_names()[1]
+        note = vault_names()[3] + "Note.bin"
+        (repo / folder).mkdir()
+        (repo / folder / note).write_bytes(b"\x00")
+        subprocess.run(["git", "-C", str(repo), "add", folder], check=True)
+        code, out = self.run_main_in(repo)
+        self.assertEqual(code, 1)
+        self.assertIn(f"{folder}/{note}:0: VAULT_FOLDER: {folder}\n", out)
+        self.assertIn(f"{folder}/{note}:0: VAULT_FOLDER: {vault_names()[3]}\n", out)
+
+    def test_main_with_path_arguments_does_not_check_names(self):
+        path = self.write(vault_names()[3] + "Note.md", "Nothing private here.\n")
+        self.assertEqual(self.run_main([str(path)]), (0, ""))
 
     def make_repo(self):
         repo = self.dir / "repo"

@@ -41,7 +41,7 @@ RULES = (
         + r"(?:/" + _PATH_TAIL + r")?"
         + r"|\b[A-Za-z]:\\{1,2}(?i:Users)\\{1,2}" + _NAME + r"(?:\\{1,2}" + _PATH_TAIL + r")?"
         # Claude Code names a project folder after its path, with - for /.
-        + r"|(?:(?<![\w-])|(?<=\\[ntr]))-(?:home|Users)-[A-Za-z0-9]+-")),
+        + r"|(?:(?<![\w-])|(?<=\\[ntr]))(?:-(?:home|Users)|[A-Za-z]--(?i:Users))-[A-Za-z0-9]+-")),
     ("VAULT_FOLDER", re.compile(
         r"(?<!\d)(?:" + "|".join(re.escape(name) for name in _VAULT_FOLDERS) + r")|\[C\] ")),
     # An address ends in a name that starts with a letter, or in a dotted-quad IP, so name@v4.1.1 and pkg@1.2.3 are not emails.

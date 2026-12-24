@@ -3977,10 +3977,15 @@ class Release051SkillTextTests(unittest.TestCase):
                       "result, its terms and its first ask, and anything it marks as a recommendation or `NOT ESTABLISHED` "
                       "is confirmed with the user first.", self.step("hero.md", 1))
 
+    def test_hero_asks_nothing_for_a_page_without_one(self):
+        self.assertTrue(self.step("hero.md", 1).endswith(
+            "A page with no hero (step 2) needs none of these questions: ask nothing and go to step 2."))
+
     def test_a_search_page_plan_keeps_the_keyword(self):
         self.assertIn("say so, and skip steps 3 to 12. On a Search page the plan also gives the six placements in "
                       "`${CLAUDE_PLUGIN_ROOT}/skills/cro/references/modes.md`: the title, the meta description, the "
-                      "address, the H1, the first sentence and an H2.", self.step("page.md", 2))
+                      "address, the H1, the first sentence (on a collection page it opens the category text) and an H2.",
+                      self.step("page.md", 2))
         self.assertTrue(self.step("page.md", 1).endswith(
             "A page that gets a page plan instead of a deck (step 2) needs no awareness and no page role, so leave those "
             "questions out."))
@@ -3993,19 +3998,22 @@ class Release051SkillTextTests(unittest.TestCase):
 
     def test_a_layout_may_send_the_button_elsewhere(self):
         self.assertIn("on a page with a form that place is the form. A layout entry that names another place for the button "
-                      "wins: on a bookings Contact page the button leads to the booking page, and only the question form's "
-                      "own button sends the form.", self.step("page.md", 5))
+                      "wins: on a bookings Contact page where people book, buy or enrol online, the button leads there, and "
+                      "only the question form's own button sends the form. That send button belongs to the form and gets no "
+                      "key in the deck. Where the entry makes the form the enquiry, the button leads to the form.",
+                      self.step("page.md", 5))
         repeat = flat(section(read("skills", "conversion-page-build", "references", "section-playbooks.md"),
                               "Repeating the action"))
-        self.assertIn("is a second action. One layout is an exception: on a bookings contact page the button books, and a "
-                      "question form with its own send button sits below it for people who are not ready.", repeat)
+        self.assertIn("is a second action. One layout is an exception: on a bookings contact page with online booking the "
+                      "button books, and a question form with its own send button sits below it for people who are not ready.",
+                      repeat)
 
     def test_the_build_skill_yields_to_the_layout_file(self):
         build = self.said("conversion-page-build", "SKILL.md")
         self.assertIn("Where a layout file applies, its entry's sections and their order replace the eleven below. Write "
                       "that page as `../cro/references/page.md` says: a copy deck, or a page plan for a screen such as a "
-                      "cart. In a section spec, `section_type` is then the deck section's name (`header`, `team`, `closer` "
-                      "and so on).", build)
+                      "cart, which has no section specs. In a section spec, `section_type` is then the deck section's name "
+                      "(`header`, `team`, `closer` and so on).", build)
         self.assertIn("section_type: <one of the eleven, or the deck section's name where a layout file applies>", build)
         self.assertNotIn("across all eleven sections", build)
         self.assertIn("Where a layout file applies, the page goes where `../cro/references/page.md` files it.",
@@ -4013,7 +4021,8 @@ class Release051SkillTextTests(unittest.TestCase):
         cell = next(l for l in read("skills", "design-handoff", "references", "section-to-component.md").splitlines()
                     if l.startswith("| `section_type` |"))
         self.assertIn("A deck section name picks its row in \"Layout families by section\" below, whose last column says "
-                      "which of the eleven it stands for", cell)
+                      "which of the eleven it stands for. Where it says new in v2 (`header`, `compare`, `team`), the components "
+                      "come from the section's copy and its layout family", cell)
 
     def test_a_missing_runtime_stops_only_without_a_way_round(self):
         self.assertIn("In any other command, report that the runtime is missing and say to run `/cro setup`. Then go on "
@@ -4098,7 +4107,8 @@ class Release051SkillTextTests(unittest.TestCase):
                       self.step("compare.md", 1))
         self.assertIn("a homepage whose brief row names a business model, or a D2C product page audited as `landing`, with "
                       "a before from 0.4.x or from before the page had that row; and an About, Pricing, Case study or "
-                      "Contact page audited as `service` on such a row, with a before from 0.5.0 or older.",
+                      "Contact page audited as `service` on such a row, with a before from 0.5.0 or older, or from before the "
+                      "page had that row.",
                       self.step("compare.md", 3))
 
     def test_the_report_header_names_the_row(self):
@@ -4111,9 +4121,10 @@ class Release051SkillTextTests(unittest.TestCase):
     def test_the_consent_command_comes_with_the_rest_of_the_fill(self):
         send = self.step("form.md", 7)
         said = ("Under the command, list what else the script fills in, from `forms[0].filled` in "
-                "`<folder>/simulated-success/form.json`, with each field's label from `forms[0].fields`: each choice in a list, each ticked box by its label, above all a "
-                "terms or consent box, and each test value such as the phone number. Text fields get the consent line in "
-                "the real send. On that yes the user runs the command")
+                "`<folder>/simulated-success/form.json`, with each field's label from `forms[0].fields`: each choice in a "
+                "list, each ticked box by its label, above all a terms or consent box, and each test value such as the phone "
+                "number. Text fields get the line `Test submission, consented by <owner>, <date>` in the real send. On that "
+                "yes the user runs the command")
         self.assertIn(said, send)
         self.assertLess(send.index("Always print the exact command"), send.index("Under the command"))
 
@@ -4167,7 +4178,7 @@ class Release051SkillTextTests(unittest.TestCase):
     def test_shop_checks_cover_about_and_contact(self):
         rows = self.check_rows("ecommerce")
         playbook = "](../../../docs/playbook/"
-        expected = (("The button leads on to the products.", "About", "3/1*",
+        expected = (("The button leads on to the products, or to the item the buying path asks for.", "About", "3/1*",
                      "about.md#build-the-about-page-like-your-other-pages-with-a-lighter-push-to-convert)"),
                     ("The people behind the store appear with names and real photos.", "About", "3/2*",
                      "about.md#add-a-team-section-with-real-photos)"),
@@ -4337,8 +4348,13 @@ class Release051DocsTests(unittest.TestCase):
 
     def test_privacy_says_what_is_kept(self):
         self.has("PRIVACY.md", "reports, copy decks, screenshots, page text, `network-log.json`, `form.json` and `clarity.json`",
-                 "Two downloads stay outside both places", "`~/.cache/ms-playwright` on Linux")
+                 "Three downloads stay outside both places", "`~/.cache/pip` on Linux", "`~/.cache/ms-playwright` on Linux")
         self.lacks("PRIVACY.md", "Nothing is kept anywhere else.")
+
+    def test_privacy_says_what_the_guard_lets_through(self):
+        self.has("PRIVACY.md", "Hosts on the block list are stopped. In the rendered checks and the form test only GET, HEAD and "
+                 "OPTIONS requests leave the browser, apart from the one test submission you agreed to")
+        self.lacks("PRIVACY.md", "Only hosts on the block list are stopped")
 
     def test_installation_says_how_to_install_and_remove(self):
         self.has("docs/INSTALLATION.md", "installs at user scope without a confirmation step; the guide says this requires v2.1.339 or later",
@@ -4362,7 +4378,7 @@ class Release051DocsTests(unittest.TestCase):
                          ["- The sources", "- The plugin", "- Default", "- Still open"])
         self.assertIn("Show the items in a grid or a list. A product photo gallery the shopper swipes is the store template's own control "
                       "and may stay. A carousel is at most a split test on a live page. No buying path or register changes this.", entry)
-        self.assertIn("A bookings contact page is the exception: its button books, and a question form with its own send button sits below.",
+        self.assertIn("A bookings contact page with online booking is the exception: its button books, and a question form with its own send button sits below.",
                       md_section(path, "### Where a button on a landing page should lead"))
         price = md_section(path, "### A raised compare-at price to make the saving look larger")
         self.assertIn("has to show, as a rule, the lowest price of at least the 30 days before it", price)

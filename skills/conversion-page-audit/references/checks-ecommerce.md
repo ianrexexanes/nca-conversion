@@ -81,7 +81,7 @@ Priority is Impact/Cost, each from 1 (low) to 3 (high). Start with high impact a
 | The page shows how to use the product in a few short steps. | Paid-ad landing page | 3/2 | Test, don't guess | [contents and use](../../../docs/playbook/landing-page.md#show-what-is-included-and-how-to-use-the-product) |
 | The page carries no site menu, and only legal pages such as privacy and terms are linked. | Paid-ad landing page | 3/3 | Fix now | [no page exits](../../../docs/playbook/landing-page.md#remove-the-menu-and-every-other-exit-from-a-landing-page) |
 | The buy button is visible on a phone without scrolling. | Paid-ad landing page | 2/1 | Fix now | [button visible mobile](../../../docs/playbook/landing-page.md#echo-the-ads-request-in-the-button-and-keep-it-visible-on-mobile) |
-| The button leads on to the products. | About | 3/1* | Fix now | [a lighter push](../../../docs/playbook/about.md#build-the-about-page-like-your-other-pages-with-a-lighter-push-to-convert) |
+| The button leads on to the products, or to the item the buying path asks for. | About | 3/1* | Fix now | [a lighter push](../../../docs/playbook/about.md#build-the-about-page-like-your-other-pages-with-a-lighter-push-to-convert) |
 | The people behind the store appear with names and real photos. | About | 3/2* | Fix now | [team with photos](../../../docs/playbook/about.md#add-a-team-section-with-real-photos) |
 | The form asks only for what an answer needs. | Contact | 3/1* | Fix now | [fields needed](../../../docs/playbook/contact-and-forms.md#cut-every-form-field-that-does-not-earn-its-place) |
 | The page says when a reply comes. | Contact | 2/1* | Fix now | [next steps shown](../../../docs/playbook/contact-and-forms.md#list-three-to-five-benefits-and-next-steps-beside-the-form) |

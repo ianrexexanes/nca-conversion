@@ -293,6 +293,12 @@ class MarkupTests(OverlapTestCase):
         self.assertEqual(code, 1, out)
         self.assertIn(f"{pub}:2: 8 shared words", out)
 
+    def test_a_tag_inside_a_word_keeps_the_word_whole(self):
+        word = WORDS[3]
+        text = "<p>" + " ".join(WORDS[:3]) + " " + word[:2] + "<em>" + word[2:] + "</em> " + " ".join(WORDS[4:8]) + "</p>\n"
+        code, out, _ = self.check("p.html", text)
+        self.assertEqual(code, 1, out)
+
     def test_html_entities_are_unescaped(self):
         code, out, _ = self.check("p.html", "<p>" + " ".join(WORDS[5:8]) + " and then it&#32;is over &amp; done</p>\n")
         self.assertEqual(code, 1, out)

@@ -29,8 +29,9 @@ committee-ready, low-commitment item, never a cold call booking; a `pending` pat
 never defaulted to leads.
 
 Where a layout file applies, its entry's sections and their order replace the eleven below. Write that
-page as `../cro/references/page.md` says: a copy deck, or a page plan for a screen such as a cart. In
-a section spec, `section_type` is then the deck section's name (`header`, `team`, `closer` and so on).
+page as `../cro/references/page.md` says: a copy deck, or a page plan for a screen such as a cart,
+which has no section specs. In a section spec, `section_type` is then the deck section's name
+(`header`, `team`, `closer` and so on).
 
 ## The procedure: two writing passes, then a spec
 

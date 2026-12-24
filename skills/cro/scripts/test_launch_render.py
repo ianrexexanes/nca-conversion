@@ -154,6 +154,11 @@ class LaunchRenderTests(unittest.TestCase):
         _c, out, rows = self.render("fragment-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
         self.assertTrue(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
 
+    def test_a_question_mark_inside_the_fragment_is_not_a_query(self):
+        _c, out, rows = self.render("hash-route-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
+        self.assertTrue(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
+        self.assertFalse(self.has(rows, "WARN", "ONE_TARGET", 1440), out)
+
     def test_a_target_address_that_cannot_be_read_is_reported(self):
         _c, out, rows = self.render("unreadable-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
         self.assertTrue(self.has(rows, "FAIL", "ONE_TARGET", 1440, "http://[your-domain]/trial"), out)

@@ -149,7 +149,7 @@ class ScanTests(PrivacyCheckTestCase):
         self.assertEqual(check_privacy.scan([self.write("a.md", text)], self.allowlist("")), [])
 
     def test_flags_the_folder_slug_of_a_home(self):
-        for slug in ("-ho" + "me-bob-", "-Us" + "ers-bob-"):
+        for slug in ("-ho" + "me-bob-", "-Us" + "ers-bob-", "C--Us" + "ers-bob-", "c--us" + "ers-bob-"):
             with self.subTest(slug=slug):
                 self.assert_one_hit("in projects/" + slug + "Documents", "HOME_PATH", slug)
 

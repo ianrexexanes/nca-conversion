@@ -12,7 +12,7 @@ each key decides once it reaches a layout, and what it costs when it arrives emp
 
 | Key | What it decides here | What an empty value costs |
 | --- | --- | --- |
-| `section_type` | Which row of the eleven below applies, and therefore the whole starting component list. A deck section name picks its row in "Layout families by section" below, whose last column says which of the eleven it stands for | Nothing to look up; the section gets laid out from its copy alone, which is guessing |
+| `section_type` | Which row of the eleven below applies, and therefore the whole starting component list. A deck section name picks its row in "Layout families by section" below, whose last column says which of the eleven it stands for. Where it says new in v2 (`header`, `compare`, `team`), the components come from the section's copy and its layout family | Nothing to look up; the section gets laid out from its copy alone, which is guessing |
 | `purpose` | Whether a proposed component is doing the section's job or decorating around it | Every component becomes defensible, so none can be refused |
 | `content_hierarchy` | The rank order the refinement spec turns into visual weight | The designer ranks by length, and the longest element wins |
 | `components` | The concrete elements to name in the brief | The brief describes prose and gets back a wall of prose |

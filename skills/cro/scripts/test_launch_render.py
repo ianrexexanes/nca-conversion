@@ -409,7 +409,7 @@ class GuardUnloadListenerTests(unittest.TestCase):
         cls.addClassCleanup(cls.server.server_close)
         cls.addClassCleanup(cls.server.shutdown)
 
-    def load(self, path, *, no_policy_api=False):
+    def load(self, path, *, no_policy_api=False, policy=None):
         """(listener types the guard registered, console and page-error texts) for one load under the guard."""
         from playwright.sync_api import sync_playwright
         import cro_runtime
@@ -421,6 +421,8 @@ class GuardUnloadListenerTests(unittest.TestCase):
                 context.add_init_script(_SPY)
                 if no_policy_api:
                     context.add_init_script("Object.defineProperty(Document.prototype, 'featurePolicy', {get() { return undefined; }});")
+                if policy:
+                    context.add_init_script("Object.defineProperty(Document.prototype, 'featurePolicy', {get() { return %s; }});" % policy)
                 context.add_init_script(cro_runtime.INIT_SCRIPT)
                 page = context.new_page()
                 page.on("console", lambda m: seen.append(m.text))
@@ -445,6 +447,14 @@ class GuardUnloadListenerTests(unittest.TestCase):
 
     def test_without_the_policy_api_the_listener_is_still_added(self):
         types, _seen = self.load("/", no_policy_api=True)
+        self.assertIn("unload", types)
+
+    def test_a_policy_that_does_not_list_unload_still_gets_the_listener(self):
+        types, _seen = self.load("/", policy="{features: () => ['camera'], allowsFeature: () => false}")
+        self.assertIn("unload", types)
+
+    def test_a_policy_without_a_feature_list_still_gets_the_listener(self):
+        types, _seen = self.load("/", policy="{allowsFeature: () => false}")
         self.assertIn("unload", types)
 
 

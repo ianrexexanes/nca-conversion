@@ -3314,7 +3314,7 @@ class ModelCheckTests(unittest.TestCase):
     def test_ecommerce_checks_cover_every_checklist_page(self):
         types = {row[1] for row in self.rows("checks-ecommerce.md")}
         self.assertEqual(types, {"General", "Store homepage", "Collection", "Product", "Cart", "Checkout", "Thank-you",
-                                 "Ad-to-landing alignment", "Paid-ad landing page"})
+                                 "Ad-to-landing alignment", "Paid-ad landing page", "About", "Contact"})
         top = flat(self.text("checks-ecommerce.md").split(self.HEADER)[0])
         self.assertIn("Read the General rows and the rows for the page's type", top)
 
@@ -3681,8 +3681,8 @@ class BranchReviewTests(unittest.TestCase):
                     self.assertTrue([r for r in rows if r[0].startswith(start)])
 
     def test_tender_page_may_offer_its_file_without_a_form(self):
-        self.assertIn("Unless buyers book, pay or download the committee item on the page, warm or search visitors "
-                      "find a short form in the first screen.", self.check_cells("checks-b2b-services.md"))
+        self.assertIn("Unless the button leads to a calendar, a checkout or a download, warm or search visitors find a "
+                      "short form in the first screen.", self.check_cells("checks-b2b-services.md"))
 
     def test_the_defaults_table_has_its_place(self):
         template_path = "skills/audience-research/assets/conversion-brief-template.md"
@@ -3972,6 +3972,28 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertNotIn("8. **", about)
         self.assertIn("leave out places left; add a text link to one printable sheet with content, price and terms for the "
                       "people who approve it.", self.layout("bookings", "Offer page"))
+
+    def test_b2b_and_shop_checks_match_their_layouts(self):
+        self.assertIn("Unless the button leads to a calendar, a checkout or a download, warm or search visitors find a "
+                      "short form in the first screen.", [r[0] for r in self.check_rows("b2b-services")])
+        self.assertIn("Every crossed-out price is one the shop really charged; in the EU, the lowest price of the 30 days "
+                      "before the cut.", [r[0] for r in self.check_rows("ecommerce")])
+
+    def test_shop_checks_cover_about_and_contact(self):
+        rows = self.check_rows("ecommerce")
+        playbook = "](../../../docs/playbook/"
+        expected = (("The button leads on to the products.", "About", "3/1*",
+                     "about.md#build-the-about-page-like-your-other-pages-with-a-lighter-push-to-convert)"),
+                    ("The people behind the store appear with names and real photos.", "About", "3/2*",
+                     "about.md#add-a-team-section-with-real-photos)"),
+                    ("The form asks only for what an answer needs.", "Contact", "3/1*",
+                     "contact-and-forms.md#cut-every-form-field-that-does-not-earn-its-place)"),
+                    ("The page says when a reply comes.", "Contact", "2/1*",
+                     "contact-and-forms.md#list-three-to-five-benefits-and-next-steps-beside-the-form)"))
+        for (check, page_type, priority, source), row in zip(expected, rows[-4:]):
+            with self.subTest(check=check):
+                self.assertEqual(row[:4], [check, page_type, priority, "Fix now"])
+                self.assertTrue(row[4].endswith(playbook + source), row[4])
 
 
 class ReadmeCreditsTests(unittest.TestCase):

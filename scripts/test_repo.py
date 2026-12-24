@@ -3359,7 +3359,7 @@ class ModelCheckTests(unittest.TestCase):
                 self.assertIn("changes no factor score", top)
 
     def test_both_audit_files_say_the_same_roles(self):
-        said = ("`landing` for a shop's product page and for a sign-up, trial or booking page that is only its form, "
+        said = ("`landing` for a shop's product page, for a checkout, and for a sign-up, trial or booking page that is only its form, "
                 "and `service` for every other page outside the three roles that keeps its menu, such as a B2B About, "
                 "Pricing or packages, Case study or Contact page")
         for where, text in (("SKILL.md", cpa_skill()), ("audit.md", read("skills", "cro", "references", "audit.md"))):
@@ -3857,6 +3857,16 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("`ONE_TARGET` is a WARN when the targets differ only after the `?`, as plan buttons do that open one "
                       "sign-up with the plan chosen: check that each opens the right plan.", self.step("check.md", 5))
         self.assertIn("A page with no form is SKIPPED here, and the row names the page's action.", self.step("check.md", 8))
+
+    def test_two_pages_keep_an_ask_of_their_own(self):
+        self.assertIn("the finding is for an ask the path rules out. Two pages keep an ask of their own, as their layout "
+                      "entries say, and are no mismatch: a contact page whose button sends the question, and a shop's "
+                      "homepage whose button leads to the products.", self.said("conversion-page-audit", "SKILL.md"))
+        short = ("A contact page whose button sends the question and a shop's homepage whose button leads to the products "
+                 "are no mismatch either.")
+        self.assertIn("is not a mismatch. " + short, self.step("audit.md", 1))
+        self.assertIn("is not a mismatch. " + short,
+                      self.said("conversion-page-audit", "references", "audit-framework.md"))
 
 
 class ReadmeCreditsTests(unittest.TestCase):

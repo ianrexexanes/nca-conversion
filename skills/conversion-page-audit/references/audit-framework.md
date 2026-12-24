@@ -150,6 +150,7 @@ checks.
   `pending`, compare the page's primary ask with that path, judged against the goal the defaults table in `../../audience-research/assets/conversion-brief-template.md` sets for it and not the row's Page goal cell. An ask the path rules out is an
   ASK-PATH MISMATCH, a "Fix now" finding with no effect on any factor score; the rule is in
   `../SKILL.md`. A correctly sized first ask toward the path's goal is not a mismatch.
+  A contact page whose button sends the question and a shop's homepage whose button leads to the products are no mismatch either.
 - `page_facts.py`'s `ctas` array is the hint-matched part of its `links` array, which lists every link and
   button in the static markup, in page order. A button whose copy carries no keyword from
   that hint list (a "Continue with Google" button, for instance) will not appear in `ctas` at all.

@@ -19,10 +19,10 @@ On every page here:
 - **Page role.** In the deck, `page.role` is `homepage` for the store homepage, `landing` for the paid-ad
   landing page, `service` for the product page, About and Contact, because those keep their menu.
 - **Closer.** What its line names, three to five short bullets, one proof and the button; no new argument.
-- **Truth.** Stock counts, countdowns and crossed-out prices only when true.
+- **Truth.** Stock counts and countdowns only when true; an old price only as the law allows (EU: the 30-day low).
 - **Block count.** The deck check warns outside four to eight value blocks. The product page and the
   paid-ad landing page aim for that range; elsewhere report the warning, and never pad or drop a block for it.
-- **Gaps.** What the brief cannot supply is written `[NEEDED: <what>]`, never made up.
+- **Gaps.** `[NEEDED: <what>]`, never made up.
 
 ## What the page asks for, by buying path
 
@@ -44,7 +44,7 @@ On every page here:
 
 1. **Header** (deck `header`; playbook Header; register low). Logo, cart, an open search field on a large catalogue, a short menu of plainly named categories, and the store-wide offer such as free shipping.
 2. **Hero** (deck `hero`; playbook Hero; register medium). What the store sells and why it is worth it, a real product photo, a rating or customer count, delivery and returns in a few words beside the button. Never a second button: groups of shoppers get their own tiles below.
-3. **Customer proof** (deck `proof`; playbook Proof; register high). A compact strip so products stay close: rating with count and platform, customer photos, press with a quote.
+3. **Customer proof** (deck `proof`; playbook Proof; register high). A compact strip so products stay close: rating with count and platform, named buyer reviews, photos, press.
 4. **Category routes** (deck `value`, the first blocks; playbook Solution; register low). Picture tiles for the main categories, each tile wholly clickable, most clicked first.
 5. **Best sellers** (deck `value`, the next blocks; playbook Solution; register low). A few products with photo, name, price and rating, each linked to its page. Show returning visitors what they viewed.
 6. **Reasons to buy** (deck `value`, the last blocks; playbook Outcome; register low). Short value points with icons, each a benefit and the fact behind it.
@@ -101,7 +101,7 @@ words; gallery, options, price and stock come from the store template.
 
 ### Sections
 
-1. **Header** (deck `header`; playbook Header; register low). Menu, search, cart and breadcrumbs (none in a one-product store).
+1. **Header** (deck `header`; playbook Header; register low). Store-wide offer, menu, search, cart and breadcrumbs (none in a one-product store).
 2. **Buy area** (deck `hero`; playbooks Hero and CTA; register medium). Gallery with zoom, swipe, variant and in-use photos and a short video; a descriptive title, the benefit in a line, rating linking to the reviews; beside the button the price with any saving in money, delivery cost and date, any extra charge and stock; instalments for expensive products only; options that change photo and price at once, a size guide, about three bundles at most; returns line and express payments under the button, which stays on screen. Adding opens a cart drawer.
 3. **Reviews and customer photos** (deck `proof`; playbook Proof; register high). Laid open, not in a carousel: name, date, verified tag, photos, mixed ratings left in.
 4. **Benefits** (deck `value`; playbooks Solution and Value stack; register low). Short points with icons, each feature with what it does for the buyer; what is in the box.
@@ -167,7 +167,7 @@ links out except privacy, returns and terms, opened without leaving the checkout
 
 1. **Order summary** (register low). Items, shipping and every charge, readable before the pay button.
 2. **Contact and delivery** (register low). Guest checkout with optional log-in; email first; only needed fields, visible labels, autofill, right phone keyboard, errors that say how to fix and keep what was typed; why the phone is asked.
-3. **Payment** (playbook CTA; register high). Familiar and express methods; billing same as shipping ticked by default. The pay button places the order.
+3. **Payment** (playbook CTA; register high). Familiar and express methods; billing same as shipping ticked by default. The pay button says the order must be paid.
 4. **Trust and help** (playbook Guarantee; register high). Where the plan allows it, seals and a return line under the pay button; a way to get help.
 
 ### Buying-path variants

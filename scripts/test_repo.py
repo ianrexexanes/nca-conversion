@@ -3942,6 +3942,20 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("as benefit lines (Direct pages only), three or four short points",
                       self.layout("b2b-services", "Contact"))
 
+    def test_shop_layout_proof_truth_header_and_pay(self):
+        home = self.layout("ecommerce", "Store homepage")
+        self.assertIn("A compact strip so products stay close: rating with count and platform, named buyer reviews, "
+                      "photos, press.", home)
+        whole = flat(read("skills", "conversion-page-build", "references", "page-types-ecommerce.md"))
+        self.assertIn("- **Truth.** Stock counts and countdowns only when true; an old price only as the law allows (EU: "
+                      "the 30-day low).", whole)
+        self.assertIn("- **Gaps.** `[NEEDED: <what>]`, never made up.", whole)
+        self.assertIn("**Header** (deck `header`; playbook Header; register low). Store-wide offer, menu, search, cart and "
+                      "breadcrumbs", self.layout("ecommerce", "Product page"))
+        checkout = self.layout("ecommerce", "Checkout")
+        self.assertIn("The pay button says the order must be paid.", checkout)
+        self.assertNotIn("places the order", checkout)
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

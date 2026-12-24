@@ -577,8 +577,9 @@ class CroRulingsTest(unittest.TestCase):
         self.assertNotIn("Later list", body)
         self.assertIn("A row that names a reference file and a skill: read and follow the reference file; "
                       "its steps say when to use the skill.", " ".join(body.split()))
-        self.assertIn("- Run `setup.py` only when the user typed `setup`. In any other command, report that the runtime is missing, "
-                      "say to run `/cro setup`, and stop.", " ".join(body.split()))
+        self.assertIn("- Run `setup.py` only when the user typed `setup`. In any other command, report that the runtime is missing "
+                      "and say to run `/cro setup`. Then go on only where the procedure says how to go on without it; "
+                      "otherwise stop.", " ".join(body.split()))
 
     def test_kickoff_parts(self):
         text = KICKOFF.read_text(encoding="utf-8")
@@ -3827,6 +3828,18 @@ class Release051SkillTextTests(unittest.TestCase):
                     if l.startswith("| `section_type` |"))
         self.assertIn("A deck section name picks its row in \"Layout families by section\" below, whose last column says "
                       "which of the eleven it stands for", cell)
+
+    def test_a_missing_runtime_stops_only_without_a_way_round(self):
+        self.assertIn("In any other command, report that the runtime is missing and say to run `/cro setup`. Then go on "
+                      "only where the procedure says how to go on without it; otherwise stop.",
+                      self.said("cro", "SKILL.md"))
+        self.assertIn("When the venv python does not exist, leave out the rendered look, say so and that `/cro setup` adds "
+                      "it, and answer from the facts file.", self.step("research.md", 3))
+
+    def test_a_plain_request_takes_its_command(self):
+        self.assertIn("- No argument: read `references/kickoff.md` and follow it. When a plain request brought you here "
+                      "instead of the typed command, take the command it names: \"audit this page\" is `audit`.",
+                      read("skills", "cro", "SKILL.md").splitlines())
 
 
 class ReadmeCreditsTests(unittest.TestCase):

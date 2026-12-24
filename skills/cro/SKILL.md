@@ -13,7 +13,7 @@ The command word is `$0`. It is empty when nothing follows `/nca-conversion:cro`
 
 ## Route
 
-- No argument: read `references/kickoff.md` and follow it.
+- No argument: read `references/kickoff.md` and follow it. When a plain request brought you here instead of the typed command, take the command it names: "audit this page" is `audit`.
 - A word in the table: go where its row says. A reference file is read and followed. A skill row invokes that skill of this plugin with the remaining arguments. A row that names a reference file and a skill: read and follow the reference file; its steps say when to use the skill.
 - Any other word: show the table.
 
@@ -48,6 +48,6 @@ Reference files write this plugin's folder as CLAUDE_PLUGIN_ROOT and its data fo
 ## Rules
 
 - Start no subagents. This skill only routes.
-- Run `setup.py` only when the user typed `setup`. In any other command, report that the runtime is missing, say to run `/cro setup`, and stop.
+- Run `setup.py` only when the user typed `setup`. In any other command, report that the runtime is missing and say to run `/cro setup`. Then go on only where the procedure says how to go on without it; otherwise stop.
 - Rendered evidence comes only from the plugin's guarded routes, which share the analytics guard in `cro_runtime.py`.
 - Client-facing text follows `references/client-version.md`.

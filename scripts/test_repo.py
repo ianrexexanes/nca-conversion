@@ -3828,6 +3828,8 @@ class Release051SkillTextTests(unittest.TestCase):
                       "and so on).", build)
         self.assertIn("section_type: <one of the eleven, or the deck section's name where a layout file applies>", build)
         self.assertNotIn("across all eleven sections", build)
+        self.assertIn("Where a layout file applies, the page goes where `../cro/references/page.md` files it.",
+                      flat(section(read("skills", "conversion-page-build", "SKILL.md"), "Where the page goes")))
         cell = next(l for l in read("skills", "design-handoff", "references", "section-to-component.md").splitlines()
                     if l.startswith("| `section_type` |"))
         self.assertIn("A deck section name picks its row in \"Layout families by section\" below, whose last column says "
@@ -3866,6 +3868,8 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("the finding is for an ask the path rules out. Two pages keep an ask of their own, as their layout "
                       "entries say, and are no mismatch: a contact page whose button sends the question, and a shop's "
                       "homepage whose button leads to the products.", self.said("conversion-page-audit", "SKILL.md"))
+        for text in (self.said("conversion-page-audit", "SKILL.md"), self.step("audit.md", 1)):
+            self.assertIn("A mismatch is a finding only and changes no factor score.", text)
         short = ("A contact page whose button sends the question and a shop's homepage whose button leads to the products "
                  "are no mismatch either.")
         self.assertIn("is not a mismatch. " + short, self.step("audit.md", 1))

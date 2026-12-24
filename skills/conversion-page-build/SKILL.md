@@ -111,6 +111,7 @@ always runs; which one depends on what's installed, not on whether either step m
 ## Where the page goes
 
 Finished page copy is `Page Copy — <Page> — <date>.md`, beside the brief it was built from, or
-wherever your project keeps drafted copy. This skill produces two things: the copy itself, and the
+wherever your project keeps drafted copy. Where a layout file applies, the page goes where
+`../cro/references/page.md` files it. This skill produces two things: the copy itself, and the
 section spec per section that `design-handoff` consumes. Say where you filed the copy; a page nobody
 can find is not a shipped page.

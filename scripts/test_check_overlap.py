@@ -279,6 +279,78 @@ class FolderTests(OverlapTestCase):
         self.assertEqual(sorted(Path(line.split(":")[0]).name for line in out.splitlines()), ["one.yml", "page.html"])
 
 
+class MarkupTests(OverlapTestCase):
+    def check(self, name, text):
+        self.write("src/a.txt", RUN8 + " and then it is over & done")
+        self.write("chk/a.md", "x y z")
+        pub = self.write("pub/" + name, text)
+        code, out = self.run_main(["--sources", self.dir / "src", "--checklist", self.dir / "chk", pub])
+        return code, out, pub
+
+    def test_html_tags_do_not_split_a_run(self):
+        text = "<p>\n" + " ".join(WORDS[:3]) + " <em class=\"x\">" + WORDS[3] + "</em>\n" + " ".join(WORDS[4:8]) + "</p>\n"
+        code, out, pub = self.check("p.html", text)
+        self.assertEqual(code, 1, out)
+        self.assertIn(f"{pub}:2: 8 shared words", out)
+
+    def test_html_entities_are_unescaped(self):
+        code, out, _ = self.check("p.html", "<p>" + " ".join(WORDS[5:8]) + " and then it&#32;is over &amp; done</p>\n")
+        self.assertEqual(code, 1, out)
+        code, out, _ = self.check("p.html", "<p>" + "&#32;".join(WORDS[:8]) + "</p>\n")
+        self.assertEqual(code, 1, out)
+
+    def test_html_attribute_text_is_still_read(self):
+        code, out, pub = self.check("p.html", "<p>x</p>\n<img alt=\"" + RUN8 + "\">\n")
+        self.assertEqual(code, 1, out)
+        self.assertIn(f"{pub}:2:", out)
+
+    def test_json_string_values_are_decoded(self):
+        value = " ".join(WORDS[:4]) + "\\n" + " ".join(WORDS[4:8])
+        code, out, pub = self.check("p.json", '{\n  "id": 1,\n  "prompt": "' + value + '"\n}\n')
+        self.assertEqual(code, 1, out)
+        self.assertIn(f"{pub}:3: 8 shared words", out)
+
+    def test_a_file_that_is_not_valid_json_is_read_as_text(self):
+        code, out, pub = self.check("p.json", "{ not json\n" + RUN8 + "\n")
+        self.assertEqual(code, 1, out)
+        self.assertIn(f"{pub}:2:", out)
+
+
+class UnreadableInputTests(OverlapTestCase):
+    def assert_usage_error(self, name, **patch):
+        code, out, _ = self.gate("nothing shared")
+        self.assertEqual(code, 0, out)
+        with mock.patch.object(check_overlap, patch["constant"], patch["path"]):
+            code, out, _ = self.gate("nothing shared")
+        self.assertEqual((code, out), (2, ""), self.stderr)
+        self.assertIn(name, self.stderr)
+
+    def test_a_missing_terms_file_is_a_usage_error(self):
+        self.assert_usage_error("gone.txt", constant="TERMS_FILE", path=self.dir / "gone.txt")
+
+    def test_a_terms_file_that_is_not_utf_8_is_a_usage_error(self):
+        path = self.dir / "bad.txt"
+        path.write_bytes(b"caf\xe9\n")
+        self.assert_usage_error("bad.txt", constant="TERMS_FILE", path=path)
+
+    def test_a_titles_file_that_is_not_utf_8_is_a_usage_error(self):
+        path = self.dir / "titles.md"
+        path.write_bytes(b"caf\xe9\n")
+        self.assert_usage_error("titles.md", constant="TITLES_FILE", path=path)
+
+    def test_any_file_that_is_not_utf_8_is_a_usage_error(self):
+        for name in ("src/a.txt", "src/c.vtt", "chk/a.md", "pub/p.md"):
+            with self.subTest(name=name):
+                self.write("src/a.txt", "some words here")
+                self.write("chk/a.md", "some words here")
+                self.write("pub/p.md", "some words here")
+                (self.dir / "src/c.vtt").unlink(missing_ok=True)
+                (self.dir / name).write_bytes(b"caf\xe9\n")
+                code, out = self.run_main(["--sources", self.dir / "src", "--checklist", self.dir / "chk", self.dir / "pub"])
+                self.assertEqual((code, out), (2, ""), self.stderr)
+                self.assertIn(str(self.dir / name), self.stderr)
+
+
 class MainExitCodeTests(OverlapTestCase):
     def test_main_exit_codes(self):
         self.assertEqual(self.gate("Words of our own about buttons and pages.")[:2], (0, ""))

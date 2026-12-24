@@ -15,10 +15,15 @@ Video titles are not counted where they are quoted as titles: in a note's front 
 column headed Title, and in a source line (the channel, the title in quotes, a timestamp link) when
 docs/playbook/sources.md lists that exact title.
 
-Exit 0 when clean, 1 when there are hits, 2 on a usage error (a missing folder, nothing to read).
+In .html files tags are dropped and entities decoded; the quoted attribute values are checked too. In .json
+files the string values are read, or the raw text when the file is not valid JSON.
+
+Exit 0 when clean, 1 when there are hits, 2 on a usage error (a missing folder, nothing to read, a file
+that cannot be read or is not UTF-8). A missing list of titles is allowed and exempts no title.
 """
 import argparse
 import html
+import json
 import os
 import re
 import sys
@@ -35,6 +40,11 @@ WORD = re.compile(r"[^\W_]+(?:'[^\W_]+)*")
 LINK_TARGET = re.compile(r"\]\([^)\s]*\)")
 URL = re.compile(r"(?:https?://|www\.)\S+", re.IGNORECASE)
 CUE_TAG = re.compile(r"<[^>]*>")
+# A tag, quoted attribute values included; comments are left in, their text is published too.
+HTML_TAG = re.compile(r"""<(?!!--)[A-Za-z/!?](?:[^<>"']|"[^"]*"|'[^']*')*>""")
+INLINE_TAG = re.compile(r"</?(?:a|abbr|b|code|em|i|mark|s|small|span|strong|sub|sup|u)(?![\w-])", re.IGNORECASE)
+ATTRIBUTE_VALUE = re.compile(r"""=\s*("[^"]*"|'[^']*')""")
+JSON_STRING = re.compile(r'"(?:[^"\\\n]|\\.)*"')
 UNESCAPED_PIPE = re.compile(r"(?<!\\)\|")
 SEPARATOR_CELL = re.compile(r"\s*:?-+:?\s*")
 CITED_TITLE = re.compile(r'- [^"]*, "(?P<title>.+)": \[\d+:\d\d\]\(')
@@ -58,6 +68,14 @@ def normalise(text: str) -> list[str]:
     return [word for word, _ in _tokens(text)]
 
 
+def _read(path: Path) -> str:
+    """The file's text; a file that cannot be read or is not UTF-8 is a usage error, never a silent pass."""
+    try:
+        return Path(path).read_text(encoding="utf-8-sig")
+    except (OSError, UnicodeDecodeError) as error:
+        raise UsageError(f"cannot read {path}: {error}") from error
+
+
 def vtt_text(path: Path) -> str:
     """The spoken text of a WebVTT caption file, one spoken line per line.
 
@@ -65,7 +83,7 @@ def vtt_text(path: Path) -> str:
     auto-captions are rolling: each cue repeats the previous line and adds the next, and a
     10 ms cue repeats it once more. A line equal to the one just before it is therefore dropped.
     """
-    raw = path.read_text(encoding="utf-8", errors="replace").lstrip("\ufeff").splitlines()
+    raw = _read(path).splitlines()
     first_cue = next((i for i, line in enumerate(raw) if "-->" in line), len(raw))
     kept = []
     for i in range(first_cue, len(raw)):
@@ -88,7 +106,7 @@ def _shingles(words: list[str], n: int):
 def load_terms(path: Path) -> list[list[str]]:
     """The listed named terms as normalised word lists; blank lines and # comments are skipped."""
     terms = []
-    for line in Path(path).read_text(encoding="utf-8").splitlines():
+    for line in _read(path).splitlines():
         if line.strip() and not line.lstrip().startswith("#"):
             terms.append(normalise(line))
     return [term for term in terms if term]
@@ -180,9 +198,9 @@ def _blank_title_cells(lines: list[str]) -> None:
 
 def load_titles(path: Path) -> set[str]:
     """Every video title in the Title column of the list of sources; none when the file is missing."""
-    if not path.is_file():
+    if not path.exists():
         return set()
-    lines = path.read_text(encoding="utf-8").splitlines()
+    lines = _read(path).splitlines()
     return {cells[column].strip().replace("\\|", "|") for _, cells, column in _title_cells(lines)}
 
 
@@ -194,19 +212,64 @@ def _blank_cited_titles(lines: list[str], titles) -> None:
             lines[i] = line[:cited.start("title")] + line[cited.end("title"):]
 
 
-def _published_text(path: Path, titles=frozenset()) -> str:
-    lines = path.read_text(encoding="utf-8", errors="replace").splitlines()
-    if path.suffix.lower() == ".md":
+def _unescape_lines(text: str) -> str:
+    """`text` with HTML entities decoded, line by line, so that no line number moves."""
+    return "\n".join(" ".join(html.unescape(line).splitlines()) for line in text.splitlines())
+
+
+def _html_texts(text: str) -> list[str]:
+    """The page text without its tags, and the attribute values, each with every line where it was."""
+    def drop(tag):
+        gap = "" if INLINE_TAG.match(tag.group()) else " "
+        return gap + "\n" * tag.group().count("\n")
+
+    values, line, last = [], 0, 0
+    for tag in HTML_TAG.finditer(text):
+        for value in ATTRIBUTE_VALUE.finditer(tag.group()):
+            at = tag.start() + value.start(1)
+            number = line + text.count("\n", last, at)
+            values.extend([""] * (number + 1 - len(values)))
+            values[number] += " " + value.group(1)[1:-1].replace("\n", " ")
+            line, last = number, at
+    return [_unescape_lines(HTML_TAG.sub(drop, text)), _unescape_lines("\n".join(values))]
+
+
+def _json_text(text: str) -> str:
+    """The string values of a JSON file, each on the line it starts on; the raw text if it is not valid JSON."""
+    try:
+        json.loads(text)
+    except ValueError:
+        return text
+    lines = []
+    for number, line in enumerate(text.split("\n")):
+        values = []
+        for found in JSON_STRING.finditer(line):
+            if not line[found.end():].lstrip().startswith(":"):  # a key is not a value
+                values.append(" ".join(json.loads(found.group()).splitlines()))
+        lines.append(" ".join(values))
+    return "\n".join(lines)
+
+
+def _published_texts(path: Path, titles=frozenset()) -> list[str]:
+    """What is compared for one published file; each text keeps the file's line numbers."""
+    text = _read(path)
+    suffix = path.suffix.lower()
+    if suffix == ".html":
+        return _html_texts(text)
+    if suffix == ".json":
+        return [_json_text(text)]
+    lines = text.splitlines()
+    if suffix == ".md":
         _blank_front_matter(lines)
         _blank_title_cells(lines)
         _blank_cited_titles(lines, titles)
-    return "\n".join(lines)
+    return ["\n".join(lines)]
 
 
 def _source_text(path: Path) -> str:
     if path.suffix.lower() == ".vtt":
         return vtt_text(path)
-    return path.read_text(encoding="utf-8", errors="replace")
+    return _read(path)
 
 
 def _files(folder: Path, suffixes: set[str]) -> list[Path]:
@@ -231,10 +294,7 @@ def _index(folders: list[Path], suffixes: set[str], label: str, index: dict[str,
             raise UsageError(f"no such {label} folder: {folder}")
         words_read = 0
         for path in _files(folder, suffixes):
-            try:
-                words = normalise(_source_text(path))
-            except OSError as error:
-                raise UsageError(f"cannot read {path}: {error}") from error
+            words = normalise(_source_text(path))
             words_read += len(words)
             for _, shingle in _shingles(words, RUN):
                 index.setdefault(shingle, path)
@@ -283,15 +343,13 @@ def main(argv: list[str]) -> int:
         published = _published_files(args.targets)
         hits = []
         for path in published:
-            try:
-                tokens = _tokens(_published_text(path, titles))
-            except OSError as error:
-                raise UsageError(f"cannot read {path}: {error}") from error
-            words = [word for word, _ in tokens]
-            for start, stop in _runs(words, index, RUN, _marked(words, terms)):
-                shared = " ".join(words[start:stop])
-                source = index[" ".join(words[start:start + RUN])]
-                hits.append(f"{path}:{tokens[start][1]}: {stop - start} shared words, also in {source}: {shared}")
+            for text in _published_texts(path, titles):
+                tokens = _tokens(text)
+                words = [word for word, _ in tokens]
+                for start, stop in _runs(words, index, RUN, _marked(words, terms)):
+                    shared = " ".join(words[start:stop])
+                    source = index[" ".join(words[start:start + RUN])]
+                    hits.append(f"{path}:{tokens[start][1]}: {stop - start} shared words, also in {source}: {shared}")
     except UsageError as error:
         print(f"check_overlap: {error}", file=sys.stderr)
         return 2

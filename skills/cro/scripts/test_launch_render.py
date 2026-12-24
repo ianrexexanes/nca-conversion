@@ -154,6 +154,10 @@ class LaunchRenderTests(unittest.TestCase):
         _c, out, rows = self.render("fragment-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
         self.assertTrue(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
 
+    def test_a_target_address_that_cannot_be_read_is_reported(self):
+        _c, out, rows = self.render("unreadable-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
+        self.assertTrue(self.has(rows, "FAIL", "ONE_TARGET", 1440, "http://[your-domain]/trial"), out)
+
     def test_a_label_with_an_arrow_is_still_the_label(self):
         _c, out, rows = self.render("arrow-label.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
         self.assertFalse(self.has(rows, "FAIL", "LABEL_FOLD", 1440, "no button or link shows it"), out)

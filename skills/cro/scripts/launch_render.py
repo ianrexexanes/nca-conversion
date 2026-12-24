@@ -436,9 +436,11 @@ def analyse(facts, args, widest, view_width, markup):
             add("FAIL", "LABEL_FOLD", "\"%s\" (%s) is not wholly inside the first screen of %d px: %s" % (
                 args.label, args.label_key, view["h"], where))
         targets = sorted({c["target"] for c in found})
-        plain = {urlsplit(t)._replace(query="").geturl() if t != "script" else t for t in targets}
+        # the query alone is cut, by hand: urlsplit stops on an address such as http://[your-domain]/
+        plain = {re.sub(r"\?[^#]*", "", t) for t in targets}
         if len(targets) > 1 and len(plain) == 1:
-            add("WARN", "ONE_TARGET", "%d elements showing \"%s\" go to targets that differ only after the ?; check that each opens the right plan: %s" % (len(found), args.label, listing(targets, 4)))
+            add("WARN", "ONE_TARGET", "%d elements showing \"%s\" go to targets that differ only after the ?; check that each opens "
+                "the right plan: %s" % (len(found), args.label, listing(targets, 4)))
         elif len(targets) > 1:
             add("FAIL", "ONE_TARGET", "%d elements showing \"%s\" go to %d targets: %s" % (len(found), args.label, len(targets), listing(targets, 4)))
     rows.extend(target_findings(facts["targets"]))

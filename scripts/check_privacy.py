@@ -6,16 +6,17 @@ lists (tracked files only, so `git add` a new file first), and their file names,
 and 2 on an error (a message on stderr). Or pass file or folder paths to scan just those; a folder is
 scanned recursively, skipping `.git`. Their names are not checked, since an absolute path holds a home folder.
 
-Rules: HOME_PATH (/home/<name>, /Users/<name>, C:\\Users\\<name> in any case, and the /mnt/<letter>/Users,
-/<letter>/Users, /var/home and /Volumes/<volume>/Users forms, and the -home-<name>- folder slug), VAULT_FOLDER (the eight numbered top-level folder names of a
-private notes system, and a "[C] " file prefix), EMAIL. A file with a NUL byte in its first 8 KB is skipped
-as binary unless it starts with a UTF-16 byte order mark; other text is decoded as UTF-8 with replacement
-characters, so one stray accented character never hides a leak.
+Rules: HOME_PATH (/home/<name>, /Users/<name>, C:\\Users\\<name> in any case, the /mnt/<letter>/Users,
+/<letter>/Users, /var/home and /Volumes/<volume>/Users forms, and the folder name Claude Code makes from such
+a path, -home-<name>-), VAULT_FOLDER (the eight numbered top-level folder names of a private notes system, and
+a "[C] " file prefix), EMAIL. A file with a NUL byte in its first 8 KB is skipped as binary unless it starts
+with a UTF-16 byte order mark; other text is decoded as UTF-8 with replacement characters, so one stray
+accented character never hides a leak.
 
 `scripts/privacy_allowlist.txt` lists what is allowed, one typed line each: `EMAIL @<domain>`,
 `EMAIL <address>` or `HOME_PATH <prefix>` (a prefix ends in / or \\). `#` starts a comment. The script's own
-three files (this one, its tests and the allowlist, by their own path) are never scanned, since they have to name what they
-look for.
+three files (this one, its tests and the allowlist, by their own path) are never scanned, since they have to
+name what they look for.
 """
 import codecs
 import re
@@ -163,8 +164,7 @@ def main(argv: list[str]) -> int:
     for hit in hits:
         print(hit.removeprefix(prefix))
     if hits:
-        print(f"check_privacy: {len(hits)} hit(s); fix the file",
-              file=sys.stderr)
+        print(f"check_privacy: {len(hits)} hit(s); fix the file", file=sys.stderr)
     return 1 if hits else 0
 
 

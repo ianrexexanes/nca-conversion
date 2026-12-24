@@ -1,6 +1,6 @@
 # Contributing
 
-nca-conversion is a Claude Code plugin: Markdown skills and reference files, plus Python scripts that use the standard library, plus Playwright for the four browser scripts. Everything here is public, so what you write will be read by strangers.
+nca-conversion is a Claude Code plugin: Markdown skills and reference files, plus Python scripts. The scripts use the standard library, and the four browser scripts also need Playwright. Everything here is public, so what you write will be read by strangers.
 
 ## Report a problem or suggest something
 

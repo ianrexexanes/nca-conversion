@@ -276,7 +276,7 @@ These are the places where the studied sources disagree with each other, or with
 
 - The sources: One speaker describes the same test in two videos. The crossed-out prices and the savings shown went up on every pack while buyers paid the same, so the deal felt bigger. The same test also made each step up save the same amount. Conversions rose by about 11.74 percent. ([note on the first video](sources/thrillx/lHB-8fPinIQ.md), row 27; [note on the second video](sources/thrillx/UUlV-DKNfHw.md), row 17)
 - The plugin: A price anchor is believable only when the higher figure is real and published. ([pricing-and-anchoring.md](../../skills/offer-architect/references/pricing-and-anchoring.md), section "Does the anchor read as credible, or as pressure?")
-- Default: Use real former prices only. No buying path or register changes this. In the EU an announced price cut has to show the lowest price of at least the 30 days before it ([Directive 98/6/EC, Article 6a](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528)). Other countries, Switzerland among them, set their own rule, so check the one where the shop sells.
+- Default: Use real former prices only. No buying path or register changes this. In the EU an announced price cut has to show, as a rule, the lowest price of at least the 30 days before it ([Directive 98/6/EC, Article 6a](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528)). Other countries, Switzerland among them, set their own rule, so check the one where the shop sells.
 - Still open: no
 
 ### Carousels and sliders

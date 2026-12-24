@@ -60,7 +60,7 @@ claude plugin update nca-conversion@nca-conversion
 
 The first command refreshes marketplace listings and leaves installed plugins at their current versions; the second updates the plugin. If you pasted allow rules from `/nca-conversion:cro setup --permissions`, run that command again after each update, because the rules name the installed version's folder.
 
-To turn the plugin off or remove it, run `/plugin` and use the Installed tab, or `/plugin disable` and `/plugin uninstall`. From a shell: `claude plugin uninstall nca-conversion@nca-conversion --scope local`, with the scope you installed at. Uninstalling the last copy also deletes the plugin's data folder.
+To turn the plugin off or remove it, run `/plugin` and use the Installed tab, or `/plugin disable` and `/plugin uninstall`. From a shell: `claude plugin uninstall nca-conversion@nca-conversion --scope local`, with the scope you installed at. Uninstalling the last copy also deletes the plugin's data folder, unless you add `--keep-data`.
 
 ## If something fails
 

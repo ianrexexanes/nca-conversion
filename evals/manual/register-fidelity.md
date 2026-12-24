@@ -33,7 +33,7 @@ a scratch run).
 Same offer, same skill, same deliverable type. Register explicitly set to `Direct-response`. Save
 as `arm-b-direct-response.md`.
 
-**Arm C — No-plugin baseline (R3).**
+**Arm C — No-plugin baseline.**
 Disable the plugin (`claude plugin disable nca-conversion@nca-conversion`), then, **from a
 directory outside this repository** (this repo IS the plugin source — a session run from inside it
 can read `skills/` off the filesystem regardless of enablement state, which would leak the exact

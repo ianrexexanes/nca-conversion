@@ -1,6 +1,6 @@
 # Privacy
 
-This page says what the plugin sends over the network, what it reads from your machine, and what it keeps. The plugin is Markdown skills plus Python scripts that use the standard library, plus Playwright for the four browser scripts, so you can check each statement below in the code. Line numbers are for release 0.5.0; search for the name if a line has moved.
+This page says what the plugin sends over the network, what it reads from your machine, and what it keeps. The plugin is Markdown skills plus Python scripts, so you can check each statement below in the code. The scripts use the standard library, and the four browser scripts also need Playwright. Line numbers are for release 0.5.0; search for the name if a line has moved.
 
 ## What the plugin does not do
 
@@ -11,7 +11,7 @@ This page says what the plugin sends over the network, what it reads from your m
 
 | To | When | What is sent | Where in the code |
 | --- | --- | --- | --- |
-| The site you audit | Any audit, check or form command that reads a page | An ordinary request for the page (GET, HEAD or OPTIONS) with a Chrome user agent. In the rendered checks the common analytics and tag hosts are blocked first, and every blocked request is logged. | `skills/conversion-page-audit/scripts/page_facts.py` line 155, `skills/cro/scripts/redirect_check.py` line 42, `skills/cro/scripts/site_check.py` line 415, `skills/cro/scripts/render_check.py` line 104, `skills/cro/scripts/launch_render.py` line 491, `skills/cro/scripts/form_check.py` line 354; block list in `skills/cro/scripts/cro_runtime.py` lines 46 to 96 |
+| The site you audit | Any audit, check or form command that reads a page | An ordinary request for the page (GET, HEAD or OPTIONS) with a Chrome user agent. In the rendered checks the common analytics and tag hosts are blocked first, and every blocked request is logged. | `skills/conversion-page-audit/scripts/page_facts.py` line 155, `skills/cro/scripts/redirect_check.py` line 42, `skills/cro/scripts/site_check.py` line 415, `skills/cro/scripts/render_check.py` line 104, `skills/cro/scripts/launch_render.py` line 496, `skills/cro/scripts/form_check.py` line 354; block list in `skills/cro/scripts/cro_runtime.py` lines 47 to 97 |
 | Other hosts the audited page loads from | The rendered checks, the form test and local Lighthouse | The browser's ordinary requests for the page's scripts, fonts, images and embeds, which show your IP address to those hosts. Only hosts on the block list are stopped. In the rendered checks and the form test, `network-log.json` lists every request; local Lighthouse writes no such log. | `skills/cro/scripts/cro_runtime.py`, `on_route` |
 | `googleapis.com` (PageSpeed Insights) | A speed check, and only when you have saved a PageSpeed key | The address of the page, the strategy (mobile or desktop) and your key in the `X-Goog-Api-Key` header, sent to `https://www.googleapis.com/pagespeedonline/v5/runPagespeed`. Google loads the page on its own servers, and the plugin blocks nothing there. | `skills/cro/scripts/speed_check.py` lines 26 and 83 |
 | `clarity.ms` (Microsoft Clarity) | `/nca-conversion:cro data`, and only when you have given a Clarity export token | Your token in an `Authorization` header, sent to `https://www.clarity.ms/export-data/api/v1/project-live-insights`, with the dimensions you ask for. The plugin keeps a local count of requests so it stays under Clarity's daily limit. | `skills/cro/scripts/clarity_export.py` lines 27 and 107 |
@@ -27,8 +27,8 @@ If you never save a PageSpeed key or a Clarity token, the plugin never calls Goo
 
 | What | Used for | Where in the code |
 | --- | --- | --- |
-| `NCA_PAGESPEED_KEY` (environment variable) or `~/.config/nca-conversion/pagespeed.key` | The PageSpeed key. The variable wins when both exist. The doctor warns when the file can be read by other users. | `skills/cro/scripts/cro_runtime.py` lines 10, 11 and 310 to 321 |
-| `NCA_CLARITY_TOKEN` (environment variable) or `~/.config/nca-conversion/clarity.token` | The Clarity export token. A token file named on the command line is used instead of both. | `skills/cro/scripts/cro_runtime.py` lines 12, 13 and 324 to 342 |
+| `NCA_PAGESPEED_KEY` (environment variable) or `~/.config/nca-conversion/pagespeed.key` | The PageSpeed key. The variable wins when both exist. The doctor warns when the file can be read by other users. | `skills/cro/scripts/cro_runtime.py` lines 10, 11 and 311 to 322 |
+| `NCA_CLARITY_TOKEN` (environment variable) or `~/.config/nca-conversion/clarity.token` | The Clarity export token. A token file named on the command line is used instead of both. | `skills/cro/scripts/cro_runtime.py` lines 12, 13 and 325 to 343 |
 | `HALLMARK_PUPPETEER` (environment variable, optional) | The health check looks there for an installed Hallmark lint script. | `skills/cro/scripts/doctor.py` line 66 |
 | Your list of installed Claude plugins and npm's global folder | The health check looks there for companion plugins and the lint script. | `skills/cro/scripts/doctor.py` |
 | Files you point a command at | Briefs, decks, tokens, wireframes and exports that you name in a command. | The scripts named in [docs/COMMANDS.md](docs/COMMANDS.md) |

@@ -3956,6 +3956,11 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("The pay button says the order must be paid.", checkout)
         self.assertNotIn("places the order", checkout)
 
+    def test_saas_contact_calendar_takes_the_forms_place(self):
+        contact = self.layout("saas", "Contact")
+        self.assertIn("- **`Book a date`**: the calendar takes the form's place.", contact)
+        self.assertNotIn("the calendar is a text link", contact)
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

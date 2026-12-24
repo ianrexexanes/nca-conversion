@@ -250,7 +250,7 @@ Help comes first, then a person. The one button is the question form's; the tria
 
 - **`Through a salesperson`**: the form may add the one question sales needs, such as team size.
 - **`Tender or committee`**: link data and price sheets beside the form and name a contact for tender questions.
-- **`Book a date`**: the form also asks for the demo date wanted; the calendar is a text link.
+- **`Book a date`**: the calendar takes the form's place.
 
 ### Sources
 

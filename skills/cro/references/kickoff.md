@@ -21,7 +21,7 @@ Ask all of these in one message. Skip any the user has already answered.
 9. **Deadline.** When does the page have to be live?
 10. **Material on hand.** Existing copy, proof, testimonials, brand files, analytics.
 
-For an existing site, also ask the one action the page must win, how visitors arrive, how the page performs in leads, and what happens next for visitors who are not ready.
+For an existing site, also ask the one action the page must win, how visitors arrive, how the page performs today (leads, sales, sign-ups or bookings, whichever the business counts), and what happens next for visitors who are not ready.
 
 **Keyword research comes before copy.** A Search project goes to keyword research before any copy is written. When claude-seo is installed, the route is its `seo-dataforseo` skill (the DataForSEO route), which gives keyword ideas, volume and difficulty. Otherwise the user brings their own research result. The plugin never picks a keyword.
 

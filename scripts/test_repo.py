@@ -3892,6 +3892,16 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertTrue(text[first:].startswith("kickoff's business-and-buying-path question (item 3 of "
                                                 "`../cro/references/kickoff.md`)"))
 
+    def test_the_success_measure_is_not_always_leads(self):
+        kickoff = self.said("cro", "references", "kickoff.md")
+        self.assertIn("how the page performs today (leads, sales, sign-ups or bookings, whichever the business counts)",
+                      kickoff)
+        self.assertNotIn("performs in leads", kickoff)
+        rules = section(read("skills", "cro", "references", "client-version.md"), "Rules")
+        self.assertIn("- `Why it costs leads` is the usual label. When the page's row in the brief has another success "
+                      "measure, name that one: `Why it costs sales`, `Why it costs sign-ups`, `Why it costs bookings`, or "
+                      "`Why it costs reach` on a tender row.", rules.splitlines())
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

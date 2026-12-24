@@ -50,6 +50,7 @@ The three leaks that cost the most, in the order I would fix them.
 
 ## Rules
 
+- `Why it costs leads` is the usual label. When the page's row in the brief has another success measure, name that one: `Why it costs sales`, `Why it costs sign-ups`, `Why it costs bookings`, or `Why it costs reach` on a tender row.
 - No score and no factor table.
 - No AI or tool names.
 - No teacher names, Hormozi included.

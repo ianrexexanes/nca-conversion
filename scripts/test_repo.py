@@ -3841,6 +3841,14 @@ class Release051SkillTextTests(unittest.TestCase):
                       "instead of the typed command, take the command it names: \"audit this page\" is `audit`.",
                       read("skills", "cro", "SKILL.md").splitlines())
 
+    def test_sweeps_edit_a_copy_deck_in_place(self):
+        out = flat(section(read("skills", "copy-sweeps", "SKILL.md"), "Output"))
+        self.assertTrue(out.endswith(
+            "A copy deck from `/cro page` is edited in place instead, because the next commands read that one file. Keep "
+            "its keys, its button labels and its quotes word for word, hand back a label or a quote you would change as a "
+            "question, and run `python3 ${CLAUDE_PLUGIN_ROOT}/skills/cro/scripts/deck_check.py \"<deck>\"` on it again."),
+            out)
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

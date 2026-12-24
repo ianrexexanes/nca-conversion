@@ -4037,7 +4037,8 @@ class Release051SkillTextTests(unittest.TestCase):
 
     def test_check_runs_the_site_gate_once_per_deck(self):
         self.assertIn("for `PARITY` and `FAQ_SCHEMA`. When the pages have different decks, run the site gate once per "
-                      "deck, each time with the `--map` lines of that deck's pages.", self.step("check.md", 2))
+                      "deck, each time with the `--map` lines of that deck's pages. A page then reads SKIPPED for "
+                      "`PARITY` in the other decks' runs, and its own deck's run is the one that counts.", self.step("check.md", 2))
 
     def test_check_reads_one_target_and_a_page_without_a_form(self):
         self.assertIn("`ONE_TARGET` is a WARN when the targets differ only after the `?`, as plan buttons do that open one "
@@ -4110,7 +4111,7 @@ class Release051SkillTextTests(unittest.TestCase):
     def test_the_consent_command_comes_with_the_rest_of_the_fill(self):
         send = self.step("form.md", 7)
         said = ("Under the command, list what else the script fills in, from `forms[0].filled` in "
-                "`<folder>/simulated-success/form.json`: each choice in a list, each ticked box by its label, above all a "
+                "`<folder>/simulated-success/form.json`, with each field's label from `forms[0].fields`: each choice in a list, each ticked box by its label, above all a "
                 "terms or consent box, and each test value such as the phone number. Text fields get the consent line in "
                 "the real send. On that yes the user runs the command")
         self.assertIn(said, send)
@@ -4328,7 +4329,7 @@ class Release051DocsTests(unittest.TestCase):
                  "| Your list of installed Claude plugins and npm's global folder |")
 
     def test_standard_library_claims_name_playwright(self):
-        said = "Python scripts that use the standard library, plus Playwright for the four browser scripts"
+        said = "The scripts use the standard library, and the four browser scripts also need Playwright."
         for name in ("PRIVACY.md", "CONTRIBUTING.md"):
             self.has(name, said)
         self.has("CONTRIBUTING.md", "the checks need no packages")
@@ -4342,7 +4343,7 @@ class Release051DocsTests(unittest.TestCase):
     def test_installation_says_how_to_install_and_remove(self):
         self.has("docs/INSTALLATION.md", "installs at user scope without a confirmation step; the guide says this requires v2.1.339 or later",
                  "`claude plugin uninstall nca-conversion@nca-conversion --scope local`, with the scope you installed at.",
-                 "Uninstalling the last copy also deletes the plugin's data folder.")
+                 "Uninstalling the last copy also deletes the plugin's data folder, unless you add `--keep-data`.")
         self.lacks("docs/INSTALLATION.md", "Installing by name from inside a session needs")
 
     def test_migration_covers_allow_rules_and_new_pairs(self):
@@ -4364,7 +4365,7 @@ class Release051DocsTests(unittest.TestCase):
         self.assertIn("A bookings contact page is the exception: its button books, and a question form with its own send button sits below.",
                       md_section(path, "### Where a button on a landing page should lead"))
         price = md_section(path, "### A raised compare-at price to make the saving look larger")
-        self.assertIn("the lowest price of at least the 30 days before it", price)
+        self.assertIn("has to show, as a rule, the lowest price of at least the 30 days before it", price)
         self.assertIn("https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:01998L0006-20220528", price)
 
     def test_short_form_rules_do_not_claim_bookings(self):

@@ -144,6 +144,16 @@ class LaunchRenderTests(unittest.TestCase):
         _c, out, rows = self.render("clean.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
         self.assertFalse(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
 
+    def test_targets_that_differ_only_after_the_question_mark_are_a_warning(self):
+        _c, out, rows = self.render("plan-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
+        self.assertTrue(self.has(rows, "WARN", "ONE_TARGET", 1440, "differ only after the ?"), out)
+        self.assertTrue(self.has(rows, "WARN", "ONE_TARGET", 1440, "check that each opens the right plan"), out)
+        self.assertFalse(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
+
+    def test_targets_with_different_fragments_still_fail(self):
+        _c, out, rows = self.render("fragment-targets.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
+        self.assertTrue(self.has(rows, "FAIL", "ONE_TARGET", 1440), out)
+
     def test_a_label_with_an_arrow_is_still_the_label(self):
         _c, out, rows = self.render("arrow-label.html", 1440, "--deck", str(VARIANTS), "--variant", "c")
         self.assertFalse(self.has(rows, "FAIL", "LABEL_FOLD", 1440, "no button or link shows it"), out)

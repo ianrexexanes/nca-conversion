@@ -3940,6 +3940,11 @@ class Release051DocsTests(unittest.TestCase):
         self.has("docs/playbook/README.md", "Advice that bears on several topics appears in each of their files, so the count of 951 includes repeats.")
         self.has("docs/playbook/testing.md", "Split test it only where traffic and conversions are sufficient.")
 
+    def test_manual_evals_stand_without_unseen_documents(self):
+        self.lacks("evals/manual/audit-could-not-check.md", "Fixture location note", "the brief specified", "the brief singles out",
+                   "git mv evals/manual/fixtures")
+        self.lacks("evals/manual/register-fidelity.md", "spec §", "§")
+
 
 if __name__ == "__main__":
     unittest.main()

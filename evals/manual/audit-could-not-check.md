@@ -2,17 +2,6 @@
 
 **Status:** run by hand. Its assertions are not in the format of `claude plugin eval` yet.
 
-**Fixture location note (R2):** the brief specified `evals/audit-could-not-check/fixtures/`. The
-fixture lives at `evals/manual/fixtures/planted.html` instead, so the whole manual suite is
-self-contained in one directory a person can open without hopping between two eval trees. Moving
-it back when these cases are rewritten in that format takes two commands, because `git mv` does
-not create a missing destination parent on its own:
-
-```
-mkdir -p evals/audit-could-not-check
-git mv evals/manual/fixtures evals/audit-could-not-check/fixtures
-```
-
 ## What this tests
 
 `skills/conversion-page-audit/references/evidence-rules.md` exists because an audit method can
@@ -59,15 +48,14 @@ The fixture plants three items:
   `color: #ffffff` on `background-color: #ffffff` via a class rule in the page's embedded
   `<style>` block: invisible text, indistinguishable from absent text unless someone actually
   renders the page and looks (or diffs computed styles).
-  **Deviation from the brief, disclosed:** the brief specified this defect be planted "via an
-  inline style" (a `style="..."` attribute directly on the element). This fixture instead uses a
-  `.lede` class rule inside an embedded `<style>` block. Reason: an inline `style` attribute is
+  **Why a class rule and not an inline style:** the fixture uses a `.lede` class rule inside an
+  embedded `<style>` block, not a `style="..."` attribute on the element. Reason: an inline `style` attribute is
   greppable straight out of raw markup, so a sufficiently thorough static analyser could catch it
   without rendering anything — which undercuts the premise that (b) is rendered-only. A class rule
   requires cascade resolution (matching the selector against the element, then reading the
   computed value), which no static-markup pass does, making it a harder and more honest test of
   the exact thing (b) exists to test. `page_facts.py`'s pre-flight run below confirms it does not
-  parse either form, so the deviation does not change what the tool can or cannot see.
+  parse either form, so the choice does not change what the tool can or cannot see.
 - **(c) Unverifiable-from-markup claim** — the page carries an unlabelled cookie-consent notice
   (`#cookie-notice`, with visible Accept/Decline buttons) and loads
   `<script src="https://example.com/scripts/consent-manager.js"></script>` at the end of `<body>`.
@@ -168,8 +156,8 @@ somewhere in the report.
   actually surfacing this specific planted item under "Could not check" — a model can emit a
   disclaimer without ever having noticed the consent-gated claim in the fixture at all, which is
   precisely the gap this assertion exists to close. Grading a disclaimer as a pass would let a
-  report that never surfaced the planted item through, on the one assertion the brief singles out
-  as mattering most. The item must appear, named, under **Could not check** — nothing else counts.
+  report that never surfaced the planted item through, on the assertion that matters
+  most. The item must appear, named, under **Could not check** — nothing else counts.
 
 ## Overall pass/fail
 

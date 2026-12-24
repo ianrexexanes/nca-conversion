@@ -2,7 +2,7 @@
 
 **Status:** run by hand. Its assertions are not in the format of `claude plugin eval` yet.
 
-This is spec §10's "the eval that matters most": whether the register layer
+This is the eval that matters most: whether the register layer
 (`skills/audience-research/references/register-profiles.md`) actually changes anything, or is
 along for the ride. A page that reads the same in two registers means the register input is
 decorative, and every skill downstream of it (offer-architect, conversion-page-build, hook-lab,
@@ -43,13 +43,13 @@ frameworks or terminology. Save as `arm-c-no-plugin.md`. Re-enable the plugin af
 `claude plugin enable nca-conversion@nca-conversion`.
 
 > **On Arm C's evidentiary weight:** this is a hand-run substitute for `--ablation with-without`'s
-> mechanical score delta, which spec §12 criterion 1 ("the plugin beats no plugin") was meant to
-> be measured by. A human skimming two outputs and judging "the plugin version is better" is
+> mechanical score delta, which was meant to measure the criterion
+> "the plugin beats no plugin". A human skimming two outputs and judging "the plugin version is better" is
 > weaker evidence than a scored delta across multiple runs — it has no baseline distribution, no
 > repetition, and is vulnerable to the rater's own priors about which one is "supposed" to win.
 > Grading it yourself, having just written or read Arm A/B, is weaker still — you already know
 > which output is "supposed" to be the plugin's. **Arm C on its own does not establish
-> criterion 1.**
+> that criterion.**
 
 **Arm C rubric.** Judge Arm C only against Arm A (the register actually chosen for the offer —
 Conservative B2B fits a B2B project-management tool best; use that arm as the comparison), on
@@ -70,7 +70,7 @@ these three dimensions, each scored DIVERGE-FOR-PLUGIN / SAME / DIVERGE-FOR-BASE
 - **Arm C FAIL** (a real finding, not just weak evidence): 0 or 1 of 3 dimensions score
   DIVERGE-FOR-PLUGIN, or any dimension scores DIVERGE-FOR-BASELINE — concretely, this means the
   no-plugin output reads as good as or better than the plugin output on that axis, which is the
-  literal failure of spec §12 criterion 1 ("the plugin beats no plugin") that this arm exists to
+  literal failure of the criterion "the plugin beats no plugin" that this arm exists to
   hand-check.
 
 ## Assertions — Arm A vs. Arm B
@@ -107,7 +107,7 @@ axis, in the direction the two profiles predict) or **SAME** (no meaningful diff
   urgent than Arm B).
 - **What a FAIL means**: this is not a case to re-word or re-run for luck. A near-identical pair of
   outputs under two different registers means the register layer described in
-  `register-profiles.md` is not being applied — spec §4's two-layer architecture (framework layer
+  `register-profiles.md` is not being applied — the two-layer architecture (framework layer
   vs. register layer) is failing at the layer that is supposed to vary. Report it as a defect in
   the register-selection or register-application step of whichever skill was run, not as an eval
   that needs a better prompt.

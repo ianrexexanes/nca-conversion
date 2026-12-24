@@ -6,8 +6,8 @@ abstract: "A Claude Code plugin for conversion-centred landing page work: audien
 authors:
   - given-names: Ian Rex
     family-names: Exanes
-version: "0.5.0"
-date-released: "2026-12-23"
+version: "0.5.1"
+date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/ianrexexanes/nca-conversion"
 url: "https://github.com/ianrexexanes/nca-conversion"

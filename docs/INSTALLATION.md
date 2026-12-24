@@ -1,6 +1,6 @@
 # Installation
 
-nca-conversion installs through Claude Code's plugin marketplace. This page follows the official guide, [Discover and install plugins](https://code.claude.com/docs/en/discover-plugins), and was checked against it for release 0.5.0.
+nca-conversion installs through Claude Code's plugin marketplace. This page follows the official guide, [Discover and install plugins](https://code.claude.com/docs/en/discover-plugins), and was checked against it for release 0.5.1.
 
 ## What you need
 

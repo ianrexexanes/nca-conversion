@@ -2,6 +2,40 @@
 
 All notable changes to nca-conversion are listed here, newest first. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Release dates are the dates of the git tags `nca-conversion--v<version>`.
 
+## [0.5.1] - 2026-12-24
+
+Fixes from a second full review of 0.5.0. No command, file name or brief section changed, and a page with no row in the brief still gets the 0.4.1 audit.
+
+### Added
+
+- `/nca-conversion:cro page` and `/nca-conversion:cro hero` read the offer file that `offer-architect` saves beside the brief, and ask you to confirm anything it marks as a recommendation.
+- The audit report's header line names the page's business model and buying path when the brief has them.
+- Audit checks for a shop's About and Contact pages, and one for whether a SaaS price says how it is billed.
+- An entry on carousels and sliders in `docs/playbook/conflicts.md`, which now has 40 entries.
+- `.gitattributes`, so a checkout on Windows keeps the line endings the tests expect.
+
+### Changed
+
+- Before a real test submission, `/nca-conversion:cro form` lists what the script fills in by itself: test values, list choices and ticked boxes such as a terms box.
+- Only a typed `/nca-conversion:cro setup` runs the installer. The other commands say that the runtime is missing, and go on without it where they can.
+- `/nca-conversion:cro wireframe` takes the hero's layout from the hero type the deck names. Awareness decides only when the deck names none. A photo that does not exist yet no longer stops the wireframe.
+- `/nca-conversion:cro hero` writes nothing for a page without a hero, such as a cart, and points to `/nca-conversion:cro page`.
+- The page plan of a Search page says where the keyword goes.
+- The launch check warns when buttons differ only after the `?` in their address, as plan buttons do. It used to fail them.
+- `scripts/check_privacy.py` also reads file names. It finds a home path after an escaped line break or a compiler flag, in Git Bash form, and in the folder names Claude Code makes from a path.
+- `scripts/check_overlap.py` reads the text of HTML and JSON files without the markup, and stops with a message on a file it cannot read.
+- `PRIVACY.md` names the other hosts an audited page loads from, everything a real test submission sends, and the three downloads kept outside the plugin's folders.
+
+### Fixed
+
+- The shop layout and its checks follow the EU rules on crossed-out prices, and the layout follows the EU rule on the text of the pay button.
+- The ASK-PATH MISMATCH rule names two exceptions: a shop's Contact page whose button sends the question, and a shop's homepage whose button leads to its products. Read to the letter, the 0.5.0 rule flagged both.
+- On a bookings Contact page with online booking the main button books, and the question form has a button of its own.
+- `conversion-page-build` used without `/nca-conversion:cro` follows the sections of the page's own layout.
+- An About, Pricing, Case study or Contact page no longer loses points for a section its layout leaves out.
+- The client version names the success measure the brief sets, so a shop's report says "Why it costs sales" and not "leads".
+- The launch render leaves out its `unload` listener only when the browser lists that feature and the page forbids it.
+
 ## [0.5.0] - 2026-12-23
 
 ### Added

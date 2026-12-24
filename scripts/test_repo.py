@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import check_frontmatter  # noqa: E402
 import check_privacy  # noqa: E402
 
-VERSION = "0.5.0"
+VERSION = "0.5.1"
 NEEDS_GIT = unittest.skipUnless((ROOT / ".git").exists(), "needs a git checkout")
 
 
@@ -3189,7 +3189,7 @@ class OpenSourceFilesTests(unittest.TestCase):
 
     def test_changelog_has_a_heading_for_every_version(self):
         text = self.text("CHANGELOG.md")
-        for version in (VERSION, "0.4.1", "0.4.0", "0.3.0", "0.2.1", "0.2.0", "0.1.0"):
+        for version in (VERSION, "0.5.0", "0.4.1", "0.4.0", "0.3.0", "0.2.1", "0.2.0", "0.1.0"):
             self.assertRegex(text, r"(?m)^## \[%s\] - \d{4}-\d{2}-\d{2}$" % re.escape(version))
 
     def test_the_release_date_is_the_same_in_the_changelog_and_the_citation(self):

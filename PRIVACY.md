@@ -1,6 +1,6 @@
 # Privacy
 
-This page says what the plugin sends over the network, what it reads from your machine, and what it keeps. The plugin is Markdown skills plus Python scripts, so you can check each statement below in the code. The scripts use the standard library, and the four browser scripts also need Playwright. Line numbers are for release 0.5.0; search for the name if a line has moved.
+This page says what the plugin sends over the network, what it reads from your machine, and what it keeps. The plugin is Markdown skills plus Python scripts, so you can check each statement below in the code. The scripts use the standard library, and the four browser scripts also need Playwright. Line numbers are for release 0.5.1; search for the name if a line has moved.
 
 ## What the plugin does not do
 

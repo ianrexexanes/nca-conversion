@@ -11,7 +11,7 @@ body:
     attributes:
       label: Plugin version
       description: The version in `.claude-plugin/plugin.json` of your install.
-      placeholder: "0.5.0"
+      placeholder: "0.5.1"
     validations:
       required: true
   - type: input

@@ -3704,7 +3704,7 @@ class BranchReviewTests(unittest.TestCase):
         lines = read("skills", "cro", "references", "compare.md").splitlines()
         at = next(i for i, l in enumerate(lines) if "`Anchors changed in 0.3.0`" in l)
         self.assertIn("Not printed by the script: a homepage whose brief row names a business model, or a D2C product "
-                      "page audited as `landing`, with a before from 0.4.x or from before the page had that row.",
+                      "page audited as `landing`, with a before from 0.4.x or from before the page had that row;",
                       lines[at + 1])
         self.assertIn("so read the two side by side, never as a change.", lines[at + 1])
 
@@ -3901,6 +3901,20 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("- `Why it costs leads` is the usual label. When the page's row in the brief has another success "
                       "measure, name that one: `Why it costs sales`, `Why it costs sign-ups`, `Why it costs bookings`, or "
                       "`Why it costs reach` on a tender row.", rules.splitlines())
+
+    def test_a_model_page_is_not_marked_down_for_what_its_entry_leaves_out(self):
+        self.assertIn("An About, Pricing, Case study or Contact page audited as `service` on such a row is read with its "
+                      "entry too: a section the entry leaves out, such as an ordered process on a Pricing page, costs no "
+                      "points. A page with no such row is scored by the lines as they stand.", flat(how_to_score()))
+
+    def test_compare_reads_the_row_and_both_headers(self):
+        self.assertIn("Read the page's row in the brief too, where there is one, and the header line of both reports, "
+                      "because step 3 asks whether the row named a business model at each audit.",
+                      self.step("compare.md", 1))
+        self.assertIn("a homepage whose brief row names a business model, or a D2C product page audited as `landing`, with "
+                      "a before from 0.4.x or from before the page had that row; and an About, Pricing, Case study or "
+                      "Contact page audited as `service` on such a row, with a before from 0.5.0 or older.",
+                      self.step("compare.md", 3))
 
 
 class ReadmeCreditsTests(unittest.TestCase):

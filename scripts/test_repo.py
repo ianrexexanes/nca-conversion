@@ -1445,8 +1445,9 @@ class BuyingPathTests(unittest.TestCase):
         self.assertIn("how the visitor reaches the page belongs in `## Traffic and awareness`", s)
         self.assertIn("The page goal is the goal the buying path sets, not the first ask", s)
         self.assertIn("the first ask, which is recorded with the temperature in `## Traffic and awareness`", s)
-        row = next(l for l in s.split(" | Plant-manager ") if l.startswith("outreach landing page | B2B"))
-        self.assertEqual(row.split(" | ")[5], "Book a call")
+        row = next(l for l in section(template, "Business model and buying path").splitlines()
+                   if l.startswith("| Plant-manager outreach landing page |"))
+        self.assertEqual(split_cells(row)[5], "Book a call")
         self.assertIn("a short, free first step, such as a stockout-risk review of one product line",
                       flat(section(template, "Traffic and awareness")))
 

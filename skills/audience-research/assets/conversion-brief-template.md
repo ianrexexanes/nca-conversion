@@ -104,7 +104,7 @@ sets, not the first ask. Temperature sizes the first ask, which is recorded with
 
 | Page | Business model | Buying path | Deal size | Cycle length | Page goal | Success measure | Risk flags |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| <page> | <one of the five model values> | <one of the six path values> | <typical deal size, for B2B> | <how long a sale takes, for B2B> | <the ask> | <what counts as success> | <label and reason, or none> |
+| <page> | <one of the five model values> | <one of the six path values> | <typical deal size, for B2B> | <how long a sale takes, for B2B> | <the goal the table above gives for the path> | <what counts as success> | <label and reason, or none> |
 
 **Rules:**
 - An answer of "both" or "don't know" is written as `pending`. A `pending` path gets
@@ -129,7 +129,7 @@ on the spot never gets the sales measure it needs.
 | Page | Business model | Buying path | Deal size | Cycle length | Page goal | Success measure | Risk flags |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Inventory forecasting service page | B2B services and lead-gen | Through a salesperson | mid-sized annual licence | a few months, with a pilot first | Book a call | Leads | none |
-| Plant-manager outreach landing page | B2B services and lead-gen | Through a salesperson | mid-sized annual licence | a few months, with a pilot first | Book a call (first ask: a free stockout-risk review of one product line) | Leads | none |
+| Plant-manager outreach landing page | B2B services and lead-gen | Through a salesperson | mid-sized annual licence | a few months, with a pilot first | Book a call | Leads | none |
 
 A general tender example, for a firm selling to public-sector buyers (an archetype, not a client):
 

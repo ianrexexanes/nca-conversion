@@ -1445,7 +1445,10 @@ class BuyingPathTests(unittest.TestCase):
         self.assertIn("how the visitor reaches the page belongs in `## Traffic and awareness`", s)
         self.assertIn("The page goal is the goal the buying path sets, not the first ask", s)
         self.assertIn("the first ask, which is recorded with the temperature in `## Traffic and awareness`", s)
-        self.assertIn("Book a call (first ask: a free stockout-risk review of one product line)", s)
+        row = next(l for l in s.split(" | Plant-manager ") if l.startswith("outreach landing page | B2B"))
+        self.assertEqual(row.split(" | ")[5], "Book a call")
+        self.assertIn("a short, free first step, such as a stockout-risk review of one product line",
+                      flat(section(template, "Traffic and awareness")))
 
     def test_brief_names_fourteen_sections(self):
         self.assertIn("all fourteen sections", flat(template))
@@ -1465,7 +1468,7 @@ class BuyingPathReadersTests(unittest.TestCase):
         self.assertIn("`## Business model and buying path`", s)
         self.assertIn("the page's row", s)
         self.assertIn("temperature", s)
-        self.assertIn("Where the path is `pending`, or the page has no row, write `NOT ESTABLISHED` for the goal and do not assume leads", s)
+        self.assertIn("Where the path is `pending`, write `NOT ESTABLISHED` for the goal and do not assume leads", s)
 
     def test_offer_architect_committee_offer_rule(self):
         s = flat(section(self.offer(), "Read the brief first, if one exists"))
@@ -3867,6 +3870,26 @@ class Release051SkillTextTests(unittest.TestCase):
         self.assertIn("is not a mismatch. " + short, self.step("audit.md", 1))
         self.assertIn("is not a mismatch. " + short,
                       self.said("conversion-page-audit", "references", "audit-framework.md"))
+
+    def test_offer_asks_about_a_page_with_no_row(self):
+        self.assertIn("Where the path is `pending`, write `NOT ESTABLISHED` for the goal and do not assume leads. Where the "
+                      "page has no row, ask how its customers buy before you write that. Where the site's rows differ, ask "
+                      "which page the offer is for.", self.said("offer-architect", "SKILL.md"))
+
+    def test_the_brief_template_row_holds_the_goal(self):
+        template = read("skills", "audience-research", "assets", "conversion-brief-template.md")
+        self.assertIn("| <the goal the table above gives for the path> |", template)
+        self.assertNotIn("<the ask>", template)
+        row = next(l for l in template.splitlines() if l.startswith("| Plant-manager outreach landing page | B2B"))
+        self.assertEqual(split_cells(row)[5], "Book a call")
+        traffic = flat(section(template, "Traffic and awareness"))
+        self.assertIn("a short, free first step, such as a stockout-risk review of one product line", traffic)
+
+    def test_research_names_the_kickoff_item(self):
+        text = self.said("audience-research", "SKILL.md")
+        first = text.index("kickoff's business-and-buying-path question")
+        self.assertTrue(text[first:].startswith("kickoff's business-and-buying-path question (item 3 of "
+                                                "`../cro/references/kickoff.md`)"))
 
 
 class ReadmeCreditsTests(unittest.TestCase):

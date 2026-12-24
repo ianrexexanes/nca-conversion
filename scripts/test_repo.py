@@ -3916,6 +3916,13 @@ class Release051SkillTextTests(unittest.TestCase):
                       "Contact page audited as `service` on such a row, with a before from 0.5.0 or older.",
                       self.step("compare.md", 3))
 
+    def test_the_report_header_names_the_row(self):
+        said = ("When the page's row names a business model or a buying path other than `pending`, the line ends with "
+                "` · **Business model:** [model] · **Buying path:** [path]`; without such a row nothing is added.")
+        self.assertIn("**Register:** [archetype]`. " + said, self.step("audit.md", 12))
+        self.assertIn("**Register:** [archetype] [" + said + "]",
+                      self.said("conversion-page-audit", "references", "report-template.md"))
+
 
 class ReadmeCreditsTests(unittest.TestCase):
     """The README tells a newcomer what 0.5.0 adds, and ATTRIBUTION.md credits who it came from."""

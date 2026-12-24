@@ -25,6 +25,7 @@ date: <YYYY-MM-DD>
 [The coverage line from score.py, word for word.]
 
 **Mode:** [Search (keyword: <keyword>) / Direct] · **Page role:** [homepage / service / landing] · **Traffic:** [cold outreach / ads / search / mixed / unknown] · **Register:** [archetype]
+[When the page's row names a business model or a buying path other than `pending`, the line ends with ` · **Business model:** [model] · **Buying path:** [path]`; without such a row nothing is added.]
 
 | Factor | Score | What was seen |
 | --- | --- | --- |

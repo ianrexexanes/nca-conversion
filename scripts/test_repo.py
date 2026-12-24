@@ -598,8 +598,8 @@ class CroRulingsTest(unittest.TestCase):
 
     def test_readme_v2_section(self):
         text = README.read_text(encoding="utf-8")
-        self.assertIn("\n## Version 2: the front door\n", text)
-        start = text.index("\n## Version 2: the front door\n")
+        self.assertIn("\n## The front door\n", text)
+        start = text.index("\n## The front door\n")
         self.assertLess(text.index("\n## Install\n"), start)
         self.assertLess(start, text.index("\n## The toggle, and why it exists\n"))
         section = text[start:text.index("\n## ", start + 1)]
@@ -617,7 +617,7 @@ class CroRulingsTest(unittest.TestCase):
 
     def test_readme_lists_four_commands_ready_and_the_permissions_command(self):
         text = README.read_text(encoding="utf-8")
-        start = text.index("\n## Version 2: the front door\n")
+        start = text.index("\n## The front door\n")
         section = text[start:text.index("\n## ", start + 1)]
         for word in ("`research`", "`page <brief>`", "`hero`", "`vsl`"):
             row = next(line for line in section.splitlines() if line.startswith("| " + word + " |"))
@@ -2564,7 +2564,7 @@ class RouterTests(unittest.TestCase):
     FORM_PARAGRAPH = ("`/nca-conversion:cro form` reads a form without sending it. Its simulated success and simulated error press the submit "
                       "button, but after the plugin's route is installed it replies in place of the form's own address, so nothing reaches the owner. A real "
                       "test submission runs only through `form_consent.py`, and only with the owner's yes for that test. "
-                      "The model shows you the exact command with every value it will send and asks for your yes in the chat. "
+                      "The model shows you the exact command and lists what else the script will fill in, such as test values, list choices and ticked boxes, and asks for your yes in the chat. "
                       "You then run the command yourself in a terminal. Unless the form sends to your own machine's loopback address, "
                       "the script prints the host the form sends to and sends only when you type that host back; without a terminal it sends nothing. "
                       "That check stops a run that has no terminal. It cannot tell a person from a program that imitates one. "
@@ -2591,7 +2591,7 @@ class RouterTests(unittest.TestCase):
 
     def readme_section(self):
         text = README.read_text(encoding="utf-8")
-        start = text.index("\n## Version 2: the front door\n")
+        start = text.index("\n## The front door\n")
         return text[start:text.index("\n## ", start + 1)]
 
     def test_consent_script_is_never_pre_approved(self):
@@ -3849,6 +3849,36 @@ class SettledConflictTests(unittest.TestCase):
                 self.assertNotIn("Until this is settled", entry)
                 for rule in rules:
                     self.assertIn(rule, entry)
+
+
+class Release051DocsTests(unittest.TestCase):
+    """0.5.1: the public documents and the playbook say what the plugin does."""
+
+    def doc(self, name):
+        return flat((ROOT / name).read_text(encoding="utf-8"))
+
+    def has(self, name, *parts):
+        text = self.doc(name)
+        for part in parts:
+            with self.subTest(doc=name, part=part):
+                self.assertIn(part, text)
+
+    def lacks(self, name, *parts):
+        text = self.doc(name)
+        for part in parts:
+            with self.subTest(doc=name, part=part):
+                self.assertNotIn(part, text)
+
+    def test_real_test_send_is_described_in_full(self):
+        self.has("PRIVACY.md", "Your email address, the line `Test submission, consented by <owner>, <date>` in the text fields",
+                 "required boxes ticked, and whatever the form already holds in hidden or pre-filled fields.")
+        self.lacks("PRIVACY.md", "The values shown to you before you agreed.")
+        self.has("README.md", "lists what else the script will fill in, such as test values, list choices and ticked boxes")
+
+    def test_readme_front_door_and_first_run(self):
+        self.has("README.md", "## The front door The eighth skill, `cro`, sits in front of the seven.",
+                 "Then run `/nca-conversion:cro setup` once, and `/nca-conversion:cro audit https://your-page.example/` for a first result. You need Python 3.10 or later.")
+        self.lacks("README.md", "Version 2")
 
 
 if __name__ == "__main__":

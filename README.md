@@ -18,9 +18,11 @@ What changed in each version: [CHANGELOG.md](./CHANGELOG.md).
 
 The second command installs the plugin for every folder on your machine. To keep it to one repository, see [docs/INSTALLATION.md](docs/INSTALLATION.md).
 
-## Version 2: the front door
+Then run `/nca-conversion:cro setup` once, and `/nca-conversion:cro audit https://your-page.example/` for a first result. You need Python 3.10 or later.
 
-Version 2 adds an eighth skill, `cro`, in front of the seven. Type `/nca-conversion:cro` and it either starts a project kickoff or sends you to the right skill. It starts no subagents. A bare `/cro` can run the `cro` of another plugin, so every command in this README is written in full.
+## The front door
+
+The eighth skill, `cro`, sits in front of the seven. Type `/nca-conversion:cro` and it either starts a project kickoff or sends you to the right skill. It starts no subagents. A bare `/cro` can run the `cro` of another plugin, so every command in this README is written in full.
 
 | Command | Goes to | Status |
 | --- | --- | --- |
@@ -62,7 +64,7 @@ The block list errs toward blocking. A few rules match on the path alone, on any
 
 ### The form test and the consent script
 
-`/nca-conversion:cro form` reads a form without sending it. Its simulated success and simulated error press the submit button, but after the plugin's route is installed it replies in place of the form's own address, so nothing reaches the owner. A real test submission runs only through `form_consent.py`, and only with the owner's yes for that test. The model shows you the exact command with every value it will send and asks for your yes in the chat. You then run the command yourself in a terminal. Unless the form sends to your own machine's loopback address, the script prints the host the form sends to and sends only when you type that host back; without a terminal it sends nothing. That check stops a run that has no terminal. It cannot tell a person from a program that imitates one. Claude Code's own permission prompt is no part of this flow, because a command you run in your own terminal never passes through it. It could show only if the model ran the command itself, which the procedure tells it not to do. No `allowed-tools` rule pre-approves the script and `/nca-conversion:cro setup --permissions` prints no rule for it. Even so, the prompt does not show in auto mode, with permission prompts off, under an allow rule of your own, or after you chose "don't ask again". Interactive terminal and VS Code sessions of Claude Code 2.1.283 and later start in auto mode by default (see https://code.claude.com/docs/en/permissions and https://code.claude.com/docs/en/permission-modes).
+`/nca-conversion:cro form` reads a form without sending it. Its simulated success and simulated error press the submit button, but after the plugin's route is installed it replies in place of the form's own address, so nothing reaches the owner. A real test submission runs only through `form_consent.py`, and only with the owner's yes for that test. The model shows you the exact command and lists what else the script will fill in, such as test values, list choices and ticked boxes, and asks for your yes in the chat. You then run the command yourself in a terminal. Unless the form sends to your own machine's loopback address, the script prints the host the form sends to and sends only when you type that host back; without a terminal it sends nothing. That check stops a run that has no terminal. It cannot tell a person from a program that imitates one. Claude Code's own permission prompt is no part of this flow, because a command you run in your own terminal never passes through it. It could show only if the model ran the command itself, which the procedure tells it not to do. No `allowed-tools` rule pre-approves the script and `/nca-conversion:cro setup --permissions` prints no rule for it. Even so, the prompt does not show in auto mode, with permission prompts off, under an allow rule of your own, or after you chose "don't ask again". Interactive terminal and VS Code sessions of Claude Code 2.1.283 and later start in auto mode by default (see https://code.claude.com/docs/en/permissions and https://code.claude.com/docs/en/permission-modes).
 
 ### Script permissions last one turn
 

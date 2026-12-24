@@ -3897,6 +3897,16 @@ class Release051DocsTests(unittest.TestCase):
                  "Two downloads stay outside both places", "`~/.cache/ms-playwright` on Linux")
         self.lacks("PRIVACY.md", "Nothing is kept anywhere else.")
 
+    def test_installation_says_how_to_install_and_remove(self):
+        self.has("docs/INSTALLATION.md", "installs at user scope without a confirmation step; the guide says this requires v2.1.339 or later",
+                 "`claude plugin uninstall nca-conversion@nca-conversion --scope local`, with the scope you installed at.",
+                 "Uninstalling the last copy also deletes the plugin's data folder.")
+        self.lacks("docs/INSTALLATION.md", "Installing by name from inside a session needs")
+
+    def test_migration_covers_allow_rules_and_new_pairs(self):
+        self.has("docs/MIGRATION-0.4-to-0.5.md", "If you pasted allow rules from `setup --permissions`, run it again, because the rules name the version's folder.",
+                 "Since 0.5.1 the same goes for an About, Pricing, Case study or Contact page whose row names a business model, with a before from 0.5.0 or older.")
+
 
 if __name__ == "__main__":
     unittest.main()
